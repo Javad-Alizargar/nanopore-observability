@@ -1,0 +1,613 @@
+{
+  "status": "Prospective panel plan; Figure 1 can be illustrated from Step 1 simulations. Final panels require validated source data and a separate result-stage audit.",
+  "min_main_figures": 6,
+  "min_panels_per_main_figure": 6,
+  "figures": [
+    {
+      "number": "1",
+      "title": "Physical verification and current ambiguity",
+      "panels": [
+        {
+          "id": "1A",
+          "title": "Same-mean wall profiles",
+          "x": "z/L",
+          "y": "Dimensionless wall charge",
+          "data": "Pinned forward profile definitions and grid coordinates",
+          "test": "Plot uniform, centered even ± and odd ± profiles. Quantify means and extrema over active wall nodes; check area vs nodal measure before changing geometry.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P01",
+            "P11",
+            "P15"
+          ],
+          "acceptance_detail": "Record exact active-node minima, maxima, mean and reflected values for all five series. A separate supplemental computation checks a fixed continuous even mode across grids."
+        },
+        {
+          "id": "1B",
+          "title": "Near-wall mobile charge and wall contrast",
+          "x": "z/L and r/R map, with shell-average curve versus z/L",
+          "y": "Signed dimensionless paired difference in mobile c+−c−",
+          "data": "Independent near-wall field outputs on each mesh",
+          "test": "Use the recorded radial weights. Plot paired plus-minus differences at matched operating points; distinguish the mobile concentration difference and fixed boundary charge.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P02",
+            "P06",
+            "P15"
+          ],
+          "acceptance_detail": "Main panel is a signed mobile-field map, even_minus minus even_plus. The small axial curve uses the same annular shell and same subtraction. Require the weighted recomputation to match the separately stored curve to 1e−13."
+        },
+        {
+          "id": "1C",
+          "title": "Terminal I–V curves",
+          "x": "Bias (mV)",
+          "y": "Signed mean axial current (pA)",
+          "data": "Pinned solver results for all profiles and three salts",
+          "test": "Use separate salt scales and open symbols for distinct profiles. Sign convention, zero-bias leakage, and current conservation checks must precede interpretation.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P01",
+            "P06",
+            "P11"
+          ],
+          "acceptance_detail": "Use a shared signed-log I–V view to make overplotting visible. Plot all profiles without moving points and each salt's uniform case as a filled marker. Verify the raw ampere conversion and let panel D carry the small profile differences."
+        },
+        {
+          "id": "1D",
+          "title": "Signed spectral contrast from external readout",
+          "x": "Bias (mV)",
+          "y": "Signed between-profile current difference (fA)",
+          "data": "Paired currents from identical grid, bath and bias",
+          "test": "Plot even- and odd-profile pairs with sign. Use orthogonal parity controls and show any mesh-limited points. Never divide by current at zero bias.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P06",
+            "P11",
+            "P15"
+          ],
+          "acceptance_detail": "Plot I(q_plus)−I(q_minus) for each profile pair and indicate ±50 mV numerical flags. Carry salt colors consistently, check signed parity and label two-grid-only lower-bias points in the caption."
+        },
+        {
+          "id": "1E",
+          "title": "Reflection and numerical resolution",
+          "x": "Salt (mM) at +50 mV",
+          "y": "Dimensionless contrast divided by largest observed numerical change",
+          "data": "Reflection tests, repeated tolerances and nested meshes",
+          "test": "Distinguish exact-reflection residual from change in the between-profile current difference after grid refinement. Use a documented zero plotting floor only for a log display.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P11",
+            "P15"
+          ],
+          "acceptance_detail": "Plot |ΔI| on 41×121 divided by the maximum observed paired contrast shift across 21→41, 41→61, tighter tolerance and the reflection residual at +50 mV. Keep the underlying fA terms in the companion panel evidence. Primary preflight triage is a stable sign and a ratio ≥10 with numerical refinements to follow on failure."
+        },
+        {
+          "id": "1F",
+          "title": "Field contrast versus readout contrast",
+          "x": "Relative near-wall mobile charge difference",
+          "y": "Absolute current difference (fA)",
+          "data": "Paired solver fields and current contrasts at all sampled conditions",
+          "test": "Use identical conditions for both metrics, state shell and normalization, mark numerically unresolved points, and separate conditional detectability for later analysis.",
+          "availability": "F1 reproducible pilot",
+          "references": [
+            "P01",
+            "P06",
+            "P07",
+            "P15"
+          ],
+          "acceptance_detail": "Clip radial annular cell areas to r/R ≥0.8 and compare only active axial nodes. Divide by the first profile's weighted L². Distinguish limited +50 mV points visually. Lower-bias points have two-grid checks and require additional refinement for ranking."
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Noise-aware information in each readout",
+      "panels": [
+        {
+          "id": "2A",
+          "title": "Local response to a wall mode",
+          "x": "Bias and symmetric salt",
+          "y": "Signed derivative dI/da",
+          "data": "Central perturbations at physical wall-charge units",
+          "test": "Confirm step-size and mesh stability at fixed dimensional charge, calibrate zero condition, and show regions where derivatives are numerically ambiguous.",
+          "availability": "Stage 2",
+          "references": [
+            "P05",
+            "P06",
+            "P11",
+            "P15"
+          ],
+          "acceptance_detail": "Define a in C/m² after wall-flux sign checks. Use central differences [I(a+h)−I(a−h)]/(2h), a three-step ladder and stable derivative direction across meshes before reporting a local slope."
+        },
+        {
+          "id": "2B",
+          "title": "Signal and nuisance alignment",
+          "x": "Candidate observation index",
+          "y": "Whitened sensitivities to contrast and nuisances",
+          "data": "Generated current derivatives and measured or declared covariance",
+          "test": "Normalize column directions for visualization. Add offset, bias calibration, radius, taper and access directions only when each is identifiable or constrained.",
+          "availability": "Stage 2",
+          "references": [
+            "P05",
+            "P07",
+            "P10"
+          ]
+        },
+        {
+          "id": "2C",
+          "title": "Mode ranks and calibration dependence",
+          "x": "Ordered singular index",
+          "y": "Singular value in observable units",
+          "data": "Whitened mode matrix, independent nuisance constraints",
+          "test": "Plot fixed, profiled, calibrated and scaled-prior cases with physical parameter scales. Show a truly confounded constructed column as a null check.",
+          "availability": "Stage 2",
+          "references": [
+            "P02",
+            "P09",
+            "P10"
+          ]
+        },
+        {
+          "id": "2D",
+          "title": "Where polarity adds information",
+          "x": "Bias magnitude and salt",
+          "y": "Uncertainty reduction or conditional information gain",
+          "data": "Equal-read candidate protocols with polarity pairs",
+          "test": "Use identical budgets and covariance, compare independent versus shared signed observations, test drift and charge-sign scenarios.",
+          "availability": "Stage 2",
+          "references": [
+            "P06",
+            "P08",
+            "P11",
+            "P14"
+          ],
+          "acceptance_detail": "Use change in effective whitened information for the declared target under one predeclared covariance. Bias is in mV and bulk concentration in mM. Calibrate on one set of sweeps and validate gain on independent sweeps/scenarios."
+        },
+        {
+          "id": "2E",
+          "title": "Nonlinear profile likelihood",
+          "x": "Signed contrast amplitude (C/m²)",
+          "y": "Profile likelihood difference",
+          "data": "Synthetic full nonlinear fits using accepted truth cases",
+          "test": "Plot fixed and profiled noise and nuisance cases. Validate optimizer stationary points and bracket alternative basins. Preserve non-monotonic curves.",
+          "availability": "Stage 3",
+          "references": [
+            "P01",
+            "P02",
+            "P05",
+            "P10"
+          ],
+          "acceptance_detail": "Use multistart and a signed-contrast bracket covering both plausible basins. Freeze a likelihood-ratio decision cutoff from independent null simulations before display of held-out curves."
+        },
+        {
+          "id": "2F",
+          "title": "Detection limits by condition",
+          "x": "Acquisition noise level and salinity",
+          "y": "Minimum detectable contrast (C/m²)",
+          "data": "Frozen analytic planning and held-out simulated detections",
+          "test": "Show local Gaussian planning versus nonlinear validation, confidence bounds and censored regimes. Label any noise level based on scenarios rather than measured traces.",
+          "availability": "Stage 3",
+          "references": [
+            "P07",
+            "P09",
+            "P10"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Matched acquisition cost and protocol selection",
+      "panels": [
+        {
+          "id": "3A",
+          "title": "Acquisition time and cost components",
+          "x": "Protocol family",
+          "y": "Elapsed time by step type",
+          "data": "Protocol schedule with timed operations or stated scenario costs",
+          "test": "Count bias operations, repetitions, salt exchange, settling and calibration. Show uncertainty or alternatives if costs are scenario assumptions.",
+          "availability": "Stage 4",
+          "references": [
+            "P03",
+            "P07",
+            "P14"
+          ]
+        },
+        {
+          "id": "3B",
+          "title": "Budget and recoverability frontier",
+          "x": "Total measured or scenario minutes",
+          "y": "Worst-case detectable contrast (C/m²)",
+          "data": "Matched budget optimization and baseline sweeps",
+          "test": "Use common design set, truth cases and feasibility constraints. Verify optimality only where enumerated or certified. Treat an unreachable threshold as censored.",
+          "availability": "Stage 4",
+          "references": [
+            "P03",
+            "P04",
+            "P09",
+            "P13"
+          ]
+        },
+        {
+          "id": "3C",
+          "title": "Selected observation patterns",
+          "x": "Salt–voltage acquisition sequence",
+          "y": "Selected repeat count and direction",
+          "data": "Frozen schedules produced by each design method",
+          "test": "Show feasible ordering, transitions and repeated conditions. Compare deterministic greedy outputs with enumeration on small instances.",
+          "availability": "Stage 4",
+          "references": [
+            "P03",
+            "P04",
+            "P09"
+          ]
+        },
+        {
+          "id": "3D",
+          "title": "Value of alternatives at equal cost",
+          "x": "Matched protocol",
+          "y": "Paired change in contrast detection or uncertainty",
+          "data": "Held-out same-budget scenario outcomes",
+          "test": "Pair scenario draws between methods, check realized cost and annotate who gains or loses. Include uniform grid and repeat-heavy controls.",
+          "availability": "Stage 4",
+          "references": [
+            "P03",
+            "P09",
+            "P13"
+          ]
+        },
+        {
+          "id": "3E",
+          "title": "Effect of shared measurement noise",
+          "x": "Within-sweep correlation or drift scale",
+          "y": "Matched-protocol detection loss",
+          "data": "Validated covariance scenarios and paired draws",
+          "test": "Verify covariance positive-definite, preserve signed/raw equivalence, count zero-current interpolation from the same I–V only once.",
+          "availability": "Stage 4",
+          "references": [
+            "P07",
+            "P08",
+            "P14"
+          ],
+          "acceptance_detail": "Express synthetic covariance using an explicitly scaled common per-reading variance and declared block correlations. Share random innovations across protocols in the same scenario. Derived reversal voltage and its parent samples share a single covariance block."
+        },
+        {
+          "id": "3F",
+          "title": "Design instability under cost uncertainty",
+          "x": "Salt exchange or calibration cost",
+          "y": "Selected design and regret",
+          "data": "Re-optimization across recorded plausible cost schedules",
+          "test": "Report when design changes and out-of-sample regret of the nominal design. Avoid ranking designs across incomparable acquisitions.",
+          "availability": "Stage 4",
+          "references": [
+            "P07",
+            "P09",
+            "P13"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Inverse recovery and error calibration",
+      "panels": [
+        {
+          "id": "4A",
+          "title": "Truth-to-estimate agreement for each mode",
+          "x": "True contrast (C/m²)",
+          "y": "Recovered contrast with interval",
+          "data": "Independent simulation outputs and paired inversions",
+          "test": "Use held-out truth groups and coverage intervals. Report dynamic range and parameters that hit fit boundaries.",
+          "availability": "Stage 5",
+          "references": [
+            "P01",
+            "P02",
+            "P10"
+          ]
+        },
+        {
+          "id": "4B",
+          "title": "Empirical detection power",
+          "x": "Contrast magnitude (C/m²)",
+          "y": "Detection probability",
+          "data": "Held-out alternative runs after independent null calibration",
+          "test": "Show Wilson uncertainty with run denominators. Reuse scenarios across designs while splitting null calibration from null validation.",
+          "availability": "Stage 5",
+          "references": [
+            "P02",
+            "P07",
+            "P10"
+          ],
+          "acceptance_detail": "Estimate power only against a cutoff frozen through independent null runs. Show observed held-out false positives by cost and nuisance regime with binomial intervals alongside power."
+        },
+        {
+          "id": "4C",
+          "title": "False-positive calibration across nuisances",
+          "x": "Nuisance setting or geometry",
+          "y": "Observed false-positive rate",
+          "data": "Held-out null simulations with frozen cutoff",
+          "test": "Include binomial intervals, calibrated conservative target, offset/symmetry adversaries and numerical floor flags.",
+          "availability": "Stage 5",
+          "references": [
+            "P05",
+            "P07",
+            "P10",
+            "P13"
+          ]
+        },
+        {
+          "id": "4D",
+          "title": "Interval reliability and width",
+          "x": "Nominal interval level",
+          "y": "Coverage and interval width",
+          "data": "Held-out nonlinear fit results",
+          "test": "Compare fixed vs profiled nuisance and regularization. Report upper and lower misses, model mismatch, and failures as denominators.",
+          "availability": "Stage 5",
+          "references": [
+            "P02",
+            "P10",
+            "P13"
+          ]
+        },
+        {
+          "id": "4E",
+          "title": "Predictive fit versus inferred profile accuracy",
+          "x": "Held-out current residual",
+          "y": "Wall-profile error",
+          "data": "Separate I–V and charge truth outputs",
+          "test": "Show examples of indistinguishable currents with large profile errors and strong estimands that pass both checks. Use separate axes and units.",
+          "availability": "Stage 5",
+          "references": [
+            "P01",
+            "P02",
+            "P05",
+            "P15"
+          ]
+        },
+        {
+          "id": "4F",
+          "title": "Recovery limit versus simulation and calibration effort",
+          "x": "Training or calibration replicates",
+          "y": "Uncertainty of detection limit or contrast",
+          "data": "Seeded repeated inverse analysis",
+          "test": "Measure replicates and calendar effort separately. Show saturation and distinctions between independent devices, sweeps and sample points.",
+          "availability": "Stage 5",
+          "references": [
+            "P07",
+            "P09",
+            "P10"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Model mismatch and experimental controls",
+      "panels": [
+        {
+          "id": "5A",
+          "title": "Discretization and solver disagreement",
+          "x": "Mesh scale, salt and profile",
+          "y": "Signed contrast discrepancy (fA)",
+          "data": "Independent convergent reference implementation and CPC solver",
+          "test": "Hold physical charge, scaling and boundary definitions fixed and reproduce paired residual thresholds. Note finite reference resolution and failed solves.",
+          "availability": "Stage 6",
+          "references": [
+            "P02",
+            "P06",
+            "P15"
+          ]
+        },
+        {
+          "id": "5B",
+          "title": "Geometry and asymmetric access confounding",
+          "x": "Taper or access asymmetry",
+          "y": "Contrast-equivalent current signature",
+          "data": "Independent reservoir-inclusive truth model",
+          "test": "Distinguish cylindrical and conical designs. Sweep independent geometry uncertainty and test signed control under reflection reversal.",
+          "availability": "Stage 6",
+          "references": [
+            "P01",
+            "P05",
+            "P06",
+            "P11"
+          ]
+        },
+        {
+          "id": "5C",
+          "title": "Charge regulation across salt",
+          "x": "Salt and pH offset",
+          "y": "Bias in reference-condition wall contrast",
+          "data": "Fixed-charge and regulated-charge truth comparison",
+          "test": "Use matched physical charge or known reference salt where appropriate, then permit plausible salt-pH-dependent changes and report inversion misspecification.",
+          "availability": "Stage 6",
+          "references": [
+            "P03",
+            "P06",
+            "P13",
+            "P14"
+          ],
+          "acceptance_detail": "Track signed contrast bias in C/m² and false decisions under the same frozen threshold. Hold calibration conditions out of the cross-salt model transfer assessment."
+        },
+        {
+          "id": "5D",
+          "title": "Electrode and drift negative controls",
+          "x": "Offset or drift amplitude",
+          "y": "Spurious contrast, residual parity or FPR",
+          "data": "Measured repeat blocks where available or disclosed generative scenarios",
+          "test": "Use off-null and matched uniform-wall cases. Quantify aliasing of bias offset into even current; test independent zero and polarity order controls.",
+          "availability": "Stage 6",
+          "references": [
+            "P07",
+            "P12",
+            "P14"
+          ]
+        },
+        {
+          "id": "5E",
+          "title": "Effect of an independent observation",
+          "x": "DC budget and optional independent readout",
+          "y": "Reduction in detection limit or elapsed time",
+          "data": "Validated second measurement operator and covariance",
+          "test": "Compare increment at equal total time. Separate gradient conditions, direct zero-current potential and derived reversal from a common sweep. Use only validated extensions.",
+          "availability": "Stage 6",
+          "references": [
+            "P08",
+            "P12",
+            "P14"
+          ],
+          "acceptance_detail": "Add a readout only after an independent forward and unit check, explicit covariance and separate-dependency accounting. Inferred zero-current voltage from the same I–V data cannot be counted as independent."
+        },
+        {
+          "id": "5F",
+          "title": "Where the decision survives mismatched truth",
+          "x": "Geometry/discrepancy scenario",
+          "y": "Paired detection, FPR and coverage outcomes",
+          "data": "Held-out independent solver and joint nuisance simulations",
+          "test": "Display validated regimes, failures and conservative bounds. Do not encode feasible when validation is missing.",
+          "availability": "Stage 6",
+          "references": [
+            "P05",
+            "P10",
+            "P13",
+            "P15"
+          ]
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "Software evidence and reproducibility",
+      "panels": [
+        {
+          "id": "6A",
+          "title": "End-to-end run provenance",
+          "x": "Pipeline stage",
+          "y": "Input/output counts and validation states",
+          "data": "Frozen configurations and generated run manifests",
+          "test": "Use actual case/replicate counts and software hashes, link each quantitative panel to its artifact; verify independent rerun from documented commands.",
+          "availability": "Stage 6",
+          "references": [
+            "P02",
+            "P10"
+          ]
+        },
+        {
+          "id": "6B",
+          "title": "Time to a valid result",
+          "x": "Truth ensemble or grid size",
+          "y": "Elapsed computation and valid recovery rate",
+          "data": "Paired seeded software benchmark logs",
+          "test": "Compare same hardware, threads, configuration and accuracy targets. Include failures and warm-start/setup costs. Distinguish timing from nominal throughput.",
+          "availability": "Stage 6",
+          "references": [
+            "P02",
+            "P09",
+            "P10"
+          ]
+        },
+        {
+          "id": "6C",
+          "title": "Independent rerun agreement",
+          "x": "Reference case index",
+          "y": "Paired discrepancy in currents and detection outcomes",
+          "data": "Clean rerun plus independent implementation",
+          "test": "Compare solid artifacts by seed and exact configuration. For stochastic summaries report sampling uncertainty and machine/solver scope.",
+          "availability": "Stage 6",
+          "references": [
+            "P02",
+            "P10",
+            "P15"
+          ]
+        },
+        {
+          "id": "6D",
+          "title": "Representative external or benchmark holdout",
+          "x": "Held-out pore and bias",
+          "y": "Observed/forward-predicted terminal I–V with uncertainty",
+          "data": "Independent open or acquired map with geometry and protocol provenance",
+          "test": "Use experimental sources only if data and geometry support the test. Label substitute simulation as external-code verification, not experimental validation.",
+          "availability": "Stage 6",
+          "references": [
+            "P01",
+            "P03",
+            "P07",
+            "P14"
+          ],
+          "acceptance_detail": "Use signed current in pA and signed bias in mV. Keep pore-level splits and replicate sweeps disjoint. If geometry or trace data are inadequate, show independent-code forward verification with its own label."
+        },
+        {
+          "id": "6E",
+          "title": "Method ablation",
+          "x": "Baseline, weighting, nuisance and design configuration",
+          "y": "Detection performance and compute cost",
+          "data": "Paired software ablation across held-out truth cases",
+          "test": "Remove components one at a time, preserve compute and acquisition comparisons, include the simpler classical baseline. No neural method unless its inclusion is justified.",
+          "availability": "Stage 6",
+          "references": [
+            "P02",
+            "P04",
+            "P09",
+            "P13"
+          ],
+          "acceptance_detail": "At fixed acquisition budget and held-out pore/noise splits, use difference in minimum detectable contrast, observed false positives, coverage and computational time. Report missing/failing runs by arm."
+        },
+        {
+          "id": "6F",
+          "title": "Usable resolution map",
+          "x": "Device regime and acquisition budget",
+          "y": "Detectable mode amplitude with remaining uncertainty",
+          "data": "Validated protocol and control results across stages",
+          "test": "Show the exact target and what supports each regime, with censored and unavailable results separate. Avoid generalization beyond covered geometries and calibrations.",
+          "availability": "Stage 7",
+          "references": [
+            "P01",
+            "P05",
+            "P07",
+            "P10",
+            "P13",
+            "P15"
+          ],
+          "acceptance_detail": "Declare bins before analysis and report detectable amplitude in C/m² conditional on geometry and budget. Predeclare operating targets; visually separate untested, infeasible and validated cells."
+        }
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "group": "S1",
+      "sections": [
+        "A. Solver and equilibrium checks",
+        "B. Grid anisotropy and cross-operator tolerances",
+        "C. Sign and reflection controls",
+        "D. Numerical failures with denominators",
+        "E. Independent matching cases",
+        "F. Per-panel provenance"
+      ]
+    },
+    {
+      "group": "S2",
+      "sections": [
+        "A. Candidate costs",
+        "B. Acquisition block covariance",
+        "C. Experimental calibration provenance",
+        "D. Prior sensitivity",
+        "E. Robust optimization alternatives",
+        "F. Alternative estimation baselines"
+      ]
+    },
+    {
+      "group": "S3",
+      "sections": [
+        "A. Held-out sets",
+        "B. Null calibration and test",
+        "C. Detection and coverage subgroup data",
+        "D. Discrepancy scenario parameters",
+        "E. Optional observable validation",
+        "F. Software repeatability outputs"
+      ]
+    }
+  ],
+  "selection_rule": "Add supplementary figures or table sections when a robustness conclusion needs supporting evidence. Never make panel counts a reason to simulate uninformative or duplicate settings.",
+  "result_audit_rule": "Re-run the independent per-panel image and numerical check after final simulation data and any material changes. A design audit does not label results as validated."
+}

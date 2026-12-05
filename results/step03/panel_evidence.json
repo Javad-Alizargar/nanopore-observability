@@ -1,0 +1,2115 @@
+{
+  "metadata": {
+    "scope": "Step 3 synthetic benchmark, 100 mM and middle timing scenario",
+    "projection_relative_cutoff": 1e-08,
+    "source_sha256": {
+      "schedules.json": "f6b924bb64142dbebf7387318f9c5cdeaef55940e38a7b351211743d806f396a",
+      "benchmark_cells.csv": "8e89ad47aa4eeefb400e78b15f2773157ed4ccec61cc27566feb8e1ccd36f4a2",
+      "benchmark_summary.json": "cb2f3eefe960ef682ab72a162f27c4cc57bc6b37da72b281c95368830db49b6e",
+      "step03_benchmark.json": "4acc142c3c02fd1e9e095b4a246c85f7e912b3a805f54a23ffd5752f8af13159",
+      "rank_sensitivity_cells.csv": "78efd798c3d07b82a8374d54155bac65496cadbca73d9de356b4973455de7b10",
+      "rank_sensitivity_summary.json": "2b4add9467e41de76b0d10d7b45422a2b0b8a6712f87bf3d65dbd0bce0ae6250",
+      "step03_rank_sensitivity.json": "7758da40dec9e4d7b4af3514acd87fe5c78b1c7465ae96805ed7cd2dfb7171d4"
+    }
+  },
+  "panels": {
+    "A": {
+      "title": "Equal charged acquisition time",
+      "definition": "Assumed middle timing at prefilled 100 mM. The 43.5 s bars stack terminal acquisition, separately paid references and idle. The paid-reference schedule has 0.4 s idle. No salt is exchanged.",
+      "image": "panels/panel_A.png",
+      "data": [
+        {
+          "arm": "single_magnitude_pair",
+          "label": "\u00b150",
+          "terminal_count": 20,
+          "independent_reference_count": 0,
+          "command_levels_mV": [
+            -50,
+            50
+          ],
+          "terminal_seconds": 41.9,
+          "independent_reference_seconds": 0.0,
+          "idle_seconds": 1.6,
+          "charged_seconds": 43.5,
+          "salt_exchange_count": 0
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "label": "\u00b150, 0",
+          "terminal_count": 20,
+          "independent_reference_count": 0,
+          "command_levels_mV": [
+            -50,
+            0,
+            50
+          ],
+          "terminal_seconds": 41.9,
+          "independent_reference_seconds": 0.0,
+          "idle_seconds": 1.6,
+          "charged_seconds": 43.5,
+          "salt_exchange_count": 0
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "label": "\u00b150, \u00b125, 0",
+          "terminal_count": 20,
+          "independent_reference_count": 0,
+          "command_levels_mV": [
+            -50,
+            -25,
+            0,
+            25,
+            50
+          ],
+          "terminal_seconds": 41.9,
+          "independent_reference_seconds": 0.0,
+          "idle_seconds": 1.6,
+          "charged_seconds": 43.5,
+          "salt_exchange_count": 0
+        },
+        {
+          "arm": "conventional_full_signed",
+          "label": "Full signed sweep",
+          "terminal_count": 21,
+          "independent_reference_count": 0,
+          "command_levels_mV": [
+            -50,
+            -25,
+            -10,
+            0,
+            10,
+            25,
+            50
+          ],
+          "terminal_seconds": 43.5,
+          "independent_reference_seconds": 0.0,
+          "idle_seconds": 0.0,
+          "charged_seconds": 43.5,
+          "salt_exchange_count": 0
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "label": "Full + paid references",
+          "terminal_count": 17,
+          "independent_reference_count": 2,
+          "command_levels_mV": [
+            -50,
+            -25,
+            -10,
+            0,
+            10,
+            25,
+            50
+          ],
+          "terminal_seconds": 37.1,
+          "independent_reference_seconds": 6.0,
+          "idle_seconds": 0.4,
+          "charged_seconds": 43.5,
+          "salt_exchange_count": 0
+        }
+      ]
+    },
+    "B": {
+      "title": "Held-out false-positive control",
+      "definition": "Matched truth, independent noise, 100 mM and middle timing. Markers are maxima of cellwise one-sided 95% Clopper\u2013Pearson null-rejection bounds across three held-out electrode offsets. The null gate requires every bound \u22640.05. The rank-zero \u00b150 mV pair structurally cannot reject.",
+      "image": "panels/panel_B.png",
+      "data": [
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 1,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 5,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 20,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 100,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 1000,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 10000,
+          "worst_offset_upper95": 0.0007311125564754342,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 0,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 0
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 1,
+          "worst_offset_upper95": 0.0038311431227763815,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 9,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 5,
+          "worst_offset_upper95": 0.04880823862112065,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 177,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 20,
+          "worst_offset_upper95": 0.04829200624485157,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 175,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 100,
+          "worst_offset_upper95": 0.04311902837491102,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 155,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 1000,
+          "worst_offset_upper95": 0.04467305025665385,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 161,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 10000,
+          "worst_offset_upper95": 0.038704873497435156,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 138,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 1
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 1,
+          "worst_offset_upper95": 0.007374589254201178,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 21,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 5,
+          "worst_offset_upper95": 0.0433781659476512,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 156,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 20,
+          "worst_offset_upper95": 0.04674219273871753,
+          "worst_offset_mV": 0.1,
+          "worst_offset_rejections": 169,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 100,
+          "worst_offset_upper95": 0.042859836078227624,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 154,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 1000,
+          "worst_offset_upper95": 0.04208192570028691,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 151,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 10000,
+          "worst_offset_upper95": 0.045708021861314965,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 165,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 2
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 1,
+          "worst_offset_upper95": 0.009079007042060204,
+          "worst_offset_mV": 0.1,
+          "worst_offset_rejections": 27,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 5,
+          "worst_offset_upper95": 0.0426005885473247,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 153,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 20,
+          "worst_offset_upper95": 0.04156303558303134,
+          "worst_offset_mV": 0.1,
+          "worst_offset_rejections": 149,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 100,
+          "worst_offset_upper95": 0.040784264627122445,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 146,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 1000,
+          "worst_offset_upper95": 0.045966638568311055,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 166,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 10000,
+          "worst_offset_upper95": 0.04156303558303134,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 149,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 3
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 1,
+          "worst_offset_upper95": 0.011590254564143657,
+          "worst_offset_mV": 0.1,
+          "worst_offset_rejections": 36,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 5,
+          "worst_offset_upper95": 0.04026478679215271,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 144,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 20,
+          "worst_offset_upper95": 0.033749021636480206,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 119,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 100,
+          "worst_offset_upper95": 0.012418309985455825,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 39,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 1000,
+          "worst_offset_upper95": 0.04519063789832587,
+          "worst_offset_mV": 0.0,
+          "worst_offset_rejections": 163,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 10000,
+          "worst_offset_upper95": 0.04622520566848463,
+          "worst_offset_mV": -0.1,
+          "worst_offset_rejections": 167,
+          "n_per_offset": 4096,
+          "size_pass": true,
+          "residual_dimension": 4
+        }
+      ]
+    },
+    "C": {
+      "title": "Detection across tested amplitudes",
+      "definition": "Full signed sweep, matched truth, 100 mM, middle timing and independent 5 fA noise. Markers give the worst-offset rejection rate for each physical sign. Whiskers reach the smallest cellwise one-sided 95% lower bounds over offsets. Both signs' whiskers must reach 80% for the tested amplitude to pass the power gate. Marks are shifted horizontally by \u00b10.19 \u00b5C/m\u00b2 for legibility.",
+      "image": "panels/panel_C.png",
+      "data": [
+        {
+          "signed_amplitude_uC_m2": 5.35731698806469,
+          "worst_offset_detection_rate": 0.2080078125,
+          "minimum_one_sided_lower95": 0.19332712449096617,
+          "worst_offset_mV": 0.0,
+          "minimum_lower95_offset_mV": 0.0,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        },
+        {
+          "signed_amplitude_uC_m2": -5.35731698806469,
+          "worst_offset_detection_rate": 0.21923828125,
+          "minimum_one_sided_lower95": 0.20426058549340473,
+          "worst_offset_mV": -0.1,
+          "minimum_lower95_offset_mV": -0.1,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        },
+        {
+          "signed_amplitude_uC_m2": 10.71463397612938,
+          "worst_offset_detection_rate": 0.712890625,
+          "minimum_one_sided_lower95": 0.6959834489014555,
+          "worst_offset_mV": 0.0,
+          "minimum_lower95_offset_mV": 0.0,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        },
+        {
+          "signed_amplitude_uC_m2": -10.71463397612938,
+          "worst_offset_detection_rate": 0.71435546875,
+          "minimum_one_sided_lower95": 0.6974718636730839,
+          "worst_offset_mV": 0.0,
+          "minimum_lower95_offset_mV": 0.0,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        },
+        {
+          "signed_amplitude_uC_m2": 21.42926795225876,
+          "worst_offset_detection_rate": 0.998046875,
+          "minimum_one_sided_lower95": 0.9955361294031849,
+          "worst_offset_mV": -0.1,
+          "minimum_lower95_offset_mV": -0.1,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        },
+        {
+          "signed_amplitude_uC_m2": -21.42926795225876,
+          "worst_offset_detection_rate": 0.99853515625,
+          "minimum_one_sided_lower95": 0.9962184267255717,
+          "worst_offset_mV": -0.1,
+          "minimum_lower95_offset_mV": -0.1,
+          "n_per_offset": 2048,
+          "noise_fA": 5.0,
+          "arm": "conventional_full_signed"
+        }
+      ]
+    },
+    "D": {
+      "title": "Smallest tested coefficient passing gates",
+      "definition": "Matched truth, 100 mM, middle timing, independent noise and rank tolerance 10\u207b\u2078. Every null upper bound must be \u22640.05 and every alternative lower bound \u22650.80 at the reported and larger tested amplitudes. Bounds are one-sided 95% Clopper\u2013Pearson, from benchmark_cells.csv. Null bounds follow offset order \u22120.1, 0, +0.1 mV. Alternative rows list |A| (\u00b5C/m\u00b2), three negative-sign bounds in that offset order, three positive-sign bounds, and the minimum of all six. Triangles indicate no passing tested level and crosses indicate null-gate failure. Horizontal offsets only separate protocols for display.",
+      "image": "panels/panel_D.png",
+      "data": [
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 1,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 5,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 20,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 100,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 1000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 10000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0007311125564754342,
+            0.0007311125564754342,
+            0.0007311125564754342
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              10.71463397612938,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              21.42926795225876,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 1,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 5.35731698806469,
+          "null_upper95_by_offset": [
+            0.0025649319199707783,
+            0.0038311431227763815,
+            0.003521316543748761
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              10.71463397612938,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 5,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 21.42926795225876,
+          "null_upper95_by_offset": [
+            0.03896501687567519,
+            0.04880823862112065,
+            0.038704873497435156
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.24241093721427706,
+              0.2385880137104875,
+              0.25341096768325205,
+              0.2615498853343741,
+              0.23046990535121706,
+              0.26825776177694194,
+              0.23046990535121706
+            ],
+            [
+              10.71463397612938,
+              0.779192715743257,
+              0.7937263378035465,
+              0.7907170128897316,
+              0.7711860965245807,
+              0.808289836413637,
+              0.7701858414845811,
+              0.7701858414845811
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 20,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04829200624485157,
+            0.04208192570028691,
+            0.03740317283616327
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.04123498709348979,
+              0.03629238143006879,
+              0.042587715289329926,
+              0.030047677180209374,
+              0.03316294635885556,
+              0.044394253418205375,
+              0.030047677180209374
+            ],
+            [
+              10.71463397612938,
+              0.08010830032676142,
+              0.08149591488412666,
+              0.07918368321011435,
+              0.08381039925230008,
+              0.087054313676632,
+              0.07825943984640674,
+              0.07825943984640674
+            ],
+            [
+              21.42926795225876,
+              0.2620288639861744,
+              0.24719191339813018,
+              0.24432302039004156,
+              0.24288891938505758,
+              0.25197542598792877,
+              0.2572401665759765,
+              0.24288891938505758
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 100,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04182250932155921,
+            0.04311902837491102,
+            0.0410439138033113
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.03539690966139244,
+              0.03138094250672855,
+              0.026507246727334864,
+              0.02168070334273397,
+              0.02694852973916138,
+              0.02606635023772691,
+              0.02168070334273397
+            ],
+            [
+              10.71463397612938,
+              0.027832222681123817,
+              0.02562584881890311,
+              0.027832222681123817,
+              0.026507246727334864,
+              0.03763750225194201,
+              0.03316294635885556,
+              0.02562584881890311
+            ],
+            [
+              21.42926795225876,
+              0.047563189418769275,
+              0.041685683520439,
+              0.030936202810813235,
+              0.04078450769025476,
+              0.034949569000648134,
+              0.0385354785906084,
+              0.030936202810813235
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 1000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.0371426310076335,
+            0.04467305025665385,
+            0.0371426310076335
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.02871736664466814,
+              0.0327169995965853,
+              0.02430680552112379,
+              0.018640060008917086,
+              0.028274617013679393,
+              0.02606635023772691,
+              0.018640060008917086
+            ],
+            [
+              10.71463397612938,
+              0.02255419293299439,
+              0.03316294635885556,
+              0.027832222681123817,
+              0.03316294635885556,
+              0.030047677180209374,
+              0.034502497700912745,
+              0.02255419293299439
+            ],
+            [
+              21.42926795225876,
+              0.03049177902561869,
+              0.0327169995965853,
+              0.027832222681123817,
+              0.029160464439051906,
+              0.022117203488493047,
+              0.023429591082909977,
+              0.022117203488493047
+            ]
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 10000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.036621339767430275,
+            0.038704873497435156,
+            0.038704873497435156
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.02562584881890311,
+              0.03138094250672855,
+              0.025185751348663174,
+              0.025185751348663174,
+              0.021244705334314076,
+              0.024746067052127566,
+              0.021244705334314076
+            ],
+            [
+              10.71463397612938,
+              0.028274617013679393,
+              0.02960390350455275,
+              0.02871736664466814,
+              0.024746067052127566,
+              0.024746067052127566,
+              0.026507246727334864,
+              0.024746067052127566
+            ],
+            [
+              21.42926795225876,
+              0.024746067052127566,
+              0.02606635023772691,
+              0.02871736664466814,
+              0.022117203488493047,
+              0.03763750225194201,
+              0.025185751348663174,
+              0.022117203488493047
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 1,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 5.35731698806469,
+          "null_upper95_by_offset": [
+            0.007374589254201178,
+            0.005926892848502214,
+            0.006799074938557455
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              10.71463397612938,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 5,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 21.42926795225876,
+          "null_upper95_by_offset": [
+            0.0433781659476512,
+            0.03296403190066724,
+            0.0426005885473247
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.22712941668395972,
+              0.2104475858891586,
+              0.19047769584772856,
+              0.19855409339071312,
+              0.21521023683941004,
+              0.19902946299090604,
+              0.19047769584772856
+            ],
+            [
+              10.71463397612938,
+              0.6835880771498524,
+              0.7009456542348467,
+              0.7034276439403506,
+              0.6954873573950375,
+              0.6935032241800951,
+              0.7064068208529337,
+              0.6835880771498524
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9976857760288456,
+              0.9969291044984901,
+              0.9985383094126193,
+              0.9976857760288456,
+              0.9962184267255717,
+              0.9962184267255717
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 20,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.031129430450091256,
+            0.04130350393120193,
+            0.04674219273871753
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.03763750225194201,
+              0.038984824218739854,
+              0.03584451524288501,
+              0.04213659391348456,
+              0.042587715289329926,
+              0.03674050402818506,
+              0.03584451524288501
+            ],
+            [
+              10.71463397612938,
+              0.06903887896029601,
+              0.06949890851234336,
+              0.0736440312422676,
+              0.07087965550783096,
+              0.07595050380512637,
+              0.07041929770739476,
+              0.06903887896029601
+            ],
+            [
+              21.42926795225876,
+              0.2118760727516992,
+              0.20045576001343704,
+              0.22045250036634625,
+              0.20140678077066265,
+              0.20711549139050303,
+              0.20806736867980177,
+              0.20045576001343704
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 100,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04052455582069494,
+            0.042859836078227624,
+            0.03688202023806581
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.030047677180209374,
+              0.03763750225194201,
+              0.02960390350455275,
+              0.03808637004875199,
+              0.029160464439051906,
+              0.025185751348663174,
+              0.025185751348663174
+            ],
+            [
+              10.71463397612938,
+              0.03138094250672855,
+              0.03227134646558854,
+              0.03360918160279916,
+              0.026507246727334864,
+              0.03360918160279916,
+              0.02871736664466814,
+              0.026507246727334864
+            ],
+            [
+              21.42926795225876,
+              0.034502497700912745,
+              0.030936202810813235,
+              0.02960390350455275,
+              0.03138094250672855,
+              0.03674050402818506,
+              0.030047677180209374,
+              0.02960390350455275
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 1000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.03453329059640469,
+            0.04208192570028691,
+            0.03688202023806581
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.028274617013679393,
+              0.03138094250672855,
+              0.026507246727334864,
+              0.030047677180209374,
+              0.030047677180209374,
+              0.030936202810813235,
+              0.026507246727334864
+            ],
+            [
+              10.71463397612938,
+              0.0327169995965853,
+              0.029160464439051906,
+              0.0327169995965853,
+              0.02562584881890311,
+              0.030936202810813235,
+              0.027390191036982627,
+              0.02562584881890311
+            ],
+            [
+              21.42926795225876,
+              0.03405570033281589,
+              0.02960390350455275,
+              0.0238679767349879,
+              0.02694852973916138,
+              0.02430680552112379,
+              0.02430680552112379,
+              0.0238679767349879
+            ]
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 10000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.045708021861314965,
+            0.04156303558303134,
+            0.040784264627122445
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.03539690966139244,
+              0.030047677180209374,
+              0.03138094250672855,
+              0.03584451524288501,
+              0.027832222681123817,
+              0.0318259922762198,
+              0.027832222681123817
+            ],
+            [
+              10.71463397612938,
+              0.030936202810813235,
+              0.03227134646558854,
+              0.027390191036982627,
+              0.03405570033281589,
+              0.03049177902561869,
+              0.02694852973916138,
+              0.02694852973916138
+            ],
+            [
+              21.42926795225876,
+              0.0327169995965853,
+              0.02871736664466814,
+              0.03227134646558854,
+              0.02871736664466814,
+              0.02960390350455275,
+              0.029160464439051906,
+              0.02871736664466814
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 1,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 5.35731698806469,
+          "null_upper95_by_offset": [
+            0.0056333730369380105,
+            0.0062189373805841735,
+            0.009079007042060204
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              10.71463397612938,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 5,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 21.42926795225876,
+          "null_upper95_by_offset": [
+            0.0426005885473247,
+            0.03974506565009374,
+            0.03453329059640469
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.20426058549340473,
+              0.2061637347139948,
+              0.2061637347139948,
+              0.22045250036634625,
+              0.19332712449096617,
+              0.20473632710097808,
+              0.19332712449096617
+            ],
+            [
+              10.71463397612938,
+              0.7004493275897925,
+              0.6974718636730839,
+              0.7009456542348467,
+              0.7019383787083966,
+              0.6959834489014555,
+              0.6979680488002762,
+              0.6959834489014555
+            ],
+            [
+              21.42926795225876,
+              0.9962184267255717,
+              0.9969291044984901,
+              0.9976857760288456,
+              0.9955361294031849,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9955361294031849
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 20,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04052455582069494,
+            0.0379240526400975,
+            0.04156303558303134
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.034502497700912745,
+              0.03360918160279916,
+              0.03405570033281589,
+              0.03360918160279916,
+              0.03629238143006879,
+              0.042587715289329926,
+              0.03360918160279916
+            ],
+            [
+              10.71463397612938,
+              0.0598630269156128,
+              0.0644448669899592,
+              0.07041929770739476,
+              0.07410512403879588,
+              0.06628107260843724,
+              0.06903887896029601,
+              0.0598630269156128
+            ],
+            [
+              21.42926795225876,
+              0.19047769584772856,
+              0.2118760727516992,
+              0.2033091941128579,
+              0.2061637347139948,
+              0.2028335444878478,
+              0.22140600964267626,
+              0.19047769584772856
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 100,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.03296403190066724,
+            0.040784264627122445,
+            0.038704873497435156
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.03049177902561869,
+              0.02562584881890311,
+              0.027390191036982627,
+              0.02562584881890311,
+              0.02606635023772691,
+              0.025185751348663174,
+              0.025185751348663174
+            ],
+            [
+              10.71463397612938,
+              0.03316294635885556,
+              0.025185751348663174,
+              0.02299165938796603,
+              0.030047677180209374,
+              0.030047677180209374,
+              0.02168070334273397,
+              0.02168070334273397
+            ],
+            [
+              21.42926795225876,
+              0.02255419293299439,
+              0.0318259922762198,
+              0.03763750225194201,
+              0.02960390350455275,
+              0.03138094250672855,
+              0.034502497700912745,
+              0.02255419293299439
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 1000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.03766364646958578,
+            0.045966638568311055,
+            0.03844466545460439
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.02694852973916138,
+              0.024746067052127566,
+              0.02606635023772691,
+              0.025185751348663174,
+              0.026507246727334864,
+              0.02562584881890311,
+              0.024746067052127566
+            ],
+            [
+              10.71463397612938,
+              0.01777655135251383,
+              0.029160464439051906,
+              0.02694852973916138,
+              0.02430680552112379,
+              0.024746067052127566,
+              0.034949569000648134,
+              0.01777655135251383
+            ],
+            [
+              21.42926795225876,
+              0.025185751348663174,
+              0.03049177902561869,
+              0.03674050402818506,
+              0.03227134646558854,
+              0.025185751348663174,
+              0.03049177902561869,
+              0.025185751348663174
+            ]
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 10000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.038704873497435156,
+            0.04156303558303134,
+            0.036360588821221014
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.023429591082909977,
+              0.025185751348663174,
+              0.026507246727334864,
+              0.03227134646558854,
+              0.02871736664466814,
+              0.034502497700912745,
+              0.023429591082909977
+            ],
+            [
+              10.71463397612938,
+              0.030047677180209374,
+              0.0238679767349879,
+              0.020809222887388186,
+              0.026507246727334864,
+              0.019939861534833663,
+              0.0318259922762198,
+              0.019939861534833663
+            ],
+            [
+              21.42926795225876,
+              0.0327169995965853,
+              0.030047677180209374,
+              0.026507246727334864,
+              0.0238679767349879,
+              0.029160464439051906,
+              0.02960390350455275,
+              0.0238679767349879
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 1,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 5.35731698806469,
+          "null_upper95_by_offset": [
+            0.009360395705492257,
+            0.01075808080499923,
+            0.011590254564143657
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              10.71463397612938,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ],
+            [
+              21.42926795225876,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 5,
+          "status": "passes",
+          "min_passing_amplitude_uC_m2": 21.42926795225876,
+          "null_upper95_by_offset": [
+            0.04026478679215271,
+            0.03531686426162057,
+            0.03688202023806581
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.18383367018417854,
+              0.1961777194938386,
+              0.20045576001343704,
+              0.1957025400955661,
+              0.17956603362680806,
+              0.18193659675524737,
+              0.17956603362680806
+            ],
+            [
+              10.71463397612938,
+              0.6529073250297026,
+              0.6647739160721654,
+              0.6642792308914067,
+              0.6524131463519268,
+              0.6474724998019907,
+              0.6445091008118051,
+              0.6445091008118051
+            ],
+            [
+              21.42926795225876,
+              0.9962184267255717,
+              0.9976857760288456,
+              0.9976857760288456,
+              0.9935896566759437,
+              0.9962184267255717,
+              0.9962184267255717,
+              0.9935896566759437
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 20,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.033749021636480206,
+            0.028237302907591334,
+            0.02744639483150576
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.02694852973916138,
+              0.02299165938796603,
+              0.024746067052127566,
+              0.025185751348663174,
+              0.02299165938796603,
+              0.02255419293299439,
+              0.02255419293299439
+            ],
+            [
+              10.71463397612938,
+              0.03808637004875199,
+              0.04937802608783469,
+              0.05483851979665685,
+              0.044394253418205375,
+              0.04665684338373436,
+              0.062152354286522674,
+              0.03808637004875199
+            ],
+            [
+              21.42926795225876,
+              0.13423878536880016,
+              0.15685522737365262,
+              0.1502483085205054,
+              0.16678047674682325,
+              0.1563830349941127,
+              0.16205200383531315,
+              0.13423878536880016
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 100,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.009641126073899543,
+            0.012418309985455825,
+            0.010479681544896435
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.008093364867602808,
+              0.0030150337243909087,
+              0.00768735231671294,
+              0.00768735231671294,
+              0.0030150337243909087,
+              0.005295824663515746,
+              0.0030150337243909087
+            ],
+            [
+              10.71463397612938,
+              0.0072832166008643395,
+              0.005688278493848928,
+              0.0072832166008643395,
+              0.005688278493848928,
+              0.0037586376172125484,
+              0.004137370540497473,
+              0.0037586376172125484
+            ],
+            [
+              21.42926795225876,
+              0.008910568865279266,
+              0.009734031654137942,
+              0.006481108096609275,
+              0.0072832166008643395,
+              0.006481108096609275,
+              0.008501138468582059,
+              0.006481108096609275
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 1000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04026478679215271,
+            0.04519063789832587,
+            0.0426005885473247
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.028274617013679393,
+              0.027832222681123817,
+              0.02694852973916138,
+              0.0238679767349879,
+              0.025185751348663174,
+              0.0238679767349879,
+              0.0238679767349879
+            ],
+            [
+              10.71463397612938,
+              0.02562584881890311,
+              0.02960390350455275,
+              0.02606635023772691,
+              0.03049177902561869,
+              0.03049177902561869,
+              0.03360918160279916,
+              0.02562584881890311
+            ],
+            [
+              21.42926795225876,
+              0.028274617013679393,
+              0.03584451524288501,
+              0.027832222681123817,
+              0.025185751348663174,
+              0.03138094250672855,
+              0.02694852973916138,
+              0.025185751348663174
+            ]
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 10000,
+          "status": "no_tested_level_passes",
+          "min_passing_amplitude_uC_m2": null,
+          "null_upper95_by_offset": [
+            0.04622520566848463,
+            0.040784264627122445,
+            0.040784264627122445
+          ],
+          "alt_lower95_by_amplitude": [
+            [
+              5.35731698806469,
+              0.023429591082909977,
+              0.027832222681123817,
+              0.02871736664466814,
+              0.02606635023772691,
+              0.030936202810813235,
+              0.03360918160279916,
+              0.023429591082909977
+            ],
+            [
+              10.71463397612938,
+              0.03808637004875199,
+              0.0327169995965853,
+              0.024746067052127566,
+              0.03629238143006879,
+              0.02694852973916138,
+              0.030047677180209374,
+              0.024746067052127566
+            ],
+            [
+              21.42926795225876,
+              0.02694852973916138,
+              0.029160464439051906,
+              0.02562584881890311,
+              0.025185751348663174,
+              0.03138094250672855,
+              0.030047677180209374,
+              0.025185751348663174
+            ]
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "Rectification can trigger null rejection",
+      "definition": "Full signed sweep, 100 mM, middle timing and independent noise. With matched-calibrated cutoffs, worst-offset means the largest observed rejection rate across the three held-out electrode offsets. All walls are uniform. The rectifying truth includes a simulated even pore-current term of 10 fA at |pore bias| = 50 mV, added before terminal balance.",
+      "image": "panels/panel_E.png",
+      "data": [
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1,
+          "max_null_rejection_rate": 0.006591796875,
+          "worst_offset_mV": 0.1,
+          "maximum_upper95": 0.009079007042060204,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 5,
+          "max_null_rejection_rate": 0.037353515625,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.0426005885473247,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 20,
+          "max_null_rejection_rate": 0.036376953125,
+          "worst_offset_mV": 0.1,
+          "maximum_upper95": 0.04156303558303134,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 100,
+          "max_null_rejection_rate": 0.03564453125,
+          "worst_offset_mV": 0.0,
+          "maximum_upper95": 0.040784264627122445,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1000,
+          "max_null_rejection_rate": 0.04052734375,
+          "worst_offset_mV": 0.0,
+          "maximum_upper95": 0.045966638568311055,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "matched_nominal",
+          "arm": "conventional_full_signed",
+          "noise_fA": 10000,
+          "max_null_rejection_rate": 0.036376953125,
+          "worst_offset_mV": 0.0,
+          "maximum_upper95": 0.04156303558303134,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1,
+          "max_null_rejection_rate": 0.1796875,
+          "worst_offset_mV": 0.1,
+          "maximum_upper95": 0.18984507589413535,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 5,
+          "max_null_rejection_rate": 0.046875,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.052674401647462225,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 20,
+          "max_null_rejection_rate": 0.037109375,
+          "worst_offset_mV": 0.1,
+          "maximum_upper95": 0.0423412852636701,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 100,
+          "max_null_rejection_rate": 0.0302734375,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.03505574878518997,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1000,
+          "max_null_rejection_rate": 0.0380859375,
+          "worst_offset_mV": 0.1,
+          "maximum_upper95": 0.0433781659476512,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "symmetric_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 10000,
+          "max_null_rejection_rate": 0.035888671875,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.0410439138033113,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1,
+          "max_null_rejection_rate": 1.0,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 1.0,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 5,
+          "max_null_rejection_rate": 0.62109375,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.6336169489290053,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 20,
+          "max_null_rejection_rate": 0.06298828125,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.06958881459608322,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 100,
+          "max_null_rejection_rate": 0.035400390625,
+          "worst_offset_mV": 0.0,
+          "maximum_upper95": 0.04052455582069494,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 1000,
+          "max_null_rejection_rate": 0.037353515625,
+          "worst_offset_mV": -0.1,
+          "maximum_upper95": 0.0426005885473247,
+          "n_per_offset": 4096
+        },
+        {
+          "truth": "rectifying_pore_discrepancy",
+          "arm": "conventional_full_signed",
+          "noise_fA": 10000,
+          "max_null_rejection_rate": 0.03466796875,
+          "worst_offset_mV": 0.0,
+          "maximum_upper95": 0.03974506565009374,
+          "n_per_offset": 4096
+        }
+      ]
+    },
+    "F": {
+      "title": "Sensitivity to electrode nuisance rank",
+      "definition": "Matched truth, 100 mM, middle timing, independent 5 fA noise and the largest tested |A|. Endpoints are minima of six cellwise one-sided 95% detection-probability bounds over two signs and three offsets. With shared raw innovations, three unpaid arms clear the 80% gate only at the primary cutoff. The smaller cutoff retains the weak local electrode derivative with unrestricted coefficients that can exceed the physical linearization range.",
+      "image": "panels/panel_F.png",
+      "data": [
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            }
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9985383094126193,
+              "corresponding_rejections": 2048,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 1
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            }
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9962184267255717,
+              "corresponding_rejections": 2045,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": 0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 2
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.02430680552112379,
+              "corresponding_rejections": 62,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": 0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 1
+            }
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9955361294031849,
+              "corresponding_rejections": 2044,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 3
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.023429591082909977,
+              "corresponding_rejections": 60,
+              "corresponding_signed_amplitude_uC_m2": -21.42926795225876,
+              "corresponding_offset_mV": 0.0,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 2
+            }
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9935896566759437,
+              "corresponding_rejections": 2041,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 4
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.9935896566759437,
+              "corresponding_rejections": 2041,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

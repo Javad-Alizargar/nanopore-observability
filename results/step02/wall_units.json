@@ -1,0 +1,158 @@
+{
+  "source": {
+    "repository": "https://github.com/Javad-Alizargar/nanopore-da-pinn",
+    "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+    "configuration": "configs/surface_wall_0p036mC.yaml",
+    "corrected_wall_load": "https://github.com/Javad-Alizargar/nanopore-da-pinn/blob/59e74a7459aa4c1f1900411361f3d0a32e235b67/src/pnp_da_pinn/conservative.py#L48",
+    "legacy_sign_note": "https://github.com/Javad-Alizargar/nanopore-da-pinn/blob/59e74a7459aa4c1f1900411361f3d0a32e235b67/docs/numerical_solver_notes.md#L91"
+  },
+  "wall_convention": {
+    "normal": "n points outward from liquid into solid, radially for the cylinder.",
+    "maxwell_jump": "n·(D_solid-D_liquid)=σ and D_liquid=-ε_liquid∇φ. In the one-sided model n·D_solid=0, so σ=ε_liquid ∂φ/∂n.",
+    "dimensionless_input": "ψ=φ/V_T and r̃=r/R. Thus q=∂ψ/∂r̃=σR/(ε_liquid V_T). A physical sign extends to situations with nonzero solid flux only after incorporating that flux in the displacement jump.",
+    "code": "The discrete negative Laplacian moves a prescribed outward derivative into the positive load term radial_metric*q/w_last.",
+    "historical_disagreement": "The historical SG solver notes write a minus sign when mapping q to σ. That expression is inconsistent with the stated q radial derivative under this liquid-outward, zero-solid-flux convention.",
+    "change_radius": "For a fixed physical σ and fixed material/temperature, update q linearly with R. Holding q fixed instead changes σ in inverse proportion to R."
+  },
+  "material": {
+    "temperature_K": 298.15,
+    "relative_permittivity": 78.5,
+    "thermal_voltage_V": 0.025692579121493725,
+    "liquid_permittivity_F_m": 6.950537433048001e-10,
+    "bulk_salt_mM": 100.0
+  },
+  "pilot_at_5_nm": {
+    "nominal_q": -0.01,
+    "nominal_sigma_C_m2": -3.571544658709793e-05,
+    "nominal_sigma_mC_m2": -0.03571544658709793
+  },
+  "checks": [
+    {
+      "radius_nm": 3.0,
+      "sigma_prescribed_C_m2": -3.571544658709793e-05,
+      "wall_q_dimensionless": -0.006,
+      "sigma_recovered_gauss_C_m2": -3.571544658734735e-05,
+      "gauss_relative_error": 6.983552877381424e-12,
+      "active_wall_area_m2": 5.560618996853935e-16,
+      "prescribed_wall_charge_C": -1.9859999077333877e-20,
+      "axial_displacement_charge_C": -1.0016671981041949e-21,
+      "mobile_charge_C": 1.8858331879368373e-20,
+      "wall_mid_potential_V": -6.0250689591582344e-05,
+      "wall_mid_cation_relative_to_bath": 1.0023478137542623,
+      "wall_mid_anion_relative_to_bath": 0.9976576855636664,
+      "max_zero_bias_current_A": 7.52019505833646e-24,
+      "manufactured_phi_max_error_V": 8.829293565259903e-16,
+      "fixed_point_residual_inf": 1.2079837997946985e-12
+    },
+    {
+      "radius_nm": 3.0,
+      "sigma_prescribed_C_m2": 3.571544658709793e-05,
+      "wall_q_dimensionless": 0.006,
+      "sigma_recovered_gauss_C_m2": 3.571544658734735e-05,
+      "gauss_relative_error": 6.983552877381424e-12,
+      "active_wall_area_m2": 5.560618996853935e-16,
+      "prescribed_wall_charge_C": 1.9859999077333877e-20,
+      "axial_displacement_charge_C": 1.0016671981041949e-21,
+      "mobile_charge_C": -1.8858331879368373e-20,
+      "wall_mid_potential_V": 6.0250689591582344e-05,
+      "wall_mid_cation_relative_to_bath": 0.9976576855636664,
+      "wall_mid_anion_relative_to_bath": 1.0023478137542623,
+      "max_zero_bias_current_A": 7.739641489614557e-24,
+      "manufactured_phi_max_error_V": 8.829293565259903e-16,
+      "fixed_point_residual_inf": 1.2079837997946985e-12
+    },
+    {
+      "radius_nm": 5.0,
+      "sigma_prescribed_C_m2": -3.571544658709793e-05,
+      "wall_q_dimensionless": -0.01,
+      "sigma_recovered_gauss_C_m2": -3.5715446586965405e-05,
+      "gauss_relative_error": 3.710534221445026e-12,
+      "active_wall_area_m2": 9.26769832808989e-16,
+      "prescribed_wall_charge_C": -3.3099998462223124e-20,
+      "axial_displacement_charge_C": -1.6694453900677756e-21,
+      "mobile_charge_C": 3.143055307203253e-20,
+      "wall_mid_potential_V": -5.4646660239579505e-05,
+      "wall_mid_cation_relative_to_bath": 1.0021292068959005,
+      "wall_mid_anion_relative_to_bath": 0.997875316993796,
+      "max_zero_bias_current_A": 6.679637886062472e-24,
+      "manufactured_phi_max_error_V": 6.042766927030069e-16,
+      "fixed_point_residual_inf": 4.199004425414765e-13
+    },
+    {
+      "radius_nm": 5.0,
+      "sigma_prescribed_C_m2": 3.571544658709793e-05,
+      "wall_q_dimensionless": 0.01,
+      "sigma_recovered_gauss_C_m2": 3.5715446586965405e-05,
+      "gauss_relative_error": 3.710534221445026e-12,
+      "active_wall_area_m2": 9.26769832808989e-16,
+      "prescribed_wall_charge_C": 3.3099998462223124e-20,
+      "axial_displacement_charge_C": 1.6694453900677756e-21,
+      "mobile_charge_C": -3.143055307203253e-20,
+      "wall_mid_potential_V": 5.4646660239579505e-05,
+      "wall_mid_cation_relative_to_bath": 0.997875316993796,
+      "wall_mid_anion_relative_to_bath": 1.0021292068959005,
+      "max_zero_bias_current_A": 6.77888634752452e-24,
+      "manufactured_phi_max_error_V": 6.042766927030069e-16,
+      "fixed_point_residual_inf": 4.199004425414765e-13
+    },
+    {
+      "radius_nm": 8.0,
+      "sigma_prescribed_C_m2": -3.571544658709793e-05,
+      "wall_q_dimensionless": -0.016,
+      "sigma_recovered_gauss_C_m2": -3.571544658712158e-05,
+      "gauss_relative_error": 6.621549538703861e-13,
+      "active_wall_area_m2": 1.4828317324943825e-15,
+      "prescribed_wall_charge_C": -5.2959997539557004e-20,
+      "axial_displacement_charge_C": -2.671112651509796e-21,
+      "mobile_charge_C": 5.028888488808228e-20,
+      "wall_mid_potential_V": -5.167400873248187e-05,
+      "wall_mid_cation_relative_to_bath": 1.0020132664698935,
+      "wall_mid_anion_relative_to_bath": 0.997990778628121,
+      "max_zero_bias_current_A": 1.0718195443999678e-23,
+      "manufactured_phi_max_error_V": 8.059416849170997e-16,
+      "fixed_point_residual_inf": 8.002328183778773e-14
+    },
+    {
+      "radius_nm": 8.0,
+      "sigma_prescribed_C_m2": 3.571544658709793e-05,
+      "wall_q_dimensionless": 0.016,
+      "sigma_recovered_gauss_C_m2": 3.571544658712158e-05,
+      "gauss_relative_error": 6.621549538703861e-13,
+      "active_wall_area_m2": 1.4828317324943825e-15,
+      "prescribed_wall_charge_C": 5.2959997539557004e-20,
+      "axial_displacement_charge_C": 2.671112651509796e-21,
+      "mobile_charge_C": -5.028888488808228e-20,
+      "wall_mid_potential_V": 5.167400873248187e-05,
+      "wall_mid_cation_relative_to_bath": 0.997990778628121,
+      "wall_mid_anion_relative_to_bath": 1.0020132664698935,
+      "max_zero_bias_current_A": 1.0660490288990644e-23,
+      "manufactured_phi_max_error_V": 8.059416849170997e-16,
+      "fixed_point_residual_inf": 8.002328183778773e-14
+    }
+  ],
+  "maxima": {
+    "gauss_relative_error": 6.983552877381424e-12,
+    "manufactured_phi_max_error_V": 8.829293565259903e-16,
+    "zero_bias_current_A": 1.0718195443999678e-23
+  },
+  "gauss_balance": "D_axial_out·A - Q_wall = Q_mobile, with a prescribed liquid-wall outward displacement D_n=-σ and active axial wall cells. Axial reservoir displacement is included.",
+  "evidence_scope": "This verifies the interpretation of a flux boundary in the corrected, ideal, constant-permittivity, one-sided model. It does not measure a material's surface charge, infer charge in a dielectric-solid model, or generalize this radial scaling to tapered geometry.",
+  "references": [
+    {
+      "source": "https://faculty.ece.illinois.edu/rao/emlectures/Electric/Maxell/Maxell/data/notes.htm",
+      "locator": "Equations 1.44c and 1.45c",
+      "support": "Normal-displacement jump equals the free interfacial charge with the normal orientation stated for the two media."
+    },
+    {
+      "source": "https://doi.org/10.1016/j.jcp.2020.109915",
+      "support": "An independent PNP finite-element precedent for explicit membrane surface charge. The sign of the CPC wall input is derived directly, not transferred from another code's convention.",
+      "openalex_status": 200,
+      "openalex_record": {
+        "id": "https://openalex.org/W3093414199",
+        "doi": "https://doi.org/10.1016/j.jcp.2020.109915",
+        "title": "A finite element iterative solver for a PNP ion channel model with Neumann boundary condition and membrane surface charge",
+        "publication_year": 2020
+      }
+    }
+  ]
+}

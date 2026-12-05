@@ -1,0 +1,11 @@
+{
+  "purpose": "Secondary sensitivity triggered by the observed near-collinearity of the two offset basis columns under the original frozen rank rule. Retain the weak electrode basis direction to distinguish nominal finite-rank detection from unrestricted two-offset profiling.",
+  "timing": "Specified after examination of the primary singular values and results and before the sensitivity run. The primary benchmark remains the frozen comparison. Do not use this sensitivity to tune the primary cutoff or select a schedule.",
+  "overrides": {
+    "version": "0.3.1-stage3-rank-sensitivity",
+    "projection_relative_cutoff": 1e-11
+  },
+  "same_random_streams": "Use the same raw standard-normal innovations by cell as the primary benchmark to isolate the projection change. The two benchmark runs are paired sensitivity measures. Calibration, held-out null and held-out alternative streams remain disjoint within each run.",
+  "interpretation": "The weak direction is a local electrode derivative fitted with an unrestricted coefficient. A small rank cutoff can correspond to voltage shifts outside the domain of the linearized physical model. Treat the loss of signal as a sensitivity to the nuisance column space and motivate physically bounded or independent offset calibration.",
+  "report": "Report every evaluated scenario, and pair primary versus sensitivity for the matched model and the zero-contrast stress cases. The comparison is descriptive."
+}

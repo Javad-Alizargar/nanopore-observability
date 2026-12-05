@@ -1,0 +1,153 @@
+{
+  "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+  "grid": [
+    41,
+    121
+  ],
+  "solver_tolerance": 2.5e-11,
+  "input_definition": "Fixed physical mean wall charge. Fraction f multiplies the first axial odd harmonic in sigma(z)=sigma0[1+f cos(pi z/L)]. The signed physical coefficient is sigma0*f.",
+  "terminal_definition": "Effective command is Vcmd + electrode offset. Effective command equals pore voltage plus R_access times ionic current. A separate current readout offset is added after solving voltage balance.",
+  "limitations": "Axisymmetric straight pore and equal baths. Access is a lumped symmetric Maxwell\u2013Hall term using ideal Nernst\u2013Einstein bulk conductivity rather than a resolved access region or calibrated conductivity. Electrode and readout offsets are scenarios. Curves are used within the simulated bias range.",
+  "salt_mM": [
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "radii_nm": [
+    4.75,
+    5.0,
+    5.25
+  ],
+  "fractions": [
+    0.0,
+    0.15,
+    0.3,
+    0.6
+  ],
+  "bulk_conductivity_model_S_m": {
+    "10.0": 0.1498395600295102,
+    "100.0": 1.4983956002951022,
+    "1000.0": 14.983956002951023
+  },
+  "nominal_hall_series_ohm": {
+    "10.0": 667380496.7146556,
+    "100.0": 66738049.67146557,
+    "1000.0": 6673804.967146556
+  },
+  "direct_table_solves": 315,
+  "reflection_derived_rows": 306,
+  "direct_holdout_solves": 89,
+  "maximum_relative_holdout_pair_error": 4.523644411201697e-05,
+  "maximum_direct_voltage_balance_residual_V": 4.3021142204224816e-16,
+  "maximum_axial_current_range_A": 1.2309520481370649e-21,
+  "direct_terminal_holdouts": [
+    {
+      "salt_mM": 10.0,
+      "commanded_mV": 17.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 667380496.7146556,
+      "surrogate_pair_contrast_fA": 2.1524172092859684,
+      "direct_pair_contrast_fA": 2.152319845989544,
+      "absolute_pair_error_fA": 9.736329642429098e-05,
+      "relative_pair_error": 4.523644411201697e-05,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 3.469446951953614e-17
+    },
+    {
+      "salt_mM": 10.0,
+      "commanded_mV": 37.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 667380496.7146556,
+      "surrogate_pair_contrast_fA": 10.125255331094797,
+      "direct_pair_contrast_fA": 10.125101165850971,
+      "absolute_pair_error_fA": 0.00015416524382594332,
+      "relative_pair_error": 1.522604478717684e-05,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 4.3021142204224816e-16
+    },
+    {
+      "salt_mM": 10.0,
+      "commanded_mV": 50.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 667380496.7146556,
+      "surrogate_pair_contrast_fA": 18.35726226406447,
+      "direct_pair_contrast_fA": 18.357128905647453,
+      "absolute_pair_error_fA": 0.00013335841701689333,
+      "relative_pair_error": 7.264666370342176e-06,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 9.020562075079397e-17
+    },
+    {
+      "salt_mM": 100.0,
+      "commanded_mV": 17.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 66738049.67146557,
+      "surrogate_pair_contrast_fA": 3.328911972837478,
+      "direct_pair_contrast_fA": 3.328890877993486,
+      "absolute_pair_error_fA": 2.10948439920422e-05,
+      "relative_pair_error": 6.336898614338863e-06,
+      "direct_solves": 9,
+      "maximum_direct_balance_residual_V": 1.5959455978986625e-16
+    },
+    {
+      "salt_mM": 100.0,
+      "commanded_mV": 37.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 66738049.67146557,
+      "surrogate_pair_contrast_fA": 15.753856687490305,
+      "direct_pair_contrast_fA": 15.753822223669243,
+      "absolute_pair_error_fA": 3.4463821062757916e-05,
+      "relative_pair_error": 2.187648214728356e-06,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 3.5388358909926865e-16
+    },
+    {
+      "salt_mM": 100.0,
+      "commanded_mV": 50.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 66738049.67146557,
+      "surrogate_pair_contrast_fA": 28.73984325110452,
+      "direct_pair_contrast_fA": 28.739812459047723,
+      "absolute_pair_error_fA": 3.079205679767938e-05,
+      "relative_pair_error": 1.071407715048801e-06,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 2.220446049250313e-16
+    },
+    {
+      "salt_mM": 1000.0,
+      "commanded_mV": 17.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 6673804.967146556,
+      "surrogate_pair_contrast_fA": 3.7405494471873375,
+      "direct_pair_contrast_fA": 3.740546770534273,
+      "absolute_pair_error_fA": 2.6766530645261355e-06,
+      "relative_pair_error": 7.155780234085461e-07,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 6.938893903907228e-17
+    },
+    {
+      "salt_mM": 1000.0,
+      "commanded_mV": 37.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 6673804.967146556,
+      "surrogate_pair_contrast_fA": 17.717138522260754,
+      "direct_pair_contrast_fA": 17.717134081128044,
+      "absolute_pair_error_fA": 4.441132709587237e-06,
+      "relative_pair_error": 2.506687983085169e-07,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 2.220446049250313e-16
+    },
+    {
+      "salt_mM": 1000.0,
+      "commanded_mV": 50.0,
+      "bidirectional_pair_fraction": 0.6,
+      "series_resistance_ohm": 6673804.967146556,
+      "surrogate_pair_contrast_fA": 32.35047325419597,
+      "direct_pair_contrast_fA": 32.35046933522102,
+      "absolute_pair_error_fA": 3.918974947225706e-06,
+      "relative_pair_error": 1.211412083891775e-07,
+      "direct_solves": 10,
+      "maximum_direct_balance_residual_V": 8.326672684688674e-17
+    }
+  ]
+}

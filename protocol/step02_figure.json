@@ -1,0 +1,77 @@
+{
+  "status": "Step 2 validation figure, a candidate for the main measurement-model figure. All values use qualified forward or externally referenced sources. Locked Figure 2 is reserved for the paper stage.",
+  "panels": [
+    {
+      "id": "2A",
+      "title": "Dimensional wall sign and radius scaling",
+      "test": "Recompute both signs from Gauss balance at three radii. Show fixed physical wall charge produces a q linear in radius under the verified interface convention.",
+      "x": "Pore radius (nm)",
+      "y": "CPC wall boundary input q",
+      "sources": [
+        "U08",
+        "U09"
+      ]
+    },
+    {
+      "id": "2B",
+      "title": "Odd charge signal and electrode-voltage offset",
+      "test": "At ±50 mV compare one-half of the distinction between the two mirror profiles to the even-current change induced by an illustrative +0.1 mV offset in the uniform profile. Signal and offset must use the same salt and access operator.",
+      "x": "Salt (mM)",
+      "y": "Absolute current contribution (fA)",
+      "sources": [
+        "U03",
+        "U04"
+      ]
+    },
+    {
+      "id": "2C",
+      "title": "Sensitivity to access at fixed physical wall charge",
+      "test": "Use independently checked terminal roots. Show how an ideal Hall series multiplier changes the pair contrast while keeping salt-specific bulk conductivity and radius fixed. The 1× multiplier is a reference scenario.",
+      "x": "Hall series multiplier",
+      "y": "Absolute modeled contrast (fA)",
+      "sources": [
+        "U01",
+        "U02"
+      ]
+    },
+    {
+      "id": "2D",
+      "title": "Nuisance-projected sensitivity across bias schedules",
+      "test": "Report the fraction of squared odd response retained after fitting radius/access and unknown electrode/readout offsets under identity weighting. The one-magnitude symmetric pair must fail the additive-offset control. Show the plotting floor separately from numeric results, and leave voltage-offset drift calibration to future data.",
+      "x": "Bias schedule and salt coverage",
+      "y": "Fraction of squared sensitivity retained",
+      "sources": [
+        "U03",
+        "U04",
+        "U05"
+      ]
+    },
+    {
+      "id": "2E",
+      "title": "Axial and radial refinement of a fixed contrast",
+      "test": "Compare direct signed changes on radial-only, axial-only and joint meshes with the fixed wall input and same solver tolerance. Use the finer-grid contrast as a reference discrepancy, not a formal error bound. Preserve even-mode sign and any instability openly.",
+      "x": "Grid or refinement comparison",
+      "y": "Mode-specific terminal current contrast (fA)",
+      "sources": [
+        "U08",
+        "U09"
+      ]
+    },
+    {
+      "id": "2F",
+      "title": "Same number of readings can cost different time",
+      "test": "Recompute each event count and seconds using one openly declared scenario. Compare equal reading counts with distinct salt transitions and calibration costs. Include external trace timing separately from scenario clocks and do not use the projected costs as measured protocol time.",
+      "x": "Timing scenario and protocol",
+      "y": "Elapsed seconds (scenario)",
+      "sources": [
+        "U06",
+        "U07"
+      ]
+    }
+  ],
+  "validation": [
+    "Direct terminal roots provide independent checks of the PCHIP operator on a fixed odd pair at held-out commands and the nominal series setting. Original FV solution and independent circuit algebra are tested separately.",
+    "Check whether profiling electrode offsets is physically separable from unknown odd charge for each planned observation pattern. Keep the sensitivity projection local and conditional on shared contrast at all salts.",
+    "Report whether an external trace provides gain/current units, signs, salt, bandwidth, and plateau timing. Use only supported measurements and explicitly scope all transfer."
+  ]
+}

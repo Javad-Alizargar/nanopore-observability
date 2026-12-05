@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this release, cite the version that you used."
+title: "Detecting and attributing axial wall charge in solid-state nanopores: reproducibility data and code"
+type: software
+authors:
+  - given-names: Javad
+    family-names: Alizargar
+    orcid: https://orcid.org/0000-0003-2966-1315
+version: 1.0.0
+repository-code: https://github.com/Javad-Alizargar/nanopore-observability

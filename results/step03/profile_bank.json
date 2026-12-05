@@ -1,0 +1,145 @@
+{
+  "input_source_revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+  "input_source_sha256": {
+    "pore_iv_curves.csv": "784c2dc72ff04191860ebdc3902434d233c9268462ea46bb5848a00a63aa7b5d",
+    "terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "terminal_sensitivity.json": "de09dd99feab19254f0b97f675626815c35b106c963f38663a13e89b1602aa9c"
+  },
+  "profile_bank_npz_sha256": "8be0f310164a4853ba341d5bd61e43e5a04c9ba44582854075b83708e0f4070b",
+  "axes": {
+    "mean_fA": [
+      "radius_nm",
+      "access_multiplier",
+      "amplitude_uC_m2",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "voltage_offset_fA_per_mV": [
+      "radius_nm",
+      "access_multiplier",
+      "amplitude_uC_m2",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "truth_mean_fA": [
+      "truth_name",
+      "amplitude_uC_m2",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "truth_voltage_offset_fA_per_mV": [
+      "truth_name",
+      "amplitude_uC_m2",
+      "salt_mM",
+      "voltage_mV"
+    ]
+  },
+  "sigma0_uC_m2": -35.71544658709793,
+  "amplitude_definition": "The physical signed coefficient of cos(pi*z/L) is sigma0 times fraction. The mean sigma0 is negative so the fraction and physical amplitude have opposite signs.",
+  "hypothesis_grid": "All seven signed fractions in the bank are exact Step 2 amplitude knots at 5 nm. The bank uses those discrete hypotheses only; it does not optimize or extrapolate amplitude. The optional in-range interpolator in the generating script constructs PCHIP across the seven supplied amplitudes at each pore voltage, returns the stored curve at an exact nominal knot, and has symmetry checks but no independent PNP validation between amplitude knots.",
+  "voltage_operator": "Step 2 monotone voltage interpolation and bracketed terminal balance. All commands stay within the sampled pore-voltage domain. Local voltage-offset derivatives use implicit differentiation; large offset effects need a new terminal solve. A constant additive readout offset has unit derivative when both mean and offset are expressed in fA.",
+  "fitted_geometry": "Exact sampled uniform curves at the three fitting radii, plus the corresponding 5 nm profile response. The charged-radius interaction at non-reference radius is an additive approximation because Step 2 solved the nonuniform wall only at 5 nm. The effective two-sided access multiplier modifies a lumped nominal resistance. The fitted grid has no implied posterior, calibration, or uncertainty interval.",
+  "truth_recipe": "Off-grid uniform pore currents are interpolated linearly in radius per pore voltage. The 5 nm profile increment is multiplied per salt by profile_response_scale. That scale is (R/5 nm)^2 for the off-grid geometry/access case. At pore-voltage knots let b=V_pore/(50 mV). The perturbations multiply the uniform baseline by 1+cubic_relative_at_50mV*b^2 and add even_current_at_50mV_fA*b^2, converted to A. The perturbations enter before the terminal balance. Cases beyond matched_nominal are held out from the fitted grid or fitted model form. They use the Step 2 curves as a shared base and are synthetic sensitivity tests, with no independent PNP solves or device calibration. The last case can produce even current at a uniform wall.",
+  "truth_cases": [
+    {
+      "name": "matched_nominal",
+      "radius_nm": 5.0,
+      "access_multiplier": 1.0,
+      "profile_response_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "cubic_relative_at_50mV": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "even_current_at_50mV_fA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "off_grid_geometry_access",
+      "radius_nm": 5.125,
+      "access_multiplier": 1.125,
+      "profile_response_scale": [
+        1.050625,
+        1.050625,
+        1.050625
+      ],
+      "cubic_relative_at_50mV": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "even_current_at_50mV_fA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "symmetric_pore_discrepancy",
+      "radius_nm": 4.875,
+      "access_multiplier": 0.875,
+      "profile_response_scale": [
+        0.9,
+        1.05,
+        0.95
+      ],
+      "cubic_relative_at_50mV": [
+        0.002,
+        -0.002,
+        0.002
+      ],
+      "even_current_at_50mV_fA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rectifying_pore_discrepancy",
+      "radius_nm": 4.875,
+      "access_multiplier": 0.875,
+      "profile_response_scale": [
+        0.9,
+        1.05,
+        0.95
+      ],
+      "cubic_relative_at_50mV": [
+        0.002,
+        -0.002,
+        0.002
+      ],
+      "even_current_at_50mV_fA": [
+        5.0,
+        10.0,
+        15.0
+      ]
+    }
+  ],
+  "checks": {
+    "source_pore_current_knot_count": 621,
+    "maximum_source_pore_current_knot_error_fA": 4.1359030627651384e-10,
+    "three_frozen_step2_nominal_50mV_contrasts_fA": [
+      18.357262264064047,
+      28.739843251096318,
+      32.35047325422056
+    ],
+    "step2_direct_terminal_holdout_count": 9,
+    "maximum_relative_error_against_step2_direct_holdouts": 4.523644407384583e-05,
+    "maximum_fitted_reflection_error_fA": 2.490500326230851e-09,
+    "maximum_symmetric_truth_reflection_error_fA": 1.511574729493183e-09,
+    "maximum_nominal_relative_voltage_derivative_check_error": 1.6112212716050615e-12,
+    "uniform_wall_rectifying_truth_even_current_at_50mV_fA": [
+      2.726808106259341,
+      5.466735214620712,
+      8.180035143275745
+    ],
+    "maximum_terminal_voltage_balance_residual_V": 1.1102230246251565e-16
+  }
+}

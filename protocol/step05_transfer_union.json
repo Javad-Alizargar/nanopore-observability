@@ -1,0 +1,32 @@
+{
+  "version": "step05-transfer-union-exploratory-v1",
+  "status": "Exploratory comparison specified after the primary Step 5 benchmark and before these simulations. Use the frozen Step 4 schedules and unchanged elapsed cost.",
+  "design": {
+    "paid_winner_key": "paid_rectification_control",
+    "baseline_arm": "baseline_100mM_full_signed_rectification_control",
+    "terminal_noise_fA": 5.0,
+    "terminal_rho": 0.0,
+    "control_noise_fA": 2.0,
+    "reference_salt_mM": 100.0,
+    "reference_command_mV": 50.0
+  },
+  "models": [
+    {"gain": 1.0, "leakage": 0.0},
+    {"gain": 0.75, "leakage": 0.0},
+    {"gain": 1.0, "leakage": 0.25},
+    {"gain": 0.75, "leakage": 0.25}
+  ],
+  "control_model": "The paid control has mean g*b + k*W. The nominal terminal rectification template has scale b in fA. W is the signed half-sum of the wall-minus-uniform terminal currents at ±50 mV and 100 mM, calculated at each radius, access setting and wall amplitude for the fit, and from fresh finite-volume truth for validation. Gain g and leakage k are dimensionless. Transfer uncertainty only changes the control mean.",
+  "calibration": "Inherit the target coverage, draw counts, offset grids and tolerance failure budget from Step 5. Recalibrate every transfer model and amplitude over the nine radius/access nodes and three declared offsets with a fresh seed, one shared binomial-tail union bound across both arms and all menu models, and the same bounded likelihood fit. Use independent calibration and validation roles. The ideal-only comparator is the first model, calibrated within the same family.",
+  "truth_cases": [
+    {"name": "fine_grid_nominal", "geometry": "fine_grid_nominal", "gain": 1.0, "leakage": 0.0},
+    {"name": "fine_grid_off_geometry", "geometry": "fine_grid_off_geometry", "gain": 1.0, "leakage": 0.0},
+    {"name": "offgrid_gain_error", "geometry": "fine_grid_off_geometry", "gain": 0.75, "leakage": 0.0},
+    {"name": "offgrid_wall_leakage", "geometry": "fine_grid_off_geometry", "gain": 1.0, "leakage": 0.25},
+    {"name": "offgrid_combined_transfer", "geometry": "fine_grid_off_geometry", "gain": 0.75, "leakage": 0.25}
+  ],
+  "validation": "Reuse the same simulated raw observations across all fitted transfer models within a truth cell. Pair raw innovations across transfer stresses at the same fresh geometry, amplitude, offset and rectification scale. Calculate per-cell exact one-sided binomial bounds; summarize the minimum lower coverage bound and maximum upper false-nonzero bound across the respective cells.",
+  "decision_rule": "Use the first branch alone for ideal_fixed and the set union of all branches for transfer_union. Keep the original seven signed levels. Use the Step 5 decision rule for zero, nonzero and direction. Both methods omit the absolute-fit flag and full-grid model-inadequacy override, to isolate widening from transfer uncertainty. No counterfeit alias family is fitted or evaluated here.",
+  "limits": "The union contains each candidate transfer-model set. Pointwise validity for a correctly specified calibration cell of any menu member transfers to the union, without selecting the correct model. The guarantee pertains to the finite calibration bank, covariance and transfer menu. Fresh finite-volume truth measures cross-discretization performance and off-grid behavior. These results do not establish coverage for continuous gain/leakage, blind aliases, unknown control physics or a target device.",
+  "seed": 520260451
+}

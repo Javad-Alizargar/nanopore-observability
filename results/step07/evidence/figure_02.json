@@ -1,0 +1,1113 @@
+{
+  "figure_id": "2",
+  "figure_title": "Terminal current, offset sensitivity and nuisance alignment",
+  "assembled_figure": "figures/figure_02.png",
+  "vector_figure": "figures/figure_02.svg",
+  "input_sha256": {
+    "results/step02/pore_iv_curves.csv": "784c2dc72ff04191860ebdc3902434d233c9268462ea46bb5848a00a63aa7b5d",
+    "results/step02/series_access_scenarios.csv": "22455fb326b586280f81b52f0fb6a20717f68546ae55ec5ec49956b7b40d5d31",
+    "results/step02/terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "results/step02/terminal_sensitivity.json": "de09dd99feab19254f0b97f675626815c35b106c963f38663a13e89b1602aa9c",
+    "results/step03/benchmark_cells.csv": "8e89ad47aa4eeefb400e78b15f2773157ed4ccec61cc27566feb8e1ccd36f4a2",
+    "results/step03/panel_evidence.json": "7b10f161f51b755df70fefd115559e4ff6f66a716bed5e18ad1ec2b540f6e956",
+    "results/step03/rank_sensitivity_cells.csv": "78efd798c3d07b82a8374d54155bac65496cadbca73d9de356b4973455de7b10"
+  },
+  "panels": {
+    "A": {
+      "id": "2A",
+      "title": "Voltage divides across pore and access",
+      "definition": "Uniform wall at 100 mM and 5 nm radius, with zero offsets. Positive current is left to right. The gray diagonal is the imposed command. The circuit uses $V_{\\mathrm{cmd}}=V_p+IR_a$ and $R_a=(2R\\kappa)^{-1}$ for the two equal Hall resistances in series. The access drop has the sign of $I$.",
+      "image": "panels/2A.png",
+      "data": {
+        "columns": [
+          "salt_mM",
+          "command_mV",
+          "pore_mV",
+          "access_mV",
+          "current_A",
+          "nominal_hall_ohm"
+        ],
+        "rows": [
+          [
+            10.0,
+            -50.0,
+            -39.626662515271704,
+            -10.373337484728294,
+            -1.554336324749314e-11,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            -40.0,
+            -31.70133116207637,
+            -8.298668837923625,
+            -1.2434688875050829e-11,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            -30.0,
+            -23.775999055150795,
+            -6.224000944849203,
+            -9.326015631994605e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            -20.0,
+            -15.850666364633184,
+            -4.149333635366818,
+            -6.217343263390123e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            -10.0,
+            -7.925333282579321,
+            -2.0746667174206794,
+            -3.1086714814618283e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            3.106872182098021e-16,
+            4.655323608334919e-28,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            10.0,
+            7.925333282579321,
+            2.074666717420679,
+            3.108671481461828e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            20.0,
+            15.850666364633181,
+            4.149333635366817,
+            6.217343263390121e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            30.0,
+            23.775999055150795,
+            6.224000944849202,
+            9.326015631994603e-12,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            40.0,
+            31.70133116207637,
+            8.298668837923625,
+            1.2434688875050829e-11,
+            667380496.7146556
+          ],
+          [
+            10.0,
+            50.0,
+            39.626662515271704,
+            10.373337484728298,
+            1.5543363247493145e-11,
+            667380496.7146556
+          ],
+          [
+            100.0,
+            -50.0,
+            -39.62604707243242,
+            -10.373952927567577,
+            -1.5544285424335753e-10,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            -40.0,
+            -31.70083766961429,
+            -8.29916233038571,
+            -1.2435428321984797e-10,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            -30.0,
+            -23.775628259048865,
+            -6.224371740951134,
+            -9.326571231242345e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            -20.0,
+            -15.850418842608912,
+            -4.149581157391089,
+            -6.217714149302266e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            -10.0,
+            -7.9252094222893135,
+            -2.074790577710688,
+            -3.108857073175428e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            0.0,
+            0.0,
+            -6.243549637227817e-18,
+            -9.355307306646243e-29,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            10.0,
+            7.9252094222893135,
+            2.074790577710687,
+            3.1088570731754266e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            20.0,
+            15.850418842608912,
+            4.149581157391088,
+            6.217714149302265e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            30.0,
+            23.775628259048865,
+            6.224371740951134,
+            9.326571231242345e-11,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            40.0,
+            31.70083766961429,
+            8.29916233038571,
+            1.2435428321984797e-10,
+            66738049.67146557
+          ],
+          [
+            100.0,
+            50.0,
+            39.62604707243242,
+            10.37395292756758,
+            1.5544285424335756e-10,
+            66738049.67146557
+          ],
+          [
+            1000.0,
+            -50.0,
+            -39.62596078291885,
+            -10.374039217081153,
+            -1.554441472016325e-09,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            -40.0,
+            -31.70076862638778,
+            -8.299231373612221,
+            -1.2435531776051632e-09,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            -30.0,
+            -23.77557646982191,
+            -6.22442353017809,
+            -9.32664883199216e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            -20.0,
+            -15.850384313229124,
+            -4.1496156867708756,
+            -6.217765887973019e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            -10.0,
+            -7.925192156619007,
+            -2.0748078433809947,
+            -3.1088829439798524e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            0.0,
+            0.0,
+            5.0439774689524085e-15,
+            7.557873647465915e-25,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            10.0,
+            7.925192156619007,
+            2.074807843380994,
+            3.1088829439798514e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            20.0,
+            15.850384313229124,
+            4.149615686770876,
+            6.21776588797302e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            30.0,
+            23.77557646982191,
+            6.2244235301780915,
+            9.326648831992161e-10,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            40.0,
+            31.70076862638778,
+            8.299231373612221,
+            1.2435531776051632e-09,
+            6673804.967146556
+          ],
+          [
+            1000.0,
+            50.0,
+            39.62596078291885,
+            10.374039217081155,
+            1.5544414720163251e-09,
+            6673804.967146556
+          ]
+        ]
+      }
+    },
+    "B": {
+      "id": "2B",
+      "title": "Access attenuates the wall signature",
+      "definition": "Compute I(f=+0.60)\u2212I(f=\u22120.60) in fA at the same +50 mV terminal command, fixed physical wall mean and 5 nm radius. Markers show simulated contrasts for selected dimensionless multipliers m of the ideal symmetric two-sided Hall resistance m/(2R\u03ba). The vertical line is the ideal 1\u00d7 reference.",
+      "image": "panels/2B.png",
+      "data": {
+        "columns": [
+          "salt_mM",
+          "hall_multiplier",
+          "odd_pair_contrast_fA",
+          "uniform_current_pA"
+        ],
+        "rows": [
+          [
+            10.0,
+            0.0,
+            36.533457419107435,
+            19.612259304504757
+          ],
+          [
+            10.0,
+            0.25,
+            30.287749949729914,
+            18.407587851977173
+          ],
+          [
+            10.0,
+            0.5,
+            25.39876728791205,
+            17.34234481286398
+          ],
+          [
+            10.0,
+            0.75,
+            21.49906853702487,
+            16.393648175523047
+          ],
+          [
+            10.0,
+            1.0,
+            18.357262264064047,
+            15.543363247493145
+          ],
+          [
+            10.0,
+            1.25,
+            15.797496270166448,
+            14.776932181669146
+          ],
+          [
+            10.0,
+            1.5,
+            13.691281541745411,
+            14.082533550291586
+          ],
+          [
+            10.0,
+            2.0,
+            10.479830718501034,
+            12.872703696431785
+          ],
+          [
+            100.0,
+            0.0,
+            57.6604929008754,
+            196.13722056590632
+          ],
+          [
+            100.0,
+            0.25,
+            47.67787376543856,
+            184.0887795314986
+          ],
+          [
+            100.0,
+            0.5,
+            39.897404624323826,
+            173.43491037087068
+          ],
+          [
+            100.0,
+            0.75,
+            33.71092469917494,
+            163.9467327566672
+          ],
+          [
+            100.0,
+            1.0,
+            28.739843251096318,
+            155.44285424335754
+          ],
+          [
+            100.0,
+            1.25,
+            24.699690747220302,
+            147.77766165891086
+          ],
+          [
+            100.0,
+            1.5,
+            21.38242732558865,
+            140.83291394572515
+          ],
+          [
+            100.0,
+            2.0,
+            16.33616363684996,
+            128.73337469871132
+          ],
+          [
+            1000.0,
+            0.0,
+            64.9810121699702,
+            1961.3927855937861
+          ],
+          [
+            1000.0,
+            0.25,
+            53.710405132267624,
+            1840.905926116713
+          ],
+          [
+            1000.0,
+            0.5,
+            44.93165587820113,
+            1734.365197812268
+          ],
+          [
+            1000.0,
+            0.75,
+            37.954638773342595,
+            1639.4817097845416
+          ],
+          [
+            1000.0,
+            1.0,
+            32.35047325422056,
+            1554.4414720163252
+          ],
+          [
+            1000.0,
+            1.25,
+            27.797432380728424,
+            1477.7883029662542
+          ],
+          [
+            1000.0,
+            1.5,
+            24.060202211141586,
+            1408.3397536577115
+          ],
+          [
+            1000.0,
+            2.0,
+            18.37698628893122,
+            1287.3426162692572
+          ]
+        ]
+      }
+    },
+    "C": {
+      "id": "2C",
+      "title": "Terminal interpolation versus direct roots",
+      "definition": "Nine mirror-pair comparisons use 18 terminal roots, two for the signed f=\u00b10.60 pair at each salt and command. The commands are 17, 37 and 50 mV at 5 nm radius and nominal Hall load. The interpolation and holdouts share salt, wall mode, 41 \u00d7 121 mesh, solver tolerance and zero offsets. Relative error divides absolute contrast error by the direct magnitude.",
+      "image": "panels/2C.png",
+      "data": {
+        "records": [
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 2.1524172092859684,
+            "direct_pair_contrast_fA": 2.152319845989544,
+            "absolute_pair_error_fA": 9.736329642429098e-05,
+            "relative_pair_error": 4.523644411201697e-05,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 3.469446951953614e-17
+          },
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 10.125255331094797,
+            "direct_pair_contrast_fA": 10.125101165850971,
+            "absolute_pair_error_fA": 0.00015416524382594332,
+            "relative_pair_error": 1.522604478717684e-05,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 4.3021142204224816e-16
+          },
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 18.35726226406447,
+            "direct_pair_contrast_fA": 18.357128905647453,
+            "absolute_pair_error_fA": 0.00013335841701689333,
+            "relative_pair_error": 7.264666370342176e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 9.020562075079397e-17
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 3.328911972837478,
+            "direct_pair_contrast_fA": 3.328890877993486,
+            "absolute_pair_error_fA": 2.10948439920422e-05,
+            "relative_pair_error": 6.336898614338863e-06,
+            "direct_solves": 9,
+            "maximum_direct_balance_residual_V": 1.5959455978986625e-16
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 15.753856687490305,
+            "direct_pair_contrast_fA": 15.753822223669243,
+            "absolute_pair_error_fA": 3.4463821062757916e-05,
+            "relative_pair_error": 2.187648214728356e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 3.5388358909926865e-16
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 28.73984325110452,
+            "direct_pair_contrast_fA": 28.739812459047723,
+            "absolute_pair_error_fA": 3.079205679767938e-05,
+            "relative_pair_error": 1.071407715048801e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 2.220446049250313e-16
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 3.7405494471873375,
+            "direct_pair_contrast_fA": 3.740546770534273,
+            "absolute_pair_error_fA": 2.6766530645261355e-06,
+            "relative_pair_error": 7.155780234085461e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 6.938893903907228e-17
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 17.717138522260754,
+            "direct_pair_contrast_fA": 17.717134081128044,
+            "absolute_pair_error_fA": 4.441132709587237e-06,
+            "relative_pair_error": 2.506687983085169e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 2.220446049250313e-16
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 32.35047325419597,
+            "direct_pair_contrast_fA": 32.35046933522102,
+            "absolute_pair_error_fA": 3.918974947225706e-06,
+            "relative_pair_error": 1.211412083891775e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 8.326672684688674e-17
+          }
+        ],
+        "terminal_roots": 18,
+        "pnp_evaluations": 89,
+        "max_relative_error": 4.523644411201697e-05,
+        "pnp_solver_tolerance": 2.5e-11,
+        "solver_grid": [
+          41,
+          121
+        ],
+        "max_direct_balance_residual_V": 4.3021142204224816e-16
+      }
+    },
+    "D": {
+      "id": "2D",
+      "title": "Electrode offset can imitate even signal",
+      "definition": "At \u00b150 mV compare the magnitude of half the $f=\\pm0.60$ terminal mirror contrast with the magnitude of the change in $[I(+50)+I(-50)]/2$ for the uniform wall. The illustrative +0.1 mV offset adds to each nominal command. Both use 5 nm radius and nominal two-sided access.",
+      "image": "panels/2D.png",
+      "data": [
+        {
+          "salt_mM": 10.0,
+          "pair_difference_terminal_50mV_fA": 18.357262264064047,
+          "half_pair_signal_fA": 9.178631132032024,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 31.086750307201328,
+          "relative_offset_to_half_pair_signal": 3.3868612715803894,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        },
+        {
+          "salt_mM": 100.0,
+          "pair_difference_terminal_50mV_fA": 28.739843251096318,
+          "half_pair_signal_fA": 14.369921625548159,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 310.8857109254168,
+          "relative_offset_to_half_pair_signal": 21.634475053273484,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        },
+        {
+          "salt_mM": 1000.0,
+          "pair_difference_terminal_50mV_fA": 32.35047325422056,
+          "half_pair_signal_fA": 16.17523662711028,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 3108.882944142446,
+          "relative_offset_to_half_pair_signal": 192.2001523570818,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        }
+      ]
+    },
+    "E": {
+      "id": "2E",
+      "title": "Nuisance columns consume local response",
+      "definition": "The plotted ratio divides the squared norm of the projected local odd-wall derivative by its unprojected squared norm under identity weighting. At relative SVD cutoff 10\u207b\u2078, nuisance rank is 2 for radius and access, 5 after adding salt-specific current intercepts, and 6 with the electrode offsets. The \u00b150 mV-only pair remains at rank 5 when electrode offsets are added. Its nearly zero response reflects alignment with the current intercepts.",
+      "image": "panels/2E.png",
+      "data": {
+        "scenarios": [
+          {
+            "plan": "one_magnitude_pair",
+            "salt_mM": [
+              10.0,
+              100.0,
+              1000.0
+            ],
+            "commands_mV": [
+              -50.0,
+              50.0
+            ],
+            "geometry_only": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725627,
+                1.227134629171511e-06
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 1.5510533993313418,
+              "fraction_amplitude_retained": 1.0,
+              "fraction_information_retained_iid": 1.0
+            },
+            "geometry_and_readout_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.414213562372563,
+                1.0000000000000004,
+                0.9999999999999999,
+                0.9999999999999999,
+                1.2271346291715108e-06
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 6.191456129505258e-13,
+              "fraction_amplitude_retained": 3.9917749654360005e-13,
+              "fraction_information_retained_iid": 1.5934267374681584e-25
+            },
+            "geometry_readout_and_electrode_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562372563,
+                1.2271346290993693e-06,
+                3.28330941106131e-14
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 6.046539145984856e-13,
+              "fraction_amplitude_retained": 3.898343634456116e-13,
+              "fraction_information_retained_iid": 1.5197083092304518e-25
+            }
+          },
+          {
+            "plan": "one_magnitude_and_zero",
+            "salt_mM": [
+              10.0,
+              100.0,
+              1000.0
+            ],
+            "commands_mV": [
+              -50.0,
+              0.0,
+              50.0
+            ],
+            "geometry_only": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725627,
+                1.227134629171511e-06
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 1.5510533993313418,
+              "fraction_amplitude_retained": 1.0,
+              "fraction_information_retained_iid": 1.0
+            },
+            "geometry_and_readout_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.414213562372563,
+                1.0000000000000004,
+                1.0,
+                1.0,
+                1.227134629171511e-06
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 0.8955010976610545,
+              "fraction_amplitude_retained": 0.5773502692087226,
+              "fraction_information_retained_iid": 0.3333333333553844
+            },
+            "geometry_readout_and_electrode_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 6,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.414213562373095,
+                1.4142135623730427,
+                1.4142135623725627,
+                1.2271346291715104e-06,
+                3.8379425318901005e-07,
+                3.8998917623982285e-09,
+                1.7605666283235243e-11
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 0.8243879602608901,
+              "fraction_amplitude_retained": 0.5315019847906483,
+              "fraction_information_retained_iid": 0.2824943598363985
+            }
+          },
+          {
+            "plan": "two_magnitudes",
+            "salt_mM": [
+              10.0,
+              100.0,
+              1000.0
+            ],
+            "commands_mV": [
+              -50.0,
+              -25.0,
+              25.0,
+              50.0
+            ],
+            "geometry_only": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725616,
+                1.2283415527317561e-06
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 1.5990306080702306,
+              "fraction_amplitude_retained": 1.0,
+              "fraction_information_retained_iid": 1.0
+            },
+            "geometry_and_readout_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725618,
+                1.0000000000000002,
+                0.9999999999999999,
+                0.9999999999999998,
+                1.2283415527317561e-06
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.8218705033504532,
+              "fraction_amplitude_retained": 0.5139804699187822,
+              "fraction_information_retained_iid": 0.26417592345793217
+            },
+            "geometry_readout_and_electrode_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 6,
+              "scaled_nuisance_singular_values": [
+                1.414213562373096,
+                1.414213562373095,
+                1.4142135623730627,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.021942310625948e-07,
+                3.100300412228e-09,
+                1.4026859532505698e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.7570354441236451,
+              "fraction_amplitude_retained": 0.47343399200923586,
+              "fraction_information_retained_iid": 0.2241397447898012
+            }
+          },
+          {
+            "plan": "two_magnitudes_and_zero",
+            "salt_mM": [
+              10.0,
+              100.0,
+              1000.0
+            ],
+            "commands_mV": [
+              -50.0,
+              -25.0,
+              0.0,
+              25.0,
+              50.0
+            ],
+            "geometry_only": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725616,
+                1.2283415527317561e-06
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 1.5990306080702306,
+              "fraction_amplitude_retained": 1.0,
+              "fraction_information_retained_iid": 1.0
+            },
+            "geometry_and_readout_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725614,
+                1.0,
+                0.9999999999999999,
+                0.9999999999999999,
+                1.2283415527317563e-06
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 1.0255518887754527,
+              "fraction_amplitude_retained": 0.6413585103371641,
+              "fraction_information_retained_iid": 0.4113407387819062
+            },
+            "geometry_readout_and_electrode_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 6,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730543,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.391061876846748e-07,
+                3.459833568263608e-09,
+                1.56337560766334e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.9443430237227819,
+              "fraction_amplitude_retained": 0.5905721997794965,
+              "fraction_information_retained_iid": 0.3487755231523935
+            }
+          },
+          {
+            "plan": "three_magnitudes_and_zero",
+            "salt_mM": [
+              10.0,
+              100.0,
+              1000.0
+            ],
+            "commands_mV": [
+              -50.0,
+              -25.0,
+              -10.0,
+              0.0,
+              10.0,
+              25.0,
+              50.0
+            ],
+            "geometry_only": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725616,
+                1.228546871253053e-06
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 1.600241738823841,
+              "fraction_amplitude_retained": 1.0,
+              "fraction_information_retained_iid": 1.0
+            },
+            "geometry_and_readout_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.4142135623725614,
+                1.0,
+                1.0,
+                0.9999999999999999,
+                1.2285468712530533e-06
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 1.1897759490352946,
+              "fraction_amplitude_retained": 0.743497635494601,
+              "fraction_information_retained_iid": 0.5527887339860627
+            },
+            "geometry_readout_and_electrode_offsets": {
+              "relative_svd_threshold": 1e-08,
+              "nuisance_rank": 6,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730545,
+                1.4142135623725614,
+                1.2285468712530533e-06,
+                3.3453747075532947e-07,
+                3.406452347889824e-09,
+                1.537255990103777e-11
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 1.0954516661313853,
+              "fraction_amplitude_retained": 0.684553864303358,
+              "fraction_information_retained_iid": 0.4686139931326602
+            }
+          }
+        ],
+        "nuisance_ranks_by_schedule": [
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ],
+        "assumed_error_model": "Projection uses identity observation weighting for a local, i.i.d. scenario. The modeled readout and voltage offsets are unknown by salt. Radius and Hall scale are shared. Salt concatenation assumes a common physical contrast. Fractions describe geometry of sensitivity vectors, not device power or measured covariance."
+      }
+    },
+    "F": {
+      "id": "2F",
+      "title": "Power depends on retained electrode rank",
+      "definition": "Held-out simulations of the 43.50 s Step 3 design use matched truth at 100 mM, independent 5 fA noise and the tested |A|=21.43 \u00b5C/m\u00b2 endpoint. For each rank setting take the minimum one-sided 95% detection lower bound over two signs and three offsets. Power requires this value \u226580% (dotted line) and size requires the worst null upper bound \u22645%. The 10\u207b\u00b9\u00b9 rank threshold retains the weak electrode direction with an unconstrained coefficient.",
+      "image": "panels/2F.png",
+      "data": [
+        {
+          "arm": "single_magnitude_pair",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            }
+          ]
+        },
+        {
+          "arm": "single_magnitude_zero",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9985383094126193,
+              "corresponding_rejections": 2048,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 1
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.0,
+              "corresponding_rejections": 0,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 0
+            }
+          ]
+        },
+        {
+          "arm": "two_magnitudes_zero",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9962184267255717,
+              "corresponding_rejections": 2045,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": 0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 2
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.02430680552112379,
+              "corresponding_rejections": 62,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": 0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 1
+            }
+          ]
+        },
+        {
+          "arm": "conventional_full_signed",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9955361294031849,
+              "corresponding_rejections": 2044,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 3
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.023429591082909977,
+              "corresponding_rejections": 60,
+              "corresponding_signed_amplitude_uC_m2": -21.42926795225876,
+              "corresponding_offset_mV": 0.0,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 2
+            }
+          ]
+        },
+        {
+          "arm": "full_signed_independent_calibration",
+          "noise_fA": 5.0,
+          "absolute_amplitude_uC_m2": 21.42926795225876,
+          "endpoints": [
+            {
+              "scenario": "primary",
+              "rank_relative_cutoff": 1e-08,
+              "minimum_lower95": 0.9935896566759437,
+              "corresponding_rejections": 2041,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 4
+            },
+            {
+              "scenario": "rank_sensitivity",
+              "rank_relative_cutoff": 1e-11,
+              "minimum_lower95": 0.9935896566759437,
+              "corresponding_rejections": 2041,
+              "corresponding_signed_amplitude_uC_m2": 21.42926795225876,
+              "corresponding_offset_mV": -0.1,
+              "n_per_cell": 2048,
+              "sign_and_offset_cell_count": 6,
+              "size_pass": true,
+              "residual_dimension": 4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

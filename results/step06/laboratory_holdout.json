@@ -1,0 +1,1523 @@
+{
+  "checked_utc": "2026-12-04T07:19:18+00:00",
+  "search_cutoff": "2026-12-04",
+  "scope": "Targeted public qualification for the frozen signed wall-charge experiment. Article metadata, file inventories, targeted downloads and the pinned local trace analysis were checked as recorded. Partial suitability for data processing or other mechanisms is separate from a qualifying assay holdout. The search does not establish that no qualifying dataset exists.",
+  "criteria": {
+    "geometry": "Device-resolved geometry, material and electrolyte sufficient to apply the observation model or validate a prespecified adaptation.",
+    "signed_plateau_repeats": "Raw current and signed command/time records with zero and multiple matched voltage magnitudes, repeat and device identifiers, noise/settling and exchange/calibration timing.",
+    "labeled_axial_truth": "Independent measurement or fabrication-backed quantitative verification of the signed axial wall contrast, including a zero or matched-mean control in the same coordinate convention.",
+    "independent_reference_transfer": "Separate paired observations and calibration of reference sensitivity, gain, target leakage, uncertainty, independence and elapsed cost for the reference-assisted claim."
+  },
+  "qualified_count": 0,
+  "candidates": [
+    {
+      "id": "L01",
+      "title": "AutoNanopore example ABF",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608407/",
+      "data_source": "https://github.com/bellstwohearted/AutoNanopore/tree/a44cb802dbd67668c933c944e3b0a23b03633973",
+      "inspected_files": [
+        {
+          "name": "1.abf.zip",
+          "source": {
+            "url": "https://raw.githubusercontent.com/bellstwohearted/AutoNanopore/a44cb802dbd67668c933c944e3b0a23b03633973/1.abf.zip",
+            "sha256": "a0db89b3db958a25d037f1f910a61ac79e7dceeb9a4b3457c26122b76020a78b"
+          }
+        },
+        {
+          "name": "1.csv",
+          "source": {
+            "url": "https://raw.githubusercontent.com/bellstwohearted/AutoNanopore/a44cb802dbd67668c933c944e3b0a23b03633973/1.csv",
+            "sha256": "0ccb2f685e711bc43ea6db4d9dc2a4f8c75ab98da22be17c900950713acb8d49"
+          }
+        }
+      ],
+      "supporting_information_inventory": [
+        {
+          "name": "ao2c02927_si_001.pdf",
+          "bytes": 715639
+        }
+      ],
+      "supporting_information_api": "https://api.figshare.com/v2/articles/21335799",
+      "geometry": "14 nm reported SiN pore formed by controlled dielectric breakdown; full axial geometry and taper not available for the checked trace.",
+      "signed_plateau_repeats": "Pinned raw current trace parsed in Step 2: one 300 s run at +300 mV and 250 kHz in 1 M KCl with ssDNA; no paired voltage sweep, repeat plateau series, or elapsed exchange ledger in the inspected files.",
+      "labeled_axial_truth": "No independently measured or imposed same-mean signed fixed wall-charge coefficient in the example.",
+      "independent_reference_transfer": "No separate competitor or species-current reference calibration in those files.",
+      "qualified": false,
+      "use": "Descriptive masked noise, window length, and temporal-dependence fixture."
+    },
+    {
+      "id": "L02",
+      "title": "Ionique signed current/command fixture",
+      "primary_source": "https://github.com/wanunulab/ionique/tree/fbbe9e1e55f26aac9dbea1267cb863d8079980bd/tests/data/8e7_80n01M1_5pctSorbitol_IV/",
+      "data_source": "https://github.com/wanunulab/ionique/tree/fbbe9e1e55f26aac9dbea1267cb863d8079980bd/tests/data/8e7_80n01M1_5pctSorbitol_IV/",
+      "inspected_files": [
+        {
+          "name": "ionique.abf",
+          "source": {
+            "url": "https://raw.githubusercontent.com/wanunulab/ionique/fbbe9e1e55f26aac9dbea1267cb863d8079980bd/tests/data/8e7_80n01M1_5pctSorbitol_IV/8e7_80n01M1_5pctSorbitol_IV_CH001_000.abf",
+            "sha256": "4905c35024bc87a40f100cc9dcf18da1e65e5270c0b5ea357e800fa9f5e6e710"
+          }
+        },
+        {
+          "name": "ionique.edh",
+          "source": {
+            "url": "https://raw.githubusercontent.com/wanunulab/ionique/fbbe9e1e55f26aac9dbea1267cb863d8079980bd/tests/data/8e7_80n01M1_5pctSorbitol_IV/8e7_80n01M1_5pctSorbitol_IV.edh",
+            "sha256": "8a7b1f142c7094e9a50bc923281e4750b4cfa95faad587e90e48553b22b20e80"
+          }
+        },
+        {
+          "name": "ionique_lab_book.txt",
+          "source": {
+            "url": "https://raw.githubusercontent.com/wanunulab/ionique/fbbe9e1e55f26aac9dbea1267cb863d8079980bd/tests/data/8e7_80n01M1_5pctSorbitol_IV/8e7_80n01M1_5pctSorbitol_IV_lab_book.txt",
+            "sha256": "e8ee16b469468f9bbe63b94920f884bb328e141497ed2945c68a3fc44feb297e"
+          }
+        }
+      ],
+      "geometry": "No device geometry or verified electrolyte composition in the checked fixture metadata; do not infer either from the filename.",
+      "signed_plateau_repeats": "Step 2 decoded both current and command channels (200 kHz). Three usable 0.499 s dwells per command at each ±25/±50 mV. No target settling or salt-exchange ledger, and no independent pore replicate labels.",
+      "labeled_axial_truth": "No same-mean signed axial wall profile or orientation labels.",
+      "independent_reference_transfer": "Recorded Vc is the command channel with units mV, not an independent electrode, rectification or species-current reference.",
+      "qualified": false,
+      "use": "External signed-command chronology and descriptive repeat-current fixture."
+    },
+    {
+      "id": "L03",
+      "title": "SiN Nanopore Translocation Signal (B-Net)",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8482760/",
+      "data_source": "https://zenodo.org/records/5013856",
+      "inspected_files": {
+        "scope": "repository metadata/file inventory; no large archives needed for qualification",
+        "retrieval_url": "https://zenodo.org/api/records/5013856",
+        "status": 200,
+        "doi": "10.5281/zenodo.5013856",
+        "title": "Nanopore Translocation Signal",
+        "publication_date": "2021-06-22",
+        "size_count": 21,
+        "extension_counts": {
+          ".z01": 1,
+          ".z18": 1,
+          ".zip": 3,
+          ".z13": 1,
+          ".z12": 1,
+          ".z11": 1,
+          ".z10": 1,
+          ".z09": 1,
+          ".z08": 1,
+          ".z07": 1,
+          ".z06": 1,
+          ".z05": 1,
+          ".z04": 1,
+          ".z03": 1,
+          ".z02": 1,
+          ".z17": 1,
+          ".z14": 1,
+          ".z15": 1,
+          ".z16": 1
+        },
+        "files": [
+          {
+            "name": "Artificial_Data.z01",
+            "bytes": 1073741824,
+            "checksum": "md5:62723ab2935f6cda022eb954858c4f10",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z01/content"
+          },
+          {
+            "name": "Artificial_Data.z18",
+            "bytes": 1073741824,
+            "checksum": "md5:d24c0b70c646e5e23a212ad6c570af78",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z18/content"
+          },
+          {
+            "name": "Artificial_Data.zip",
+            "bytes": 23822646,
+            "checksum": "md5:20acfa7b5fb483868f082c4533cd6ede",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.zip/content"
+          },
+          {
+            "name": "Real_Data.zip",
+            "bytes": 49842721,
+            "checksum": "md5:8d118a5cc19c0974ffde9ed104326dc1",
+            "download": "https://zenodo.org/api/records/5013856/files/Real_Data.zip/content"
+          },
+          {
+            "name": "Trained Models.zip",
+            "bytes": 3541767668,
+            "checksum": "md5:2f20b6752885c020b7ca644da894be3e",
+            "download": "https://zenodo.org/api/records/5013856/files/Trained%20Models.zip/content"
+          },
+          {
+            "name": "Artificial_Data.z13",
+            "bytes": 1073741824,
+            "checksum": "md5:e836e465729f12070353072848d17a7a",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z13/content"
+          },
+          {
+            "name": "Artificial_Data.z12",
+            "bytes": 1073741824,
+            "checksum": "md5:ea960fb3245bc9935f454c08d9c0b7e9",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z12/content"
+          },
+          {
+            "name": "Artificial_Data.z11",
+            "bytes": 1073741824,
+            "checksum": "md5:685ccee5f689742fa8a7190795d2229f",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z11/content"
+          },
+          {
+            "name": "Artificial_Data.z10",
+            "bytes": 1073741824,
+            "checksum": "md5:f90aed39606e6fdf0acd1a0082d74197",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z10/content"
+          },
+          {
+            "name": "Artificial_Data.z09",
+            "bytes": 1073741824,
+            "checksum": "md5:0f6e35852312e89237b5e0f48b0a2c24",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z09/content"
+          },
+          {
+            "name": "Artificial_Data.z08",
+            "bytes": 1073741824,
+            "checksum": "md5:6ebd3728a3fd39e8a5781c387de10b9f",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z08/content"
+          },
+          {
+            "name": "Artificial_Data.z07",
+            "bytes": 1073741824,
+            "checksum": "md5:d39f4f3eba1b554db316d63684540b80",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z07/content"
+          },
+          {
+            "name": "Artificial_Data.z06",
+            "bytes": 1073741824,
+            "checksum": "md5:18830fcd8e628cecaf9197f462db22a4",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z06/content"
+          },
+          {
+            "name": "Artificial_Data.z05",
+            "bytes": 1073741824,
+            "checksum": "md5:8d4f32b15de5b5aba1b9ed6e60460cb0",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z05/content"
+          },
+          {
+            "name": "Artificial_Data.z04",
+            "bytes": 1073741824,
+            "checksum": "md5:ec4525d187d5a59f510e89d488ab7606",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z04/content"
+          },
+          {
+            "name": "Artificial_Data.z03",
+            "bytes": 1073741824,
+            "checksum": "md5:940443f8d72ca9661357edd0fcdcd2dd",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z03/content"
+          },
+          {
+            "name": "Artificial_Data.z02",
+            "bytes": 1073741824,
+            "checksum": "md5:55da7f3c910c6e37efead54b0ad78756",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z02/content"
+          },
+          {
+            "name": "Artificial_Data.z17",
+            "bytes": 1073741824,
+            "checksum": "md5:82e65a7fd1d2fde6d3e5b924898275d0",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z17/content"
+          },
+          {
+            "name": "Artificial_Data.z14",
+            "bytes": 1073741824,
+            "checksum": "md5:f1718365208609397b29605b7ce09e4c",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z14/content"
+          },
+          {
+            "name": "Artificial_Data.z15",
+            "bytes": 1073741824,
+            "checksum": "md5:f3a20e083efe9b2d77c67daf38687bdc",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z15/content"
+          },
+          {
+            "name": "Artificial_Data.z16",
+            "bytes": 1073741824,
+            "checksum": "md5:ee4a0376a129c6499c7a17a8b7ff3815",
+            "download": "https://zenodo.org/api/records/5013856/files/Artificial_Data.z16/content"
+          }
+        ]
+      },
+      "geometry": "Paper's experimental section reports two truncated-pyramidal pores, side lengths 7.5 and 16 nm, in a 55 nm layer. This differs from the cylindrical fit bank.",
+      "signed_plateau_repeats": "Repository distinguishes real translocation trace archive, artificial training files and models. No matched open-pore repeated signed ±10/±25/±50 mV plateau and zero-control chronology in documented acquisition.",
+      "labeled_axial_truth": "Tracking synthetic translocation labels or analyte events does not supply known same-mean axial fixed-wall coefficients.",
+      "independent_reference_transfer": "No separately calibrated interference or species-current reference reported.",
+      "qualified": false,
+      "use": "Distinct translocation-data resource, no target assay comparison."
+    },
+    {
+      "id": "L04",
+      "title": "Exploratory feature analysis of baseline ionic currents in MoS2 nanopores",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13643522/",
+      "data_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13643522/fullTextXML",
+      "inspected_files": {
+        "scope": "primary article full-text XML and data availability",
+        "status": null,
+        "data_statement_summary": "Raw availability reported by article; no archive verified."
+      },
+      "geometry": "2D MoS2 pores. Within-pore control covers the same pore, nominal diameter and KCl concentration.",
+      "signed_plateau_repeats": "Paper compares seven sequential I–V sweeps of a single pore, with the same voltage set; authors distinguish sequential sweeps from independent replicates. Raw command/time data not directly publicly deposited.",
+      "labeled_axial_truth": "Open/closed electrical-regime labels are operational, not independently known signed charge or fixed-mean wall profiles.",
+      "independent_reference_transfer": "Voltage-matched within-pore control does not supply an independent gain/leakage or species-current measurement.",
+      "qualified": false,
+      "use": "Published acquisition-order and baseline heterogeneity context."
+    },
+    {
+      "id": "L05",
+      "title": "In situ generation of subnanometer MoS2 pores source data",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11387774/",
+      "data_source": "https://zenodo.org/records/13117482",
+      "inspected_files": {
+        "scope": "Zenodo inventory and the reported signed I–V / geometry CSV headers",
+        "retrieval_url": "https://zenodo.org/api/records/13117482",
+        "status": 200,
+        "doi": "10.5281/zenodo.13117482",
+        "title": "Data for: In situ generation of (sub) nanometer pores in MoS2 membranes for ion-selective transport",
+        "publication_date": "2024-09-10",
+        "size_count": 7,
+        "extension_counts": {
+          ".csv": 5,
+          ".zip": 2
+        },
+        "files": [
+          {
+            "name": "fig2g.csv",
+            "bytes": 3593,
+            "checksum": "md5:7823b1e67d6d7690e26ebff6a20ddc6f",
+            "download": "https://zenodo.org/api/records/13117482/files/fig2g.csv/content"
+          },
+          {
+            "name": "fig2i.csv",
+            "bytes": 2149,
+            "checksum": "md5:ecde68e2847fd4bc9bbf469016116085",
+            "download": "https://zenodo.org/api/records/13117482/files/fig2i.csv/content"
+          },
+          {
+            "name": "fig3f.csv",
+            "bytes": 259,
+            "checksum": "md5:1707d2236170805022d499918c1e972a",
+            "download": "https://zenodo.org/api/records/13117482/files/fig3f.csv/content"
+          },
+          {
+            "name": "fig3b-d.csv",
+            "bytes": 7960,
+            "checksum": "md5:9e1fc95e82bb2d8f930f683a3ba1a1cb",
+            "download": "https://zenodo.org/api/records/13117482/files/fig3b-d.csv/content"
+          },
+          {
+            "name": "Fig4_parsedIonTrajectories.zip",
+            "bytes": 30480716,
+            "checksum": "md5:fd276ebc6d0abe62b42103bc02db665d",
+            "download": "https://zenodo.org/api/records/13117482/files/Fig4_parsedIonTrajectories.zip/content"
+          },
+          {
+            "name": "fig4_i.zip",
+            "bytes": 7641734834,
+            "checksum": "md5:cbd5a6b6655bc27b47bc8a0938490e1e",
+            "download": "https://zenodo.org/api/records/13117482/files/fig4_i.zip/content"
+          },
+          {
+            "name": "fig1f.csv",
+            "bytes": 3332,
+            "checksum": "md5:96d3e0c7ed1d59bfa69138bb2b71a0bd",
+            "download": "https://zenodo.org/api/records/13117482/files/fig1f.csv/content"
+          }
+        ],
+        "csv_header_checks": [
+          {
+            "name": "fig2g.csv",
+            "status": 200,
+            "rows": 17,
+            "header_rows": [
+              [
+                "Fig. 2 g"
+              ],
+              [
+                "0 Pulses",
+                "1 Pulse",
+                "2 Pulses",
+                "3 Pulses",
+                "4 Pulses",
+                "5 Pulses",
+                "6 Pulses",
+                "7 Pulses",
+                "8 Pulses",
+                "9 Pulses",
+                "10 Pulses"
+              ],
+              [
+                "Index",
+                "Voltage (mV)",
+                "Current (nA)",
+                "Voltage (mV)",
+                "Current (nA)",
+                "Voltage (mV)",
+                "Current (nA)",
+                "Voltage (mV)",
+                "Current (nA)",
+                "Voltage (mV)",
+                "Current (nA)",
+                "Voltage (mV)"
+              ]
+            ]
+          },
+          {
+            "name": "fig2i.csv",
+            "status": 200,
+            "rows": 130,
+            "header_rows": [
+              [
+                "Fig 2 i"
+              ],
+              [
+                "#1",
+                "#2",
+                "#3",
+                "#4"
+              ],
+              [
+                "r (m)",
+                "r (m)",
+                "r (m)",
+                "r (m)"
+              ]
+            ]
+          },
+          {
+            "name": "fig3f.csv",
+            "status": 200,
+            "rows": 4,
+            "header_rows": [
+              [
+                "MgCl2:KCl molar ratio",
+                "0",
+                "0.02",
+                "0.1",
+                "0.5",
+                "1"
+              ],
+              [
+                "Cycle 1 (nA)",
+                "11.15926897",
+                "8.386443382",
+                "6.950085088",
+                "1.372390838",
+                "1.590494613"
+              ],
+              [
+                "Cycle 2 (nA)",
+                "12.11322602",
+                "8.458762068",
+                "5.644272102",
+                "2.536646158",
+                "2.166875198"
+              ]
+            ]
+          },
+          {
+            "name": "fig3b-d.csv",
+            "status": 200,
+            "rows": 49,
+            "header_rows": [
+              [
+                "Device #3"
+              ],
+              [
+                "KCl",
+                "NaCl",
+                "LiCl",
+                "MgCl2",
+                "CaCl2",
+                "CaCl2",
+                "MgCl2",
+                "LiCl",
+                "NaCl",
+                "KCl"
+              ],
+              [
+                "Index",
+                "Voltage (V)",
+                "Current (nA)",
+                "Voltage (V)",
+                "Current (nA)",
+                "Voltage (V)",
+                "Current (nA)",
+                "Voltage (V)",
+                "Current (nA)",
+                "Voltage (V)",
+                "Current (nA)",
+                "Voltage (V)"
+              ]
+            ]
+          }
+        ]
+      },
+      "geometry": "Ultrathin MoS2 membranes and STEM pore-size distributions across fabrication pulses and four membranes; multiple pores in some devices and a distinct material.",
+      "signed_plateau_repeats": "Public CSVs contain paired voltage/current columns after fabrication pulses and across electrolytes. The primary paper specifies raw traces on request; source tables have no raw time-stamped target plateau schedule, dwell/control ledger or independent repeat covariance.",
+      "labeled_axial_truth": "Fabrication pulse count and pore-size labels do not identify a signed fixed-mean axial wall coefficient.",
+      "independent_reference_transfer": "Chemical selectivity across different salts is an additional observation in that experiment. No calibrated target competitor or species-current transfer for the target cylinder is provided.",
+      "qualified": false,
+      "use": "External conductance/ion-selectivity and structural examples in a distinct platform."
+    },
+    {
+      "id": "L06",
+      "title": "Quartz nanopipette polymer-electrolyte I–V and ABFs",
+      "primary_source": "https://pubs.acs.org/doi/10.1021/acsnanoscienceau.2c00050",
+      "data_source": "https://archive.researchdata.leeds.ac.uk/1054/",
+      "inspected_files": {
+        "dataset_doi": "10.5518/1274",
+        "readme": "https://archive.researchdata.leeds.ac.uk/1054/6/README_Marcuccio_2022.txt",
+        "archive": "https://archive.researchdata.leeds.ac.uk/1054/1/Figure_1.zip",
+        "http_status": 200,
+        "sha256": "5de2fa4f92e9e54dbb49216949419cf25f72bb0d89c31cbaa742f409a66b07b9",
+        "bytes": 9964712,
+        "inventory": [
+          {
+            "name": "Figure1/Events/-500mV_NO_PEG.abf",
+            "bytes": 12005888,
+            "crc32": "46be30a9"
+          },
+          {
+            "name": "Figure1/Events/-500mV_PEG35K.abf",
+            "bytes": 12005888,
+            "crc32": "e3f51c5c"
+          },
+          {
+            "name": "Figure1/IVs/IV_noPEG.abf",
+            "bytes": 91648,
+            "crc32": "7a43f992"
+          },
+          {
+            "name": "Figure1/IVs/IV_PEG.abf",
+            "bytes": 4136448,
+            "crc32": "e625e637"
+          },
+          {
+            "name": "Figure1/readme.txt",
+            "bytes": 167,
+            "crc32": "cc97eabf"
+          }
+        ],
+        "readme_available": true,
+        "scope": "The public 9.96 MB source archive was downloaded and test-extracted in memory for filenames and README. ABF current samples and command waveforms were not decoded here.",
+        "readme_text_length": 167,
+        "readme_identifies_IV_and_events": true
+      },
+      "geometry": "A 25 nm aperture tapered quartz nanopipette in the example, with electrolyte and selected PEG-containing baths. The repository also provides a COMSOL geometry/physics report.",
+      "signed_plateau_repeats": "Native pClamp I–V and current files in public archives. Figure 1 distinguishes IV_noPEG and IV_PEG; these are changes of bath condition. No matched target signed plateau/repeat/exchange/calibration protocol established.",
+      "labeled_axial_truth": "PEG presence and taper are condition labels, not known signed fixed-mean charge coefficients.",
+      "independent_reference_transfer": "The independent apparatus and PEG controls do not calibrate gain/leakage of a rectification- or species-specific reference in the target assay.",
+      "qualified": false,
+      "use": "Raw file-processing, partnered I–V conditions, and external multiphysics examples."
+    },
+    {
+      "id": "L07",
+      "title": "Precipitate-assisted nanopore currents metadata",
+      "primary_source": "https://zenodo.org/records/23468020",
+      "data_source": "https://zenodo.org/records/23468020",
+      "inspected_files": {
+        "scope": "public archive inventory at the time of screening",
+        "retrieval_url": "https://zenodo.org/api/records/23468020",
+        "status": 200,
+        "doi": "10.5281/zenodo.23468020",
+        "title": "Power spectral density reveals multiscale dynamics and multilevel rectification in precipitate-assisted nanopore currents - METADATA",
+        "publication_date": "2026-10-19",
+        "size_count": 58,
+        "extension_counts": {
+          ".png": 58
+        },
+        "files": [
+          {
+            "name": "currents_120mMCo_U-1.8FORWARD_3nmPOREdiam.png",
+            "bytes": 172848,
+            "checksum": "md5:11dfe8880874c05a7d530b5132081956",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.8FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.6FORWARD.png",
+            "bytes": 123503,
+            "checksum": "md5:7dbf0b5addd018ea2197227d2aa5976c",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.6FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-0.8FORWARD_3nmPOREdiam.png",
+            "bytes": 170896,
+            "checksum": "md5:9a6c9bba5cc4259ab1a28485d16b3fa8",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-0.8FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.6FORWARD_3nmPOREdiam.png",
+            "bytes": 188497,
+            "checksum": "md5:ad0dbae78465fbec2479254d3a4bce5e",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.6FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.4FORWARD_3nmPOREdiam.png",
+            "bytes": 197378,
+            "checksum": "md5:23b95e17ba7f07b30b8ab955629773a4",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.4FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.4FORWARD.png",
+            "bytes": 123652,
+            "checksum": "md5:6222c262c74237b6274a96be1f89dc4c",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.4FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.0FORWARD_3nmPOREdiam.png",
+            "bytes": 164814,
+            "checksum": "md5:a4c7466c0b1c59d793c4330b1aff8c1d",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.0FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-2.0REVERSE_3nmPOREdiam.png",
+            "bytes": 173546,
+            "checksum": "md5:49baef21c42e0775c3915d6dcaf78c9a",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-2.0REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.2REVERSE.png",
+            "bytes": 129692,
+            "checksum": "md5:447e5bfcda9d6b9f6f54f9d99d80952d",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.2REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-2REVERSE.png",
+            "bytes": 126075,
+            "checksum": "md5:792244e17d8f928f542a8132bd15ca25",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-2REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.8FORWARD.png",
+            "bytes": 123843,
+            "checksum": "md5:56610e2388c89aa724aec75d8675f861",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.8FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U0.8REVERSE_3nmPOREdiam.png",
+            "bytes": 148329,
+            "checksum": "md5:d090d9449d8c0ad07be56403530ccf36",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U0.8REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-0.8REVERSE.png",
+            "bytes": 136263,
+            "checksum": "md5:8d907b4e8ac06200c8f9c62dd8a99528",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-0.8REVERSE.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.6REVERSE_3nmPOREdiam.png",
+            "bytes": 167369,
+            "checksum": "md5:77c5ae87f0d8b2941644f11b0c709888",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.6REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt0.8REVERSE.png",
+            "bytes": 128428,
+            "checksum": "md5:74bb07e64fb31236423b693f736d4d9d",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt0.8REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.2REVERSE.png",
+            "bytes": 125596,
+            "checksum": "md5:894ee3b58b53b153763e9b64366d7747",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.2REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.4REVERSE.png",
+            "bytes": 128053,
+            "checksum": "md5:349cf1095364fff6285a74fe6ae54361",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.4REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.2FORWARD.png",
+            "bytes": 138890,
+            "checksum": "md5:1936a02a0b396a4112668a590d3973c4",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.2FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.2REVERSE_3nmPOREdiam.png",
+            "bytes": 106085,
+            "checksum": "md5:ec7c8ddbeb7bfdfc56eafc7e3744e786",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.2REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.2FORWARD_3nmPOREdiam.png",
+            "bytes": 181991,
+            "checksum": "md5:fa26dd8a31379a1402b9d706c3529736",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.2FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.2FORWARD_3nmPOREdiam.png",
+            "bytes": 183513,
+            "checksum": "md5:77821771394d739367ed06b681f192ae",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.2FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt2.0FORWARD.png",
+            "bytes": 124869,
+            "checksum": "md5:8034cf0ec076fafcfccec197d94c7c27",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt2.0FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.6REVERSE.png",
+            "bytes": 130196,
+            "checksum": "md5:b624eaa2a2acf0cea0a969e6db04f2b5",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.6REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.8REVERSE.png",
+            "bytes": 129665,
+            "checksum": "md5:425e2eea3a2a1772eb16c8e1f41f9999",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.8REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt0.8FORWARD.png",
+            "bytes": 130267,
+            "checksum": "md5:e4808d993c825e6d1483ba33cae55717",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt0.8FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-2REVERSE_3nmPOREdiam.png",
+            "bytes": 173400,
+            "checksum": "md5:b0d1e8ccf6296ea98c2c8ee362a3ff87",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-2REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.2REVERSE_3nmPOREdiam.png",
+            "bytes": 168136,
+            "checksum": "md5:aec02b3819ca35afc17017a4d6e57bc5",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.2REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-2.0FORWARD.png",
+            "bytes": 126457,
+            "checksum": "md5:c8616c13e96fd97c1fe266a6451660d5",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-2.0FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-0.8REVERSE_3nmPOREdiam.png",
+            "bytes": 182036,
+            "checksum": "md5:807f99c5ca7d8222fa7f5a3135a91510",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-0.8REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.0REVERSE_3nmPOREdiam.png",
+            "bytes": 193777,
+            "checksum": "md5:c70fbb7ee9afb9d9fda5da84c06b5a57",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.0REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.0REVERSE.png",
+            "bytes": 134667,
+            "checksum": "md5:dbb4d89dc19382f40b1c270c32377897",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.0REVERSE.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.0REVERSE_3nmPOREdiam.png",
+            "bytes": 115808,
+            "checksum": "md5:2a5a0dc5acad002a6f5816fab795780f",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.0REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-2.0FORWARD_3nmPOREdiam.png",
+            "bytes": 148958,
+            "checksum": "md5:b8aed3cab2dcfbe4e81b9d49f5b48800",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-2.0FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.8REVERSE_3nmPOREdiam.png",
+            "bytes": 157911,
+            "checksum": "md5:4c15572bbaffd64e6853d82a7a33cfb7",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.8REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.0FORWARD_3nmPOREdiam.png",
+            "bytes": 189632,
+            "checksum": "md5:f50c92ca924e9f081897cd022d25ee78",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.0FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.2FORWARD.png",
+            "bytes": 120874,
+            "checksum": "md5:ddd701fae8baa9dc3e91494ab930297d",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.2FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt2.0REVERSE.png",
+            "bytes": 124746,
+            "checksum": "md5:9a215ee42bb639245f1e0b96777b78bb",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt2.0REVERSE.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U0.8FORWARD_3nmPOREdiam.png",
+            "bytes": 122728,
+            "checksum": "md5:37eef726b3085df79b5b3361b7e9c212",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U0.8FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.6REVERSE_3nmPOREdiam.png",
+            "bytes": 160132,
+            "checksum": "md5:0a3c5f2b6074021b692707e70c0bbdc7",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.6REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.8REVERSE_3nmPOREdiam.png",
+            "bytes": 133504,
+            "checksum": "md5:62e920a4fda875b13817d8de051f8579",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.8REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.4FORWARD_3nmPOREdiam.png",
+            "bytes": 189888,
+            "checksum": "md5:b1e31706cb0711bf405ed3782de2b93b",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.4FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.6FORWARD_3nmPOREdiam.png",
+            "bytes": 199228,
+            "checksum": "md5:06167823c57786a620fd7d4cc500d82f",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.6FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.8FORWARD_3nmPOREdiam.png",
+            "bytes": 175950,
+            "checksum": "md5:689facc28af0d25c85cd84350c10c9ad",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.8FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U2.0FORWARD_3nmPOREdiam.png",
+            "bytes": 156840,
+            "checksum": "md5:0880cef32de86cfface977014f226f36",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U2.0FORWARD_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U-1.4REVERSE_3nmPOREdiam.png",
+            "bytes": 180617,
+            "checksum": "md5:c3e96858c8494fd59284a7b9e20b2478",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U-1.4REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U2.0REVERSE_3nmPOREdiam.png",
+            "bytes": 157436,
+            "checksum": "md5:5f2ec643c05b9a7ba367182079b4bb21",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U2.0REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.0REVERSE.png",
+            "bytes": 131525,
+            "checksum": "md5:10c787431cde4f086e7debe5266a946f",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.0REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.6FORWARD.png",
+            "bytes": 138136,
+            "checksum": "md5:fafe8d213c351ea382f99fa2f0c0912d",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.6FORWARD.png/content"
+          },
+          {
+            "name": "currents_120mMCo_U1.4REVERSE_3nmPOREdiam.png",
+            "bytes": 127127,
+            "checksum": "md5:769dec60cac3aaa59dca8fd07f0348c5",
+            "download": "https://zenodo.org/api/records/23468020/files/currents_120mMCo_U1.4REVERSE_3nmPOREdiam.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.0FORWARD.png",
+            "bytes": 129483,
+            "checksum": "md5:88f2d757cf02fde1e65829999c9d3afa",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.0FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.0FORWARD.png",
+            "bytes": 123689,
+            "checksum": "md5:9d1e0289fe1e365c5f6f333b0595c68f",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.0FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.4FORWARD.png",
+            "bytes": 136573,
+            "checksum": "md5:bb53415bc44ec634f0adf29579be7ea4",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.4FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.8FORWARD.png",
+            "bytes": 132856,
+            "checksum": "md5:91333498c9e961941f63c83b20e869f3",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.8FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-0.8FORWARD.png",
+            "bytes": 135864,
+            "checksum": "md5:3252a5c07aa8e9f049238834addae5fe",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-0.8FORWARD.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt1.4REVERSE.png",
+            "bytes": 130963,
+            "checksum": "md5:7000f85984877618d64172e2c3770a82",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt1.4REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.8REVERSE.png",
+            "bytes": 131652,
+            "checksum": "md5:7cba6727620ac6f1ccfb025ce63b2c38",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.8REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-1.6REVERSE.png",
+            "bytes": 131083,
+            "checksum": "md5:7acb52b8204e2deb39319561de3691c2",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-1.6REVERSE.png/content"
+          },
+          {
+            "name": "fit_PSDs_120muMCo_volt-2.0REVERSE.png",
+            "bytes": 125172,
+            "checksum": "md5:e6afa9a81e0a39adfa39317e7619fb33",
+            "download": "https://zenodo.org/api/records/23468020/files/fit_PSDs_120muMCo_volt-2.0REVERSE.png/content"
+          }
+        ]
+      },
+      "geometry": "File labels show a 3 nm pore and cobalt concentrations in a precipitate-assisted setup. The metadata do not supply target axial geometry.",
+      "signed_plateau_repeats": "Signed forward/reverse trace and power spectra appear as figures, with filenames indicating voltage. No numerical raw command/current repeat schedule or device-time ledger in the inventoried files.",
+      "labeled_axial_truth": "No imposed and independently characterized same-mean signed static wall pattern. The study is labeled under review.",
+      "independent_reference_transfer": "No separate reference calibration series in the public inventory.",
+      "qualified": false,
+      "use": "Recent illustrate-only candidate for history dependence."
+    },
+    {
+      "id": "L08",
+      "title": "Rectifying artificial nanochannels with interconvertible permeability states",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10918189/",
+      "data_source": "https://figshare.com/s/7f0e66ea96f7ac4f557a",
+      "inspected_files": {
+        "scope": "Publisher full-text and linked Figshare item listing checked. The attempted direct archive download did not return a ZIP, so raw contents were not verified.",
+        "archive": "https://figshare.com/ndownloader/articles/25040609?private_link=7f0e66ea96f7ac4f557a",
+        "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=18)"
+      },
+      "geometry": "Pulled borosilicate nanopipettes, modified with molecular states; author supplement describes tip/top/wall geometry. A different material and geometry from the cylindrical fit bank.",
+      "signed_plateau_repeats": "The publisher article reports signed I–V curves and condition/state labels, with a linked Figshare source listing. The available check did not establish raw paired plateau records, elapsed costs, and independent covariance for the target.",
+      "labeled_axial_truth": "The permeability/surface state intervention is independently controlled. No independently measured amplitude of a fixed-mean signed axial wall-charge basis corresponding to the target.",
+      "independent_reference_transfer": "Dye fluorescence is a different channel and was used in transport controls; it is not calibrated for K+ partial current or the target concurrent reference transfer.",
+      "qualified": false,
+      "use": "Physical rectification-state and multi-observation precedent."
+    },
+    {
+      "id": "L09",
+      "title": "Streaming-current SiN surface-potential measurements",
+      "primary_source": "https://pubs.rsc.org/en/content/articlehtml/2025/lf/d5lf00147a",
+      "data_source": "https://doi.org/10.1039/d5lf00147a",
+      "inspected_files": {
+        "scope": "published methods, article figures and supporting-information description; no suitable raw target archive identified"
+      },
+      "geometry": "Controlled-breakdown SiN in 20 nm membranes; 8–25 nm reported diameter set. Pressure-driven controls include 9–10 nm pores in 0.1 M KCl.",
+      "signed_plateau_repeats": "Measured pressure series and effective zeta response under pH/salt changes are documented. No matching public raw signed-I–V replicate and timing ledger with a signed charge contrast was identified.",
+      "labeled_axial_truth": "A pressure-dependent streaming current supports a model-based effective zeta potential; neither its sign nor selective coating yields an independently measured signed axial coefficient at equal wall mean.",
+      "independent_reference_transfer": "A physically separate pressure control exists for the article. Its gain and leakage relative to the two target mechanisms, species selectivity, acquisition cost and noise are unvalidated.",
+      "qualified": false,
+      "use": "Closest solid-state streaming-current measurement precedent."
+    },
+    {
+      "id": "L10",
+      "title": "Charged membrane access conductance COMSOL files",
+      "primary_source": "https://doi.org/10.1063/5.0295773",
+      "data_source": "https://zenodo.org/records/16758171",
+      "inspected_files": {
+        "scope": "public COMSOL file inventory, settings encoded in filenames and archive description",
+        "retrieval_url": "https://zenodo.org/api/records/16758171",
+        "status": 200,
+        "doi": "10.5281/zenodo.16758171",
+        "title": "Revisiting the access conductance of a nanopore in a charged membrane (2)",
+        "publication_date": "2025-08-07",
+        "size_count": 45,
+        "extension_counts": {
+          ".mph": 45
+        },
+        "files": [
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 2525290123,
+            "checksum": "md5:8c3c2e0d4d0bc59cab945d36dceef00f",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 110993318,
+            "checksum": "md5:c687c7ae2efe8031484780f72d9e0e7b",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 428017791,
+            "checksum": "md5:8d2fa16a690c4f6fd706c771fb34b15d",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 730295745,
+            "checksum": "md5:e1f461edb633e0ab3ddf832285e17b3e",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 244251214,
+            "checksum": "md5:56e7e44ff62a92685003d4ffc78659be",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 237665463,
+            "checksum": "md5:9e760c63f7f9e05af4e7def5367b8c8c",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 238274612,
+            "checksum": "md5:04ad271d90312d408f8aeddf1e883309",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph",
+            "bytes": 155120276,
+            "checksum": "md5:720f1b4181d0e1fe4d22f438f284f7ec",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 182257105,
+            "checksum": "md5:6b456f6ce1cd455e8b508619938b3276",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30_sig100-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 235646765,
+            "checksum": "md5:9075b9a868753441669b2a6db3084ed7",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30_sig100-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 745447571,
+            "checksum": "md5:6e1664ff97787f340624edfb0e663ab7",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig10_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 938935026,
+            "checksum": "md5:0534d941d0f26fa0e4a9c22cb3e856b6",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig10_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 863036245,
+            "checksum": "md5:ba2aa21603db725624b76c43cb69815e",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 241228073,
+            "checksum": "md5:e0235f320356dad3d0b812d9417718f5",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 110604360,
+            "checksum": "md5:77c1c64fb0fb922a8d8de6aceba40a61",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig1_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 1349718777,
+            "checksum": "md5:63b4d48c1ec206137be663f24ef09fd5",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig1_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 298760256,
+            "checksum": "md5:6997f4a86d1282db001bfa41c36a2f4f",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 588311742,
+            "checksum": "md5:d305cb9a1beb7851086cd32ebc15bc03",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 156615213,
+            "checksum": "md5:054abf785c51466f64010034e0a895f6",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 1083169460,
+            "checksum": "md5:6f813b5458f9e81d557dbb31195b2ce7",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 1087436432,
+            "checksum": "md5:b2e090c983e02bb0a90892da39870a57",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph",
+            "bytes": 204953510,
+            "checksum": "md5:e46e308fc0a0e7eef06f95df218d0137",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2d-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig100_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 292485275,
+            "checksum": "md5:f84c60ff8a0a39fe06258be0719018f3",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig100_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 1053799009,
+            "checksum": "md5:fbaaf74b9bcd8e674a00462897d7b49e",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 753627276,
+            "checksum": "md5:8eee275f91eb69e225ddb14cd031e864",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c10-a-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 149668919,
+            "checksum": "md5:d1175d549bd5bd7bbd122b5fe7f84677",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 362252425,
+            "checksum": "md5:6e39b30b76290396ed38f1fadcf58c50",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 276606393,
+            "checksum": "md5:5b4939044272ea00eabc45aea59dee30",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 690126791,
+            "checksum": "md5:18ed26f3498a75d468bdb885a2d60838",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 1561900301,
+            "checksum": "md5:8abd431d00b2dcc4b544e441f1933d0c",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c30-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 1077728883,
+            "checksum": "md5:6ef5fb06a1a1ad478db4acdb6f0b0942",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig30_c30-a-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig100_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 425360896,
+            "checksum": "md5:cc5e444e3050447b7b8f142ce62b18e0",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig100_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 1297201726,
+            "checksum": "md5:972e2860f9c2c40338020d10952f8186",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c10-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph",
+            "bytes": 247032329,
+            "checksum": "md5:3e98ef8484fd6a83e766667902d55b86",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 148034589,
+            "checksum": "md5:2bd18ee7a86244d5f7fca449e37fb8db",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 112288856,
+            "checksum": "md5:2bde6a0122f97ad8dc4f5e907bfb312d",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c10-sig-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph",
+            "bytes": 296009374,
+            "checksum": "md5:3fbac60fc481d8cbc5a0e80b52448cd4",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig1_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 865131329,
+            "checksum": "md5:b07044a1da7950611d8a43f1c87c6eaf",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig1_c10-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph",
+            "bytes": 234257925,
+            "checksum": "md5:dfbc58ea2ba746ea44b07c567acde564",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c30-sig-dV-mesh9-res4-P2+P1-c3-V2e-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2c-out.mph",
+            "bytes": 1054796576,
+            "checksum": "md5:48e8845b61dbf17ffd83b1737f85f437",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig60_c30-a-dV-mesh9-res4-P2+P1-c3-V2c-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10_sig100-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 292051769,
+            "checksum": "md5:47a203fccc47927522ac35831ea628a2",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10_sig100-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph",
+            "bytes": 2150685956,
+            "checksum": "md5:7327224765fe46d2e89e309f049884f2",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a50_c30-sig-dV-mesh9-res4-P2+P1-c3-V2b-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_sig10_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 1420518616,
+            "checksum": "md5:b54c68d526ee2587e98fee44de4eaca9",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_sig10_c30-a-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 286579062,
+            "checksum": "md5:af7ed29e6b84ef32743bab352eb77249",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a5_c10-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          },
+          {
+            "name": "electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph",
+            "bytes": 272175583,
+            "checksum": "md5:ebb5186134bfc25a0e0ee0c125bdd3e5",
+            "download": "https://zenodo.org/api/records/16758171/files/electrolyte-2d-membrane-KCl_H2O-L0.2_a1_c30-sig-dV-mesh9-res4-P2+P1-c3-V2-out.mph/content"
+          }
+        ]
+      },
+      "geometry": "Finite-element ultrathin membrane geometries with stated pore radius and bulk electrolyte variation; distinct from the target.",
+      "signed_plateau_repeats": "Numerical voltage parameter sweeps, with no hardware, repeated experimental plateaus or event time.",
+      "labeled_axial_truth": "Imposed model surface charge densities, not labeled laboratory odd wall profiles.",
+      "independent_reference_transfer": "No physical reference acquisition. This source independently simulates access behavior for a different geometry.",
+      "qualified": false,
+      "use": "External numerical comparison opportunity, separate from laboratory evidence."
+    },
+    {
+      "id": "L11",
+      "title": "Electrostatic gating of ionic conductance in layered nanopores",
+      "primary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13325867/",
+      "data_source": "https://doi.org/10.1021/acsnano.6c03174.s001",
+      "inspected_files": {
+        "scope": "full paper methods and ACS Figshare supplementary record",
+        "supplement": {
+          "api": "https://api.figshare.com/v2/articles/32660950",
+          "status": 200,
+          "files": [
+            {
+              "name": "nn6c03174_si_001.pdf",
+              "bytes": 4660947
+            }
+          ]
+        }
+      },
+      "geometry": "Heterogeneous hBN–graphene–hBN nanopores, characterized by TEM and modeled separately from the reference cylinder.",
+      "signed_plateau_repeats": "Experiments report positive and negative drive voltages and separate gate settings. No public raw paired signed plateau/repeat/timing dataset for the target was identified in the inspected supplement listing.",
+      "labeled_axial_truth": "Gate settings are independently controlled, but a fixed-mean static odd wall-charge amplitude is not measured or labeled.",
+      "independent_reference_transfer": "A separate gate electrode changes the electrical state; gate setting is not a calibrated independent partial-current or competitor readback.",
+      "qualified": false,
+      "use": "Physical supplemental control precedent and distinct rectification mechanism."
+    }
+  ],
+  "repository_searches": [
+    {
+      "repository": "Zenodo",
+      "endpoint": "https://zenodo.org/api/records",
+      "query": "title:(nanopore AND rectification) AND publication_date:[2020-01-01 TO 2026-12-04]",
+      "http_status": 200,
+      "indexed_count": 1,
+      "ranked_results": [
+        {
+          "doi": "10.5281/zenodo.23468020",
+          "title": "Power spectral density reveals multiscale dynamics and multilevel rectification in precipitate-assisted nanopore currents - METADATA",
+          "date": "2026-10-19",
+          "record": null
+        }
+      ]
+    },
+    {
+      "repository": "Zenodo",
+      "endpoint": "https://zenodo.org/api/records",
+      "query": "(nanopore AND \"current voltage\") AND publication_date:[2020-01-01 TO 2026-12-04]",
+      "http_status": 200,
+      "indexed_count": 0,
+      "ranked_results": []
+    },
+    {
+      "repository": "Zenodo",
+      "endpoint": "https://zenodo.org/api/records",
+      "query": "(nanopore AND \"surface charge\") AND publication_date:[2020-01-01 TO 2026-12-04]",
+      "http_status": 200,
+      "indexed_count": 8,
+      "ranked_results": [
+        {
+          "doi": "10.1016/j.rineng.2025.106714",
+          "title": "Molecular dynamics simulation of SDS-driven silica nanoparticle stabilization for wettability alteration in carbonate reservoirs",
+          "date": "2025-09",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.18940627",
+          "title": "Coupling Effects on Access Resistance of In-Series Nanopores",
+          "date": "2026-03-10",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.18386960",
+          "title": "Analysis of micro- and nanoplastics in air samples using tuneable resistive pulse sensing and raman spectroscopy",
+          "date": "2024-09",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.17284233",
+          "title": "Revisiting the access conductance of a nanopore in a charged membrane (3)",
+          "date": "2025-10-07",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.16758171",
+          "title": "Revisiting the access conductance of a nanopore in a charged membrane (2)",
+          "date": "2025-08-07",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.16758122",
+          "title": "Revisiting the access conductance of a nanopore in a charged membrane (1)",
+          "date": "2025-08-07",
+          "record": null
+        },
+        {
+          "doi": "10.1002/elps.202400132",
+          "title": "Assessment of Electrophoretic Mobility Determination in Nanoparticle Analysis: Two Parallel Techniques Converging in a Distinctive Parameter",
+          "date": "2025-04-29",
+          "record": null
+        },
+        {
+          "doi": "10.5281/zenodo.12724869",
+          "title": "Source Data for Baldelli et al., Performance of single nanopore and multi-pore membranes for blue energy",
+          "date": "2024-07-11",
+          "record": null
+        }
+      ]
+    },
+    {
+      "repository": "Figshare",
+      "endpoint": "https://api.figshare.com/v2/articles/search",
+      "query": "nanopore ionic current rectification",
+      "http_status": 200,
+      "indexed_count": null,
+      "ranked_results": [
+        {
+          "doi": "10.1021/acs.langmuir.6c05284.s001",
+          "title": "Improving Ionic\nCurrent Rectification in Misaligned\nJanus Bilayer Nanoporous Graphene through Tuning Electric Field Direction",
+          "date": "2026-10-03T16:09:52Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Improving_Ionic_Current_Rectification_in_Misaligned_Janus_Bilayer_Nanoporous_Graphene_through_Tuning_Electric_Field_Direction/34063178"
+        },
+        {
+          "doi": "10.1021/acs.jpclett.6c02625.s001",
+          "title": "Beyond the Ohmic\nLimit: Co-Ion Control and Conductance\nScaling Regimes in Rectifying Nanochannels",
+          "date": "2026-09-25T06:12:23Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Beyond_the_Ohmic_Limit_Co-Ion_Control_and_Conductance_Scaling_Regimes_in_Rectifying_Nanochannels/33993582"
+        },
+        {
+          "doi": "10.1021/acs.analchem.6c01666.s001",
+          "title": "Probing Acetylcholinesterase\nActivity and Enzyme Inhibitor\nEvaluation by Electrostatic-Gating Nanopores",
+          "date": "2026-09-21T08:04:24Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Probing_Acetylcholinesterase_Activity_and_Enzyme_Inhibitor_Evaluation_by_Electrostatic-Gating_Nanopores/33951149"
+        },
+        {
+          "doi": "10.1021/acsnano.6c03174.s001",
+          "title": "Electrostatic Gating\nof Ionic Conductance through\nHeterogeneous van der Waals Nanopores",
+          "date": "2026-06-12T16:07:46Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Electrostatic_Gating_of_Ionic_Conductance_through_Heterogeneous_van_der_Waals_Nanopores/32660950"
+        },
+        {
+          "doi": "10.1021/acs.analchem.5c07664.s001",
+          "title": "Nanopore Discriminating d‑Glucose\nEnantiomer Using a Designed Chiral Receptor",
+          "date": "2026-05-12T02:03:52Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Nanopore_Discriminating_d_Glucose_Enantiomer_Using_a_Designed_Chiral_Receptor/32249489"
+        },
+        {
+          "doi": "10.1021/jacs.5c17242.s001",
+          "title": "Harnessing Entropic\nEffects from Interlayer Coupling\nto Modulate Ion Transport and Rectification in Multilayered Janus\nGraphene Nanopores",
+          "date": "2026-01-10T01:03:23Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Harnessing_Entropic_Effects_from_Interlayer_Coupling_to_Modulate_Ion_Transport_and_Rectification_in_Multilayered_Janus_Graphene_Nanopores/31041679"
+        },
+        {
+          "doi": "10.1021/acs.analchem.5c02206.s001",
+          "title": "Programming\nIon Gating and Dynamic Response of Nanopores\nwith Responsive Tetrahedral DNA Nanostructures",
+          "date": "2025-08-05T16:33:38Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Programming_Ion_Gating_and_Dynamic_Response_of_Nanopores_with_Responsive_Tetrahedral_DNA_Nanostructures/29829415"
+        },
+        {
+          "doi": "10.1021/acs.nanolett.5c00853.s001",
+          "title": "Neuromorphic Reservoir Computing with Memristive Nanofluidic\nDiodes",
+          "date": "2025-06-10T03:06:04Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Neuromorphic_Reservoir_Computing_with_Memristive_Nanofluidic_Diodes/29276227"
+        },
+        {
+          "doi": "10.1021/acs.langmuir.4c03911.s001",
+          "title": "Modulation\nof Ion Transport in Nanopores Using Polyethylene\nGlycol",
+          "date": "2024-12-03T20:14:25Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Modulation_of_Ion_Transport_in_Nanopores_Using_Polyethylene_Glycol/27956606"
+        },
+        {
+          "doi": "10.1021/acsanm.4c04499.s001",
+          "title": "Enhancing DNA Translocation\nPerformance and Conformational\nChanges in Quartz Nanopipettes by Ionic Liquid Modification",
+          "date": "2024-10-07T18:33:23Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Enhancing_DNA_Translocation_Performance_and_Conformational_Changes_in_Quartz_Nanopipettes_by_Ionic_Liquid_Modification/27183408"
+        }
+      ]
+    },
+    {
+      "repository": "Figshare",
+      "endpoint": "https://api.figshare.com/v2/articles/search",
+      "query": "nanopore signed current voltage open pore",
+      "http_status": 200,
+      "indexed_count": null,
+      "ranked_results": []
+    },
+    {
+      "repository": "Figshare",
+      "endpoint": "https://api.figshare.com/v2/articles/search",
+      "query": "solid state nanopore surface charge",
+      "http_status": 200,
+      "indexed_count": null,
+      "ranked_results": [
+        {
+          "doi": "10.1021/acs.jpcc.6c04134.s001",
+          "title": "Distinct Electrification\nRegimes at Solid–Liquid\nInterfaces Revealed by Water Isotope Substitution",
+          "date": "2026-07-28T18:06:48Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Distinct_Electrification_Regimes_at_Solid_Liquid_Interfaces_Revealed_by_Water_Isotope_Substitution/33106546"
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014019.g001",
+          "title": "<p>PA nanopore peptide biosensor.</p>",
+          "date": "2026-02-19T18:41:10Z",
+          "record": "https://plos.figshare.com/articles/figure/_p_PA_nanopore_peptide_biosensor_p_/31372991"
+        },
+        {
+          "doi": "10.1021/acs.jpcb.5c06001.s002",
+          "title": "Molecular Mechanisms\nof Spontaneous Peptide Translocation\nthrough BC<sub>3</sub>/C<sub>3</sub>N Heterostructure Nanopores: A\nMolecular Dynamics Study",
+          "date": "2026-01-13T18:05:54Z",
+          "record": "https://acs.figshare.com/articles/dataset/Molecular_Mechanisms_of_Spontaneous_Peptide_Translocation_through_BC_sub_3_sub_C_sub_3_sub_N_Heterostructure_Nanopores_A_Molecular_Dynamics_Study/31059436"
+        },
+        {
+          "doi": "10.1021/acs.jpcb.5c06001.s001",
+          "title": "Molecular Mechanisms\nof Spontaneous Peptide Translocation\nthrough BC<sub>3</sub>/C<sub>3</sub>N Heterostructure Nanopores: A\nMolecular Dynamics Study",
+          "date": "2026-01-13T18:05:53Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Molecular_Mechanisms_of_Spontaneous_Peptide_Translocation_through_BC_sub_3_sub_C_sub_3_sub_N_Heterostructure_Nanopores_A_Molecular_Dynamics_Study/31059433"
+        },
+        {
+          "doi": "10.1021/acsnano.5c13339.s001",
+          "title": "Gate-Tunable Ionothermoelectric\nCooling in a Solid-State\nNanopore",
+          "date": "2025-11-22T00:45:15Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Gate-Tunable_Ionothermoelectric_Cooling_in_a_Solid-State_Nanopore/30680812"
+        },
+        {
+          "doi": "10.1021/acs.jpcb.5c06014.s001",
+          "title": "Random Walking\nDynamics of a DNA Nanorobot on a Two-Dimensional\nNanopore Track",
+          "date": "2025-11-04T00:03:47Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Random_Walking_Dynamics_of_a_DNA_Nanorobot_on_a_Two-Dimensional_Nanopore_Track/30525849"
+        },
+        {
+          "doi": "10.1021/acsenergylett.5c02093.s001",
+          "title": "Bridging Solution\nand Solid-State Mechanism: Confined\nQuasi-Solid-State Conversion in Li–S Batteries",
+          "date": "2025-10-25T14:23:03Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Bridging_Solution_and_Solid-State_Mechanism_Confined_Quasi-Solid-State_Conversion_in_Li_S_Batteries/30445423"
+        },
+        {
+          "doi": "10.1021/acs.analchem.4c01901.s001",
+          "title": "Monitoring\nEnzymatic Reaction Kinetics and Activity\nAssays in Confined Nanospace",
+          "date": "2024-07-18T16:03:20Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Monitoring_Enzymatic_Reaction_Kinetics_and_Activity_Assays_in_Confined_Nanospace/26326822"
+        },
+        {
+          "doi": "10.1021/acs.analchem.4c01700.s001",
+          "title": "Effect of Membrane Thickness on Ion Transport in pH-Regulated\nZero-Depth Interfacial Nanopores",
+          "date": "2024-06-27T12:41:14Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Effect_of_Membrane_Thickness_on_Ion_Transport_in_pH-Regulated_Zero-Depth_Interfacial_Nanopores/26116968"
+        },
+        {
+          "doi": "10.1021/acsnano.4c00829.s001",
+          "title": "Electro-osmotic\nFlow Generation via a Sticky Ion Action",
+          "date": "2024-06-04T13:04:37Z",
+          "record": "https://acs.figshare.com/articles/journal_contribution/Electro-osmotic_Flow_Generation_via_a_Sticky_Ion_Action/25966414"
+        }
+      ]
+    },
+    {
+      "repository": "DataCite",
+      "endpoint": "https://api.datacite.org/dois",
+      "query": "titles.title:(nanopore AND rectification) AND publicationYear:[2020 TO 2026]",
+      "http_status": 200,
+      "indexed_count": 4,
+      "ranked_results": [
+        {
+          "doi": "10.48550/arxiv.2402.01321",
+          "title": "Ionic Current Rectification in Nanopores: Effects of Nanopore Material, Electrolyte and Surface Treatment",
+          "date": 2024,
+          "record": "https://arxiv.org/abs/2402.01321"
+        },
+        {
+          "doi": "10.5281/zenodo.23468020",
+          "title": "Power spectral density reveals multiscale dynamics and multilevel rectification in precipitate-assisted nanopore currents - METADATA",
+          "date": 2026,
+          "record": "https://zenodo.org/doi/10.5281/zenodo.23468020"
+        },
+        {
+          "doi": "10.48550/arxiv.2606.17012",
+          "title": "Evolution of Nonlinear Ion Transport in Nanopore Arrays: Ionic Conductance, Current Rectification, and Osmotic Power",
+          "date": 2026,
+          "record": "https://arxiv.org/abs/2606.17012"
+        },
+        {
+          "doi": "10.5281/zenodo.23468019",
+          "title": "Power spectral density reveals multiscale dynamics and multilevel rectification in precipitate-assisted nanopore currents - METADATA",
+          "date": 2026,
+          "record": "https://zenodo.org/doi/10.5281/zenodo.23468019"
+        }
+      ]
+    },
+    {
+      "repository": "DataCite",
+      "endpoint": "https://api.datacite.org/dois",
+      "query": "titles.title:(nanopore AND \"current voltage\") AND publicationYear:[2020 TO 2026]",
+      "http_status": 200,
+      "indexed_count": 1,
+      "ranked_results": [
+        {
+          "doi": "10.5281/zenodo.24561751",
+          "title": "NANOMERIDIAN INTERFACES AND MOLECULAR TRANSPORT F021–F030 · STARLI · White Rainbow Era · Research Working Draft v1.1 量子奈米經絡與自主再生文明|第三家族 不因古老而否定,不因神秘而確信。 讓經絡的古老智慧,在量子與奈米的微觀世界中接受檢驗;讓生命再生的可能,在數學與科學的邊界中自由萌芽。 讓美好具有繼續發生的能力。 Let ancient wisdom inspire new questions, and let rigorous science give life new possibilities for renewal. Prospective integrated s",
+          "date": 2026,
+          "record": "https://zenodo.org/doi/10.5281/zenodo.24561751",
+          "title_truncated": true
+        }
+      ]
+    }
+  ]
+}

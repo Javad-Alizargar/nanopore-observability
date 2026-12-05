@@ -1,0 +1,124 @@
+{
+  "version": "0.7.0-manuscript-figures",
+  "claim_scope": "Steady nanopore simulations with a fixed-mean axial wall-charge mode. Report conditional detection, signed-set inference, model transfer and indistinguishable counterexamples under the stated timing and noise assumptions. Public recordings supply contextual evidence with incomplete target truth or calibration.",
+  "figure_rules": "Six main figures and three supplementary figures, six panels per figure. Each rendered panel has a source-data record, source hashes and an individual review. The 43.50 s Step 3 and 153.50 s Steps 4–6 clocks use distinct comparisons.",
+  "figures": [
+    {
+      "id": "1",
+      "objective": "Connect equal-mean wall patterns to field and current contrasts and check the numerical resolution of those contrasts.",
+      "references": ["P01", "P02", "P15", "U08", "X01"],
+      "panels": {
+        "A": {"scope": "Physical wall profiles at fixed mean", "check": "Verify the signed unit conversion and common mean over the active axial grid."},
+        "B": {"scope": "Interior and near-wall mobile-charge difference", "check": "Verify the subtraction order, salt, terminal condition and shell boundary against the original field."},
+        "C": {"scope": "Signed pore current versus pore bias", "check": "Verify physical current units, drift-free simulation conditions and labels for different bath salts."},
+        "D": {"scope": "Mode-specific pore-current differences", "check": "Distinguish even and odd wall-pair differences from parity of the observed current and preserve sign and numerical flags."},
+        "E": {"scope": "Mobile-field contrast versus pore-current contrast", "check": "Verify volume weighting, normalization, units, and resolution criteria for the plotted pairs."},
+        "F": {"scope": "Fixed wall-mode contrasts over joint mesh refinement", "check": "Compare only matching fixed profiles, salt and command conditions. Explicitly flag below-criterion even signals."}
+      }
+    },
+    {
+      "id": "2",
+      "objective": "Trace how voltage division, terminal offsets and the retained nuisance rank change wall-current information.",
+      "references": ["U01", "U02", "U08", "P17", "X05"],
+      "panels": {
+        "A": {"scope": "Nominal voltage division at the terminal circuit", "check": "Verify command equals pore voltage plus access voltage, including signs, assumptions and matching geometry."},
+        "B": {"scope": "Access-resistance effect on wall-current contrast", "check": "Check numerical units and the source of access multipliers and contrast definitions."},
+        "C": {"scope": "Direct terminal checks of interpolated predictions", "check": "Verify direct versus interpolated differences with linked simulation conditions or tolerance."},
+        "D": {"scope": "Wall contribution compared with illustrative electrode-offset signal", "check": "Show the offset convention, bias and amplitude. Mark the assumed offset as a scenario."},
+        "E": {"scope": "Local pair signal retained under different nuisance columns", "check": "Verify whitening and how strongly the rank and free-offset specification change the projected norm."},
+        "F": {"scope": "Held-out detection sensitivity to electrode rank", "check": "Keep the 43.50 s Step 3 design, precise one-sided power bound and secondary rank cutoff explicit."}
+      }
+    },
+    {
+      "id": "3",
+      "objective": "Compare the finite library and held-out detection decisions under the common 153.50 s acquisition cap.",
+      "references": ["D03", "D04", "D07", "B02", "X09"],
+      "panels": {
+        "A": {"scope": "Finite design library and selection distance", "check": "Separate deterministic design ranking from held-out trials and verify both within-category winners."},
+        "B": {"scope": "Charged acquisition components for selected and conventional arms", "check": "Confirm active + idle equals the cap and count controls and salt exchanges separately."},
+        "C": {"scope": "Conditional held-out power at tested wall amplitudes", "check": "Verify worst exact lower bounds over signs, offsets and competing scales and the corresponding size gate."},
+        "D": {"scope": "Certified finite-cell false-positive bounds under competing mechanisms", "check": "Keep the rank-zero control and flag modeled responses that coincide on measured support."},
+        "E": {"scope": "Conditional oracle sensitivity to reference precision", "check": "Verify that assumed rectification-control SD varies with terminal SD and acquisition time fixed."},
+        "F": {"scope": "Smallest tested coefficient meeting the size and power gates", "check": "Allow a no-passing status, show exact evaluated noise conditions and preserve the discrete amplitude grid."}
+      }
+    },
+    {
+      "id": "4",
+      "objective": "Report signed amplitude sets, coverage, and the change in resolution when reference transfer is uncertain.",
+      "references": ["I01", "I03", "I04", "I08", "I10"],
+      "panels": {
+        "A": {"scope": "Amplitude-specific critical values", "check": "Verify the maximum order statistic, the finite calibration family and the common chi-square comparison."},
+        "B": {"scope": "Coverage on fresh fine-grid transport means", "check": "Verify cell count, exact one-sided lower bounds and which truth and projection are applied."},
+        "C": {"scope": "Set cardinality and unconditional correct-direction decisions", "check": "Report discrete labels and verify all-draw denominators at each tested magnitude."},
+        "D": {"scope": "Coverage when reference gain or wall leakage is wrong", "check": "Verify separate stresses, dimensionless transfer coefficients and the unchanged fit."},
+        "E": {"scope": "Paired four-model transfer uncertainty remedy", "check": "Verify same observations, calibrated branch union, larger sets, and empirical coverage of declared stress cases."},
+        "F": {"scope": "Directional decision outcomes across noise conditions", "check": "Verify physical sign, full decision partition, scenario covariance, and presentation of very rare outcomes."}
+      }
+    },
+    {
+      "id": "5",
+      "objective": "Check transport model agreement, numerical scale and frozen-calibration transfer to an independently implemented axial solver.",
+      "references": ["X01", "X02", "X04", "I12", "I13"],
+      "panels": {
+        "A": {"scope": "Comparison of signed uniform-wall current", "check": "Verify geometry, shared bath salts, signed units and numerical overlap across independent implementations."},
+        "B": {"scope": "Even wall response versus signed physical coefficient", "check": "Compare the same wall contrasts at matched terminal commands and identify the mesh and closure."},
+        "C": {"scope": "Absolute model disagreement on current scale", "check": "Separate absolute current and wall contrast and mark illustrative precision scales."},
+        "D": {"scope": "Direct and refinement verification of the odd difference", "check": "Separate root interpolation error and mesh dependence and verify quantities in fA."},
+        "E": {"scope": "Held-out coverage of the frozen fit under reduced truth", "check": "Check every lower bound, preserve two below-target cells and identify scope."},
+        "F": {"scope": "Coverage changes using the same noise draws", "check": "Verify pairing, cell sample size and both change and whitened mean difference."}
+      }
+    },
+    {
+      "id": "6",
+      "objective": "Quantify when parity, raw signed current and an extra paid measurement leave attribution unresolved.",
+      "references": ["D01", "D02", "I06", "X09", "X11", "X12"],
+      "panels": {
+        "A": {"scope": "Odd-current contrast discarded by parity averaging", "check": "Verify signs, scale and definition of the exact parity twin at both orientations."},
+        "B": {"scope": "Paired retention of zero and its endpoint twin", "check": "Check common draws, scope of the structural rule, disjoint percentages and unresolved outcome."},
+        "C": {"scope": "Raw signed and detrended known-pair power bounds", "check": "Keep the same 153.50 s schedules and show assumptions and the 5% false-positive threshold."},
+        "D": {"scope": "Cation contrast and competing current partition", "check": "Verify comparator electrical-current units and the split that matches the extra measurement."},
+        "E": {"scope": "Model-based power versus proxy precision", "check": "Verify equal-slot replacement, independent known-pair noise assumptions, and worst split."},
+        "F": {"scope": "Continuous partition sensitivity close to the mimicking split", "check": "Define the continuous values as a calculation on the existing means, not new charge measurements or a physical partition prior."}
+      }
+    },
+    {
+      "id": "S1",
+      "objective": "Expose solver, Gauss law, symmetry, refinement and stopping-tolerance checks underlying the physical panels.",
+      "references": ["U04", "U08", "U09", "I12", "X01"],
+      "panels": {
+        "A": {"scope": "Dimensional Gauss-law and charge-sign check", "check": "Confirm normal convention, SI units and independent flux balances."},
+        "B": {"scope": "Conservation of current at different axial faces", "check": "Use an actual observed residual and known scale. Label normalized versus absolute errors."},
+        "C": {"scope": "Comparison of signed reflection residuals", "check": "Match geometry, orientation, and the corresponding positive or negative voltage."},
+        "D": {"scope": "Stock and neutral-split solution agreement", "check": "Verify comparable inputs and quantitative residual differences."},
+        "E": {"scope": "Radial and axial refinement contributions", "check": "Verify each changed dimension, step size and same fixed analyte-free wall family."},
+        "F": {"scope": "Stopping-tolerance sensitivity", "check": "Distinguish solver stopping control, achieved correction and response change."}
+      }
+    },
+    {
+      "id": "S2",
+      "objective": "Document the earlier nuisance-rank, noise and paid-reference transfer sensitivity tests.",
+      "references": ["B01", "B02", "D07", "P07", "I11"],
+      "panels": {
+        "A": {"scope": "Secondary rank treatment across Step 3 arms and scenarios", "check": "Identify both cutoffs and distinguish the Step 3 budget from Step 4."},
+        "B": {"scope": "Noise and covariance effects in the Step 3 discrete design", "check": "Verify the gate statuses versus the original finite scenarios and summarize conditioning."},
+        "C": {"scope": "False-positive sensitivity to paid reference gain", "check": "Match the original cutoffs, null cell denominator and two paid Step 4 reference arms."},
+        "D": {"scope": "Power under combined gain and leakage settings", "check": "Verify fixed assumptions, observed monotonic or censored behavior and sample sizes."},
+        "E": {"scope": "Finite passing-amplitude comparison in transfer stress", "check": "Distinguish size failures from insufficient power even when their detected amplitudes are both missing."},
+        "F": {"scope": "Sign, coverage, or comparison of control-transfer alternatives", "check": "Make explicit what comparison is derived and keep modeled and device parameters separate."}
+      }
+    },
+    {
+      "id": "S3",
+      "objective": "Preserve independent-model implementation detail, residual behavior and computational reproducibility.",
+      "references": ["I12", "I13", "X01", "X04", "X05"],
+      "panels": {
+        "A": {"scope": "Local assay runtime by phase", "check": "Verify milliseconds, batch size and median versus min–max across the warm runs."},
+        "B": {"scope": "Successive axial refinement differences in odd current", "check": "Compare the same electrode settings across recorded mesh resolutions."},
+        "C": {"scope": "Poisson and terminal conservation residuals", "check": "Use separate units or normalized criteria and identify zero-handling on any log scale."},
+        "D": {"scope": "Linearized versus actual electrode-offset effect", "check": "Verify exact signed shifts, response units and source interpolation."},
+        "E": {"scope": "Retained amplitude-count tradeoffs in cross-model validation", "check": "Distinguish set resolution from a coverage statement and rank-zero from an informative result."},
+        "F": {"scope": "Fit fallback and per-cell coverage metrics", "check": "Distinguish model-inadequate counts and change in coverage across simulation scenarios."}
+      }
+    }
+  ]
+}

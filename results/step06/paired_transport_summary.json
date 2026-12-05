@@ -1,0 +1,23 @@
+{
+  "scope": "Secondary paired model comparison of the calibrated set at ideal reference transfer. Both models share exactly the Step 6 projected standard Gaussian innovations per cell. Current means are computed at the exact shifted electrode command. The reduced side reproduces the primary calibrated per-cell coverage counts; the fine comparison here has the same draws as reduced.",
+  "input_sha256": {
+    "protocol/step06_independent_validation.json": "2517ebbe9a5e495115400cdb5fa1e3cc35829995fed0394b8a0e400aa47fa621",
+    "protocol/step05_inference.json": "699480d3e1c73d9e20667ef09043951c77562267e54b5cb60beb12302ecc5411",
+    "protocol/step04_design.json": "4b96d26e43e830b4be2eef86749cec9e2e1b1c800745ef58ab156c7017b276c6",
+    "results/step04/candidate_schedules.json": "729104d471bdbb50c524a30a33b98233f8c1976eae2c3b805d2554d1de553450",
+    "results/step05/inference_summary.json": "3e781508a39a67d7379d1f57ac772dcce8c4bca0eb487a180dd7de3ad656a9e9",
+    "results/step03/profile_bank.npz": "8be0f310164a4853ba341d5bd61e43e5a04c9ba44582854075b83708e0f4070b",
+    "results/step05/forward_truth.npz": "a5d8cc445ea080f3cbe6c520a0947895af46ea347e79993203ab0eaa1b7868b2",
+    "results/step06/reduced_transport.npz": "71d95366736bfd6f801e68339b6a128f1a6875423b4c6a64083512653a387811",
+    "results/step04/mechanisms.npz": "03cf224092f40ab17de3949d25076d4c85d01550997381e7e53108797d0ad19f",
+    "results/step06/validation_cells.csv": "d58e28ed6ca20eed30aa7593d949f33691f35d7f4b09bad1bd9d6038b8ea35f7",
+    "results/step06/validation_summary.json": "8a62335d649a5655729b8d56f61b42a386bbfb1a729beff872da576680cad7b5",
+    "scripts/stage6_paired_transport.py": "6128f9a6b1773ba9c04b1f97c079573a79d792afa111269751d688252c193233"
+  },
+  "cells_sha256": "edf7d9735cb54e789b456ecc1089938c1d823c26d0b099c016908b4433979964",
+  "cell_count": 1680,
+  "draw_pairs": 3440640,
+  "maximum_coverage_rate_difference": 0.001953125,
+  "maximum_paired_nonmatching_coverage_count": 4,
+  "maximum_whitened_mean_difference": 0.026866825288579383
+}

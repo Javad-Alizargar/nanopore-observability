@@ -1,0 +1,92 @@
+{
+  "version": "0.1.0-prospective",
+  "status": "Step 1 computational scope and preflight. No instrument calibration or laboratory result is available.",
+  "question": "What is the smallest area-centered, same-mean axial wall-charge contrast that signed external current measurements can reliably distinguish in a defined solid-state pore under matched acquisition cost and calibrated uncertainty?",
+  "primary_estimand": "Amplitude a of one predeclared area-mean-zero axial wall-charge mode, in C/m² after Step 2 verifies dimensional sign and scaling. Preflight uses the dimensionless upstream boundary input q. Hold mean wall charge separate. At a symmetric cylinder use wall arc-length/area centering; verify any taper with the actual surface-area weight.",
+  "primary_mode": "First axial odd contrast in a reflection-symmetric cylinder (mirror-oriented pair), with a separate even same-mean control. Select predeclared known-sign contrast or unknown-sign two-sided endpoint before using held-out observations. Keep local derivative and finite-amplitude contrasts distinct.",
+  "secondary_estimands": [
+    "Near-wall mobile ionic concentration-difference field and shell integral",
+    "Position- and mode-specific prediction and uncertainty",
+    "Numerically resolvable current contrast separate from experiment-level detection"
+  ],
+  "problem_setting": [
+    "Start with steady symmetric-bath signed I–V. Terminal observation is signed axial current with one recorded protocol and noise covariance.",
+    "Use radius, taper/access, offset, drift, and possibly regulated charge as profiled nuisances with independent calibration where available.",
+    "Compare conventional I–V, repeats and goal-oriented design at equal total acquisition budget. Keep derived parity/reversal statistics in the underlying covariance block.",
+    "Prior benchmarks include Liu's spatial profile fit, Burger's noisy synthetic permanent-charge inverse, Valiskó's same-total forward comparisons, and the user's scalar and Gaussian fixed-charge inversions."
+  ],
+  "decision": [
+    "Primary diagnostic is a measured-or-scenario-specific minimum detectable contrast at prespecified false-positive rate 0.05 and power 0.80. These values are design choices, not observations. Test target power on held-out trials and report interval and any unreachable region.",
+    "Freeze cost and covariance assumptions, contrast grid and decision rule before evaluating held-out results. Use independently seeded null calibration and null/alternative validation. Add conservative cutoff calibration if desired, and report binomial intervals and Monte Carlo standard errors.",
+    "Start with regularized conservative finite-volume inversion and nonlinear profile likelihood. Use whitened projected sensitivities as local planning tools, not proof of global identifiability.",
+    "For numerical preflight, show contrast difference-of-differences across mesh/tolerance and reflection. Require observed signal at least 10× the larger observed mesh or tolerance change for a quantitative claim; treat as a practical triage rule, not certified error. Check signed stability separately. Report missing/failing points and refine."
+  ],
+  "claim_boundaries": [
+    "Do not describe same-mean comparisons, charge profile fitting, optimal design, or Fisher/Schur projection as firsts.",
+    "Scope novelty to a reproducible nanopore-specific matched-cost detection study with nuisance profiling, independent truth and calibrated error. The available search bounds, but cannot guarantee, priority.",
+    "Use calibrated plateau-mean noise and joint covariance before experimental claims. Published broadband RMS is context only.",
+    "Start in the actual supported geometry and symmetric baths. Salt gradients, access asymmetry and charge regulation require additional validated operators. Keep simulated probes and conditional mobile-charge predictions distinct from measured quantities."
+  ],
+  "adjacent_baselines": [
+    {
+      "source": "https://github.com/Javad-Alizargar/nanopore-da-pinn/tree/v0.007",
+      "evidence": "corrected forward finite-volume and clean known-charge reconstruction"
+    },
+    {
+      "source": "https://github.com/Javad-Alizargar/nanopore-pino-surrogate/blob/main/scripts/run_stage21_colab.py#L112",
+      "evidence": "scalar inverse with current, reversal or selectivity protocols"
+    },
+    {
+      "source": "https://github.com/Javad-Alizargar/conservative-dd-neural-pnp-nanopores_Repo/blob/main/src/inverse_charge.py",
+      "evidence": "noisy Gaussian bulk/fixed-charge shape regularized inverse"
+    }
+  ],
+  "stages": [
+    [
+      "1",
+      "Verify scope, source claims, solver symmetries and each main figure design",
+      "This step"
+    ],
+    [
+      "2",
+      "Validate the terminal operator, dimensional wall sign, mesh resolution and noise/cost model",
+      "Next"
+    ],
+    [
+      "3",
+      "Freeze truth families, detectability endpoints, nuisance ranges and independent validation",
+      "Planned"
+    ],
+    [
+      "4",
+      "Optimize and compare acquisition schedules at equal cost",
+      "Planned"
+    ],
+    [
+      "5",
+      "Run benchmark inversions, power and coverage simulations on held-out cases",
+      "Planned"
+    ],
+    [
+      "6",
+      "Stress independent model/geometry and benchmark reproducible software; use external experimental data when adequate",
+      "Planned"
+    ],
+    [
+      "7",
+      "Independently verify all final panels, tables, data and scientific claims",
+      "Planned"
+    ],
+    [
+      "8",
+      "Write the paper and package the software, data and reproducibility release",
+      "Planned"
+    ]
+  ],
+  "design_audit_actions": [
+    "Freeze acquisition cost in elapsed time for bias changes, settling, plateau collection, repeats, salt changes, and protocol-specific calibration overhead. Document which shared setup costs enter each arm.",
+    "Lock the sign decision and whether both signs or the worst prespecified nuisance scenario must pass. Record power and false-positive intervals with an independent null-validation split and Monte Carlo error.",
+    "Verify the wall-flux sign and relation between dimensionless q and physical charge for each geometry. Separate effective ion mobilities from wall charge. Constrain them independently or report a declared transport-model mismatch scenario.",
+    "Use a fixed continuous area-centered profile family when comparing numerical grids. Keep a separate check of the original discrete-mean-centered pilot. Use independent truth models before studying practical resolution."
+  ]
+}

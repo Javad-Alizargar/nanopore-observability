@@ -1,0 +1,894 @@
+{
+  "scope": "Secondary numerical check of the small odd-current contrast. The CPC calculations reuse the Stage 5 independent charged terminal roots and add direct uniform-wall roots at \u00b150 mV. These checks do not alter the locked validation bank. The other rows are independent axial-model mesh comparisons.",
+  "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+  "new_direct_uniform_targets": 12,
+  "new_pnp_solve_count": 16,
+  "input_sha256": {
+    "results/step05/forward_truth.csv": "8e380d781d53044bef2616d326061628e9481535e2d2cd09965822666422c99f",
+    "results/step06/reduced_transport.csv": "8a50f203749cbffaf5f8865af5bbe7b9804400ea06f233d4187c86a8f055d51c"
+  },
+  "maximum_cpc_direct_vs_interpolated_odd_error_fA": 2.834900442394428e-06,
+  "maximum_axial_121_to_241_cell_odd_change_fA": 3.6738001654157415e-06,
+  "cpc_direct": [
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.02356756267909077,
+      "interpolated_odd_change_fA": -0.02356472801147902,
+      "absolute_error_fA": 2.834667611750774e-06
+    },
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.023567562911921414,
+      "interpolated_odd_change_fA": -0.02356472801147902,
+      "absolute_error_fA": 2.834900442394428e-06
+    },
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.0023392648727167398,
+      "interpolated_odd_change_fA": -0.002339295548154041,
+      "absolute_error_fA": 3.0675437301397324e-08
+    },
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.002339264639886096,
+      "interpolated_odd_change_fA": -0.002339295548154041,
+      "absolute_error_fA": 3.090826794505119e-08
+    },
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": 0.0012703707907348871,
+      "interpolated_odd_change_fA": 0.0012704185210168362,
+      "absolute_error_fA": 4.7730281949043274e-08
+    },
+    {
+      "radius_nm": 5.0,
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": 0.0012703719548881054,
+      "interpolated_odd_change_fA": 0.0012704185210168362,
+      "absolute_error_fA": 4.6566128730773926e-08
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.02226871568018396,
+      "interpolated_odd_change_fA": -0.022266784917519544,
+      "absolute_error_fA": 1.9307626644149423e-06
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.02226871603852487,
+      "interpolated_odd_change_fA": -0.022266784917519544,
+      "absolute_error_fA": 1.931121005327441e-06
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.0021101224701851606,
+      "interpolated_odd_change_fA": -0.00211019316338934,
+      "absolute_error_fA": 7.069320417940617e-08
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": -0.0021101225283928216,
+      "interpolated_odd_change_fA": -0.00211019316338934,
+      "absolute_error_fA": 7.06349965184927e-08
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": 0.0012417708057910204,
+      "interpolated_odd_change_fA": 0.001241818768903613,
+      "absolute_error_fA": 4.7963112592697144e-08
+    },
+    {
+      "radius_nm": 5.125,
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "direct_odd_change_fA": 0.0012417708057910204,
+      "interpolated_odd_change_fA": 0.001241818768903613,
+      "absolute_error_fA": 4.7963112592697144e-08
+    }
+  ],
+  "axial_mesh": [
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.004677187710512953,
+        -0.004679656588905345,
+        -0.004680286936491029
+      ],
+      "absolute_finest_mesh_change_fA": 6.303475856839214e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.011852443039060745,
+        -0.0118588422128596,
+        -0.011860476214678783
+      ],
+      "absolute_finest_mesh_change_fA": 1.63400181918405e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.024747412358919973,
+        -0.024761794698861195,
+        -0.02476546849720762
+      ],
+      "absolute_finest_mesh_change_fA": 3.673798346426338e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.004677187711422448,
+        -0.004679656588905345,
+        -0.004680286937400524
+      ],
+      "absolute_finest_mesh_change_fA": 6.303484951786231e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.01185244303815125,
+        -0.01185884221104061,
+        -0.011860476219226257
+      ],
+      "absolute_finest_mesh_change_fA": 1.6340081856469624e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.024747412353463005,
+        -0.024761794704318163,
+        -0.02476546850448358
+      ],
+      "absolute_finest_mesh_change_fA": 3.6738001654157415e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0009681170777184889,
+        -0.0009691472805570811,
+        -0.0009694117034086958
+      ],
+      "absolute_finest_mesh_change_fA": 2.6442285161465406e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.002479612739989534,
+        -0.0024822926498018205,
+        -0.0024829808389768004
+      ],
+      "absolute_finest_mesh_change_fA": 6.881891749799252e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0053796224819961935,
+        -0.005385748954722658,
+        -0.005387324810726568
+      ],
+      "absolute_finest_mesh_change_fA": 1.5758560039103031e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0009681170740805101,
+        -0.0009691472769191023,
+        -0.0009694116888567805
+      ],
+      "absolute_finest_mesh_change_fA": 2.644119376782328e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.002479612725437619,
+        -0.0024822926352499053,
+        -0.0024829807953210548
+      ],
+      "absolute_finest_mesh_change_fA": 6.881600711494684e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0053796224819961935,
+        -0.005385748954722658,
+        -0.005387324752518907
+      ],
+      "absolute_finest_mesh_change_fA": 1.5757977962493896e-06
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00011409260332584381,
+        -0.00011435867054387927,
+        -0.00011442269897088408
+      ],
+      "absolute_finest_mesh_change_fA": 6.402842700481415e-08
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0002918048994615674,
+        -0.00029247766360640526,
+        -0.00029264064505696297
+      ],
+      "absolute_finest_mesh_change_fA": 1.6298145055770874e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0006312828045338392,
+        -0.0006326911970973015,
+        -0.0006330388132482767
+      ],
+      "absolute_finest_mesh_change_fA": 3.4761615097522736e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00011409266153350472,
+        -0.00011435867054387927,
+        -0.00011442264076322317
+      ],
+      "absolute_finest_mesh_change_fA": 6.397021934390068e-08
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00029180501587688923,
+        -0.00029247801285237074,
+        -0.00029264052864164114
+      ],
+      "absolute_finest_mesh_change_fA": 1.62515789270401e-07
+    },
+    {
+      "truth": "reduced_axial_nominal",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0006312823388725519,
+        -0.0006326914299279451,
+        -0.0006330385804176331
+      ],
+      "absolute_finest_mesh_change_fA": 3.471504896879196e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.004395339037273516,
+        -0.00439765746023113,
+        -0.004398249389851117
+      ],
+      "absolute_finest_mesh_change_fA": 5.919296199863311e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.011160843679135724,
+        -0.011166843330101983,
+        -0.011168375242050388
+      ],
+      "absolute_finest_mesh_change_fA": 1.5319119484047405e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0234638948495558,
+        -0.023477325108615332,
+        -0.023480755120544927
+      ],
+      "absolute_finest_mesh_change_fA": 3.4300119295949116e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.004395339036818768,
+        -0.004397657460685878,
+        -0.004398249389396369
+      ],
+      "absolute_finest_mesh_change_fA": 5.919287104916293e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.011160843679135724,
+        -0.011166843330101983,
+        -0.011168375239321904
+      ],
+      "absolute_finest_mesh_change_fA": 1.5319092199206352e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 10.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.02346389484773681,
+        -0.023477325099520385,
+        -0.023480755126001895
+      ],
+      "absolute_finest_mesh_change_fA": 3.43002648151014e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0009097384318010882,
+        -0.0009107059959205799,
+        -0.0009109543207159732
+      ],
+      "absolute_finest_mesh_change_fA": 2.4832479539327323e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.002334316319320351,
+        -0.0023368308611679822,
+        -0.002337476282264106
+      ],
+      "absolute_finest_mesh_change_fA": 6.45421096123755e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00509390581282787,
+        -0.005099640024127439,
+        -0.005101112357806414
+      ],
+      "absolute_finest_mesh_change_fA": 1.4723336789757013e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0009097384390770458,
+        -0.0009107059922826011,
+        -0.000910954324353952
+      ],
+      "absolute_finest_mesh_change_fA": 2.483320713508874e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.002334316319320351,
+        -0.0023368308757198974,
+        -0.0023374762677121907
+      ],
+      "absolute_finest_mesh_change_fA": 6.453919922932982e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 100.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00509390581282787,
+        -0.005099639936815947,
+        -0.005101112328702584
+      ],
+      "absolute_finest_mesh_change_fA": 1.4723918866366148e-06
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00010721891885623336,
+        -0.00010746903717517853,
+        -0.00010752910748124123
+      ],
+      "absolute_finest_mesh_change_fA": 6.007030606269836e-08
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0002747935941442847,
+        -0.0002754292218014598,
+        -0.0002755826571956277
+      ],
+      "absolute_finest_mesh_change_fA": 1.5343539416790009e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": -0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0005985803436487913,
+        -0.0005999314598739147,
+        -0.0006002583540976048
+      ],
+      "absolute_finest_mesh_change_fA": 3.2689422369003296e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 10.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00010721886064857244,
+        -0.00010746897896751761,
+        -0.0001075289910659194
+      ],
+      "absolute_finest_mesh_change_fA": 6.00120984017849e-08
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 25.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.00027479371055960655,
+        -0.00027542957104742527,
+        -0.0002755826571956277
+      ],
+      "absolute_finest_mesh_change_fA": 1.5308614820241928e-07
+    },
+    {
+      "truth": "reduced_axial_off_geometry",
+      "salt_mM": 1000.0,
+      "fraction": 0.6,
+      "command_mV": 50.0,
+      "odd_change_fA_by_61_121_241_cells": [
+        -0.0005985801108181477,
+        -0.0005999314598739147,
+        -0.0006002583540976048
+      ],
+      "absolute_finest_mesh_change_fA": 3.2689422369003296e-07
+    }
+  ],
+  "new_uniform_root_log": [
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03962666257271971,
+      "implicit_terminal_V": -0.0499999999925782,
+      "voltage_balance_residual_V": 7.421806225149652e-12,
+      "ionic_current_A": -1.5543363150292502e-11,
+      "axial_current_range_A": 4.8467614016778965e-26,
+      "peak_axial_current_A": 1.5543363150292534e-11,
+      "potential_correction": 4.361028899113606e-12,
+      "minimum_reduced_concentration": 0.9903464764835073,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 667380496.7146556,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.039626662578601736,
+      "implicit_terminal_V": -0.04999999999999999,
+      "voltage_balance_residual_V": 1.3877787807814457e-17,
+      "ionic_current_A": -1.554336315259968e-11,
+      "axial_current_range_A": 5.816113682013476e-26,
+      "peak_axial_current_A": 1.5543363152599715e-11,
+      "potential_correction": 4.564345429391992e-12,
+      "minimum_reduced_concentration": 0.9903464764834908,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 667380496.7146556,
+      "pnps_in_terminal_root": 2
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03962666257271971,
+      "implicit_terminal_V": 0.049999999992578474,
+      "voltage_balance_residual_V": -7.421528669393496e-12,
+      "ionic_current_A": 1.5543363150292916e-11,
+      "axial_current_range_A": 5.169878828456423e-26,
+      "peak_axial_current_A": 1.5543363150292948e-11,
+      "potential_correction": 4.510926354672762e-12,
+      "minimum_reduced_concentration": 0.9903464764835382,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 667380496.7146556,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03962666257860152,
+      "implicit_terminal_V": 0.05000000000000023,
+      "voltage_balance_residual_V": 2.2898349882893854e-16,
+      "ionic_current_A": 1.5543363152600368e-11,
+      "axial_current_range_A": 4.8467614016778965e-26,
+      "peak_axial_current_A": 1.5543363152600397e-11,
+      "potential_correction": 4.3321943254959194e-12,
+      "minimum_reduced_concentration": 0.9903464764834817,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 667380496.7146556,
+      "pnps_in_terminal_root": 2
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 100.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03962604710482098,
+      "implicit_terminal_V": -0.04999999999991911,
+      "voltage_balance_residual_V": 8.089362513175047e-14,
+      "ionic_current_A": -1.5544285375683673e-10,
+      "axial_current_range_A": 1.809457589959748e-25,
+      "peak_axial_current_A": 1.5544285375683686e-10,
+      "potential_correction": 2.0705095624129477e-13,
+      "minimum_reduced_concentration": 0.9978404793596818,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 66738049.67146557,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 100.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03962604710482098,
+      "implicit_terminal_V": 0.04999999999991911,
+      "voltage_balance_residual_V": -8.089362513175047e-14,
+      "ionic_current_A": 1.5544285375683668e-10,
+      "axial_current_range_A": 2.0679515313825692e-25,
+      "peak_axial_current_A": 1.5544285375683675e-10,
+      "potential_correction": 8.867608253596004e-14,
+      "minimum_reduced_concentration": 0.9978404793596822,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 66738049.67146557,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 1000.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03962596079322805,
+      "implicit_terminal_V": -0.04999999999999962,
+      "voltage_balance_residual_V": 3.8163916471489756e-16,
+      "ionic_current_A": -1.5544414704715424e-09,
+      "axial_current_range_A": 1.2407709188295415e-24,
+      "peak_axial_current_A": 1.5544414704715432e-09,
+      "potential_correction": 6.843951945965931e-13,
+      "minimum_reduced_concentration": 0.9993768388823399,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 6673804.967146556,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.0,
+      "salt_mM": 1000.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03962596079322805,
+      "implicit_terminal_V": 0.04999999999999964,
+      "voltage_balance_residual_V": -3.608224830031759e-16,
+      "ionic_current_A": 1.5544414704715453e-09,
+      "axial_current_range_A": 1.2407709188295415e-24,
+      "peak_axial_current_A": 1.554441470471546e-09,
+      "potential_correction": 3.2664506949969807e-13,
+      "minimum_reduced_concentration": 0.9993768388823405,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.009999999999999998,
+      "access_ohm": 6673804.967146556,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03840653451526789,
+      "implicit_terminal_V": -0.04999999999271767,
+      "voltage_balance_residual_V": 7.282334457681117e-12,
+      "ionic_current_A": -1.5827455649043115e-11,
+      "axial_current_range_A": 4.8467614016778965e-26,
+      "peak_axial_current_A": 1.582745564904313e-11,
+      "potential_correction": 3.720393784711895e-12,
+      "minimum_reduced_concentration": 0.9904879055051016,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 732490789.0770612,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03840653452086167,
+      "implicit_terminal_V": -0.0499999999999997,
+      "voltage_balance_residual_V": 3.0531133177191805e-16,
+      "ionic_current_A": -1.5827455651347915e-11,
+      "axial_current_range_A": 4.2005265481208437e-26,
+      "peak_axial_current_A": 1.5827455651347934e-11,
+      "potential_correction": 3.608965556956001e-12,
+      "minimum_reduced_concentration": 0.990487905505053,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 732490789.0770612,
+      "pnps_in_terminal_root": 2
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03840653451526789,
+      "implicit_terminal_V": 0.049999999992717294,
+      "voltage_balance_residual_V": -7.282709157951928e-12,
+      "ionic_current_A": 1.58274556490426e-11,
+      "axial_current_range_A": 3.877409121342317e-26,
+      "peak_axial_current_A": 1.582745564904262e-11,
+      "potential_correction": 3.5599231895666605e-12,
+      "minimum_reduced_concentration": 0.9904879055050628,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 732490789.0770612,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 10.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.038406534520861964,
+      "implicit_terminal_V": 0.04999999999999974,
+      "voltage_balance_residual_V": -2.636779683484747e-16,
+      "ionic_current_A": 1.582745565134757e-11,
+      "axial_current_range_A": 3.877409121342317e-26,
+      "peak_axial_current_A": 1.5827455651347592e-11,
+      "potential_correction": 3.560426259374694e-12,
+      "minimum_reduced_concentration": 0.9904879055050358,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 732490789.0770612,
+      "pnps_in_terminal_root": 2
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 100.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.0384058807992652,
+      "implicit_terminal_V": -0.04999999999992172,
+      "voltage_balance_residual_V": 7.828460102388135e-14,
+      "ionic_current_A": -1.5828348115155296e-10,
+      "axial_current_range_A": 1.2924697071141057e-25,
+      "peak_axial_current_A": 1.5828348115155302e-10,
+      "potential_correction": 2.2857106832252505e-13,
+      "minimum_reduced_concentration": 0.9978481314534177,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 73249078.90770611,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 100.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.0384058807992652,
+      "implicit_terminal_V": 0.04999999999992169,
+      "voltage_balance_residual_V": -7.831235659949698e-14,
+      "ionic_current_A": 1.5828348115155265e-10,
+      "axial_current_range_A": 1.0339757656912846e-25,
+      "peak_axial_current_A": 1.5828348115155268e-10,
+      "potential_correction": 3.514172459972986e-13,
+      "minimum_reduced_concentration": 0.9978481314534193,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 73249078.90770611,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 1000.0,
+      "fraction": 0.0,
+      "reference_command_mV": -50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": -0.03840578956301213,
+      "implicit_terminal_V": -0.04999999999999967,
+      "voltage_balance_residual_V": 3.3306690738754696e-16,
+      "ionic_current_A": -1.5828472671439664e-09,
+      "axial_current_range_A": 1.4475660719677984e-24,
+      "peak_axial_current_A": 1.5828472671439668e-09,
+      "potential_correction": 8.135242696508116e-13,
+      "minimum_reduced_concentration": 0.9993776702660031,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 7324907.8907706095,
+      "pnps_in_terminal_root": 1
+    },
+    {
+      "stage": "odd_gap_uniform_direct_terminal",
+      "radius_nm": 5.125,
+      "salt_mM": 1000.0,
+      "fraction": 0.0,
+      "reference_command_mV": 50.0,
+      "electrode_offset_mV": 0,
+      "pore_bias_V": 0.03840578956301213,
+      "implicit_terminal_V": 0.04999999999999967,
+      "voltage_balance_residual_V": -3.3306690738754696e-16,
+      "ionic_current_A": 1.5828472671439672e-09,
+      "axial_current_range_A": 1.4475660719677984e-24,
+      "peak_axial_current_A": 1.5828472671439677e-09,
+      "potential_correction": 4.304770515745071e-13,
+      "minimum_reduced_concentration": 0.9993776702660018,
+      "iterations": 2,
+      "mean_wall_sigma_C_m2": -3.571544658709793e-05,
+      "mean_wall_q": -0.010249999999999999,
+      "access_ohm": 7324907.8907706095,
+      "pnps_in_terminal_root": 1
+    }
+  ]
+}

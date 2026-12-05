@@ -1,0 +1,21 @@
+{
+  "version": "step04-control-transfer-exploratory-v1",
+  "status": "Exploratory secondary sensitivity grid specified after the primary Step 4 benchmark and before these runs. It uses the existing selected schedules and frozen primary cutoffs without retuning.",
+  "design": {
+    "winner_key": "paid_rectification_control",
+    "baseline_arm": "baseline_100mM_full_signed_rectification_control",
+    "truth_geometry": "matched_nominal",
+    "terminal_noise_fA": 5.0,
+    "terminal_rho": 0.0,
+    "control_noise_fA": 2.0,
+    "reference_salt_mM": 100.0,
+    "reference_command_mV": 50.0
+  },
+  "true_control_gain": [0.5, 0.75, 1.0, 1.25, 1.5],
+  "true_signed_wall_leakage": [0.0, 0.1, 0.25, 0.5, 1.0],
+  "control_truth": "The paid control is lambda*b + kappa*W + independent Gaussian error. b is the terminal-equivalent rectification scale in fA. W is the signed half-sum of the wall-minus-uniform terminal currents at +50 and -50 mV in 100 mM, evaluated using the true wall fraction and nominal geometry. W is in fA. The two coefficients are dimensionless. Only the paid control mean changes. Terminal current, covariance, timing, and the lambda=1, kappa=0 fit are inherited from the primary benchmark.",
+  "holdout": "Inherit the three electrode offsets, both rectification scales, seven wall fractions, and per-cell draw counts from Step 4. Use fresh role-separated seeds. Reuse identical underlying draws across gain/leakage settings and both schedules within a given truth cell. W equals zero at a uniform wall, so all leakage levels at fixed arm and gain share the same null outcomes.",
+  "decision": "Reuse the stored primary cutoffs and strict score > cutoff rule. Require all null cells to have one-sided exact 95% upper bounds of at most 0.05 and both signs with all offsets and scales to have one-sided 95% lower power bounds of at least 0.80 at the candidate and all larger sampled amplitudes. Report point estimates and the worst cells independently of passing status.",
+  "limits": "This is a discrete synthetic transfer perturbation at one noise level and one nominal geometry with a known interference shape. It does not establish a physical control, any accuracy range on a real device, interval coverage simultaneously across this grid, or performance for an exact counterfeit to which the control is blind.",
+  "seed": 420260425
+}

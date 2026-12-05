@@ -1,0 +1,169 @@
+{
+  "input_sha256": {
+    "results/step03/profile_bank.npz": "8be0f310164a4853ba341d5bd61e43e5a04c9ba44582854075b83708e0f4070b",
+    "results/step03/profile_bank.json": "fe06e4f0d764b5e6c1397ccaf53dc2fde4d807b43264f95ed049979d04b8f8ff",
+    "results/step02/terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "results/step02/pore_iv_curves.csv": "784c2dc72ff04191860ebdc3902434d233c9268462ea46bb5848a00a63aa7b5d"
+  },
+  "artifact_sha256": "03cf224092f40ab17de3949d25076d4c85d01550997381e7e53108797d0ad19f",
+  "coordinates": {
+    "name": [
+      "stage3_rectification",
+      "flat_salt_amplitude",
+      "saturating_salt_amplitude",
+      "quartic_voltage_shape",
+      "access_voltage_quadratic"
+    ],
+    "role": [
+      "design",
+      "held_out",
+      "held_out",
+      "held_out",
+      "held_out"
+    ],
+    "salt_mM": [
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "voltage_mV": [
+      -50.0,
+      -25.0,
+      -10.0,
+      0.0,
+      10.0,
+      25.0,
+      50.0
+    ],
+    "radius_nm": [
+      4.75,
+      5.0,
+      5.25
+    ],
+    "access_multiplier": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "amplitude_uC_m2": [
+      21.42926795225876,
+      10.71463397612938,
+      5.35731698806469,
+      -0.0,
+      -5.35731698806469,
+      -10.71463397612938,
+      -21.42926795225876
+    ]
+  },
+  "axes": {
+    "shape": [
+      "name",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "salt_weight": [
+      "name",
+      "salt_mM"
+    ],
+    "mean_fA_per_scale": [
+      "name",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "wall_signature_fA": [
+      "radius_nm",
+      "access_multiplier",
+      "amplitude_uC_m2",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "wall_nominal_salt_weight": [
+      "salt_mM"
+    ],
+    "access_geometry_fA_per_scale": [
+      "radius_nm",
+      "access_multiplier",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "access_geometry_fA_per_eta": [
+      "radius_nm",
+      "access_multiplier",
+      "salt_mM",
+      "voltage_mV"
+    ],
+    "equal_noise_salt_contrast": [
+      "salt_mM"
+    ],
+    "reference_salt_contrasts": [
+      "nonreference_salt_mM",
+      "salt_mM"
+    ]
+  },
+  "reference": {
+    "salt_mM": 100.0,
+    "absolute_command_mV": 50.0
+  },
+  "scale_definition": "Multiply mean_fA_per_scale by a signed amplitude expressed in fA at 100 mM and either 50 mV polarity. Shape is normalized within salt to one at either 50 mV polarity. Salt weight is the 50 mV response at each salt relative to 100 mM. All mechanism arrays here are even-current coordinates at zero electrode offset.",
+  "mechanism_recipes": {
+    "stage3_rectification": "The parity-even difference of Stage 3 rectifying and symmetric pore discrepancies at zero physical wall amplitude. This is the one design family. Its signed reference amplitude can be fitted as a nuisance.",
+    "flat_salt_amplitude": "Stage 3 voltage shapes normalized within each salt, with the same 50 mV nuisance amplitude at all salts.",
+    "saturating_salt_amplitude": "Stage 3 voltage shapes with a deliberately declared saturation law c/(c + 100 mM); 100 mM is an assumed half-response scale.",
+    "quartic_voltage_shape": "Stage 3 between-salt 50 mV responses, with within-salt shape (Vcmd/50 mV)^4.",
+    "access_voltage_quadratic": "An illustrative asymmetric access drop uses Vcmd=Vpore+R I-eta*(R I)^2/(50 mV). At eta=0, the local derivative is terminal dI/dV times (R I)^2/(50 mV), evaluated at the Stage 3 uniform-wall baseline and symmetrized in command. The main signature uses nominal radius and nominal Hall multiplier; an array retains all bank geometries. This is a synthetic voltage-dependent access stress, not a resolved access calculation or experimental fit."
+  },
+  "wall_collision": "For each geometry and signed wall hypothesis let the counterfeit equal parity-even(current at that amplitude) minus parity-even(uniform current). Added to the uniform-wall even observations, its signature is exactly the alternative by construction. This establishes a limitation for the chosen parity-even readouts when a matching nuisance is allowed. It supplies no physical probability, and the odd signed-current coordinates may differ.",
+  "salt_contrast_definition": "Normalize the nominal largest signed wall mirror half-contrast at 50 mV by its 100 mM value. Project that direction orthogonally to the design rectification salt vector. The resulting unit Euclidean vector is an equal-noise single-bias screening calculation; it does not choose or optimize the clock-constrained acquisition. The two reference contrasts separately subtract each nonreference salt's design ratio times the 100 mM readout.",
+  "scope": "The held-out mechanism parameters are fixed alternative scenarios. All signatures share the Step 2 and Step 3 numerical base and represent no new PNP solves, device measurements, or physical prevalence estimates. Added mechanism current is defined in the parity-even terminal channel. An independent design estimator must account for its own noise, nuisance projection, and clock budget.",
+  "salt_weight_by_mechanism": {
+    "stage3_rectification": [
+      0.4988001063169345,
+      1.0,
+      1.4963291292028096
+    ],
+    "flat_salt_amplitude": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "saturating_salt_amplitude": [
+      0.18181818181818182,
+      1.0,
+      1.8181818181818181
+    ],
+    "quartic_voltage_shape": [
+      0.4988001063169345,
+      1.0,
+      1.4963291292028096
+    ],
+    "access_voltage_quadratic": [
+      0.09998227912313273,
+      1.0,
+      10.00024946101423
+    ]
+  },
+  "wall_mirror_half_contrast_fA_at_50mV": [
+    -9.178631132032933,
+    -14.369921625555435,
+    -16.17523662711028
+  ],
+  "wall_nominal_salt_weight": [
+    0.6387391226761931,
+    1.0,
+    1.1256315134206631
+  ],
+  "equal_noise_salt_contrast": [
+    0.6992075744035778,
+    0.46446922435727933,
+    -0.5434860692985719
+  ],
+  "checks": {
+    "stage3_reference_amplitude_fA": 5.466735214620712,
+    "discarded_odd_component_in_stage3_rectification_fA": 0.00021802099399792496,
+    "maximum_even_collision_error_fA": 2.0679515313825692e-25,
+    "maximum_unmatched_odd_wall_component_fA": 0.026260622680638335,
+    "access_nonlinear_root_cases": 189,
+    "maximum_access_root_baseline_error_fA": 3.083927873392883e-10,
+    "maximum_access_root_linearized_error_fA_per_reference_fA": 2.911086898707871e-09
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "source": {
+    "url": "https://github.com/Javad-Alizargar/nanopore-da-pinn",
+    "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+    "configuration": "configs/surface_wall_0p036mC.yaml"
+  },
+  "input_sha256": {
+    "results/step02/pore_iv_curves.csv": "784c2dc72ff04191860ebdc3902434d233c9268462ea46bb5848a00a63aa7b5d",
+    "results/step02/terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "results/step03/profile_bank.npz": "8be0f310164a4853ba341d5bd61e43e5a04c9ba44582854075b83708e0f4070b",
+    "results/step03/profile_bank.json": "fe06e4f0d764b5e6c1397ccaf53dc2fde4d807b43264f95ed049979d04b8f8ff"
+  },
+  "output_sha256": {
+    "forward_truth.npz": "a5d8cc445ea080f3cbe6c520a0947895af46ea347e79993203ab0eaa1b7868b2",
+    "forward_truth.csv": "8e380d781d53044bef2616d326061628e9481535e2d2cd09965822666422c99f"
+  },
+  "truth_names": [
+    "fine_grid_nominal",
+    "fine_grid_off_geometry"
+  ],
+  "grid_cell_nodes_nr_nz": [
+    61,
+    181
+  ],
+  "sigma0_C_m2": -3.571544658709793e-05,
+  "radius_nm": [
+    5.0,
+    5.125
+  ],
+  "access_multiplier": [
+    1.0,
+    1.125
+  ],
+  "salt_mM": [
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "fraction": [
+    -0.6,
+    -0.3,
+    -0.15,
+    0.0,
+    0.15,
+    0.3,
+    0.6
+  ],
+  "voltage_mV": [
+    -50.0,
+    -25.0,
+    -10.0,
+    0.0,
+    10.0,
+    25.0,
+    50.0
+  ],
+  "electrode_offset_mV": [
+    -0.075,
+    0.0,
+    0.075
+  ],
+  "mean_axes": [
+    "truth_name",
+    "fraction",
+    "salt_mM",
+    "voltage_mV"
+  ],
+  "shifted_mean_axes": [
+    "truth_name",
+    "fraction",
+    "salt_mM",
+    "voltage_mV",
+    "electrode_offset_mV"
+  ],
+  "wall_model": "Physical mean sigma0 is held constant at both radii, with the antisymmetrized first discrete axial cosine harmonic. The sign of the physical coefficient is reversed relative to fraction because sigma0 is negative.",
+  "sampling": "Each signed fraction at both radii and all salts has direct 61\u00d7181 neutral-split CPC solves at zero and near positive center commands 10, 25 and 50.2 mV. A coarser Step 2 interpolation only supplies initial pore-voltage locations. The 50.2 mV guard covers all offset queries without extrapolation. Negative pore-voltage knots use axial reflection with simultaneous fraction sign reversal. The new pore currents use PCHIP and a bracketed Hall terminal solve at the requested commands. The shifted means re-evaluate that terminal curve at the stated command offsets, and are distinct from the local derivative approximation.",
+  "direct_check": "The independent terminal checks run new fine-grid PNP evaluations inside the voltage-balance root at centered signed \u00b150 mV, selected interior commands, and +50 mV with +0.075 mV electrode offset. Every evaluation and holdout result is recorded in the CSV, with iteration evaluations separate from final roots. Positive and negative direct contrasts check reflection. No raw knot outside the sampled voltage range is used.",
+  "dependency_scope": "These are independent finite-volume evaluations on a finer mesh and at a previously unsolved off-grid charged radius. The equations, charge family, reservoirs, conductivity model, and idealized access operator remain shared with the fitter. This is a numerical discretization and geometry challenge, with no independent device, resolved access region, or alternate transport mechanism.",
+  "checks": {
+    "new_pnp_solve_count": 233,
+    "curve_knot_pnp_solve_count": 168,
+    "reflected_negative_pore_curve_knots": 126,
+    "independent_direct_terminal_target_count": 42,
+    "independent_direct_terminal_pnp_solve_count": 65,
+    "maximum_potential_correction": 1.9115443603001658e-11,
+    "minimum_reduced_concentration": 0.9872823321188963,
+    "maximum_axial_current_range_A": 1.6543612251060553e-24,
+    "maximum_direct_terminal_residual_V": 3.376639245988855e-13,
+    "maximum_held_out_current_error_fA": 0.0006160412267490756,
+    "maximum_held_out_mirror_contrast_error_fA": 0.001208786559800501,
+    "maximum_direct_signed_reflection_error_fA": 3.4924596548080444e-09,
+    "maximum_offset_linearization_error_fA": 5.697889719158411e-05,
+    "maximum_zero_command_current_fA": 1.5862320665394512e-09,
+    "nominal_stage3_41x121_mirror_fA_by_salt": [
+      18.357262264064047,
+      28.739843251096318,
+      32.35047325422056
+    ],
+    "nominal_stage5_61x181_mirror_fA_by_salt": [
+      18.362162680890833,
+      28.763645184459165,
+      32.425373242469504
+    ],
+    "nominal_stage5_relative_change_by_salt": [
+      0.0002669470401574343,
+      0.0008281859144078401,
+      0.0023152671573103667
+    ],
+    "direct_terminal_mirrors": [
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 10.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 18.36337146698861,
+        "interpolated_terminal_contrast_fA": 18.362162680890833
+      },
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 10.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 18.36337146745427,
+        "interpolated_terminal_contrast_fA": 18.36216268089447
+      },
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 100.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 28.763860089791706,
+        "interpolated_terminal_contrast_fA": 28.763645184459165
+      },
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 100.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 28.76386008935515,
+        "interpolated_terminal_contrast_fA": 28.763645184459165
+      },
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 1000.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 32.425328858429566,
+        "interpolated_terminal_contrast_fA": 32.425373242469504
+      },
+      {
+        "radius_nm": 5.0,
+        "salt_mM": 1000.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 32.42532885633409,
+        "interpolated_terminal_contrast_fA": 32.425373242469504
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 10.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 17.153311036383457,
+        "interpolated_terminal_contrast_fA": 17.15228617525281
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 10.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 17.15331103709832,
+        "interpolated_terminal_contrast_fA": 17.15228617525281
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 100.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 26.846059374220204,
+        "interpolated_terminal_contrast_fA": 26.845878873136826
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 100.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 26.84605937433662,
+        "interpolated_terminal_contrast_fA": 26.845878873136826
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 1000.0,
+        "command_mV": 50.0,
+        "direct_terminal_contrast_fA": 30.25975090940483,
+        "interpolated_terminal_contrast_fA": 30.25979181029834
+      },
+      {
+        "radius_nm": 5.125,
+        "salt_mM": 1000.0,
+        "command_mV": -50.0,
+        "direct_terminal_contrast_fA": 30.259750908939168,
+        "interpolated_terminal_contrast_fA": 30.259791810065508
+      }
+    ]
+  }
+}

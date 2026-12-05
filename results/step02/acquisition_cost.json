@@ -1,0 +1,464 @@
+{
+  "status": "Illustrative planning scenarios, not measured nanopore cycle times or optimized schedules.",
+  "conventions": "Initial chamber is pre-filled and at 0 mV. Independent calibration is charged once per salt block and is separate from commanded 0-mV readings. A bias transition is charged when the command changes. Salt exchange and calibration are separate event durations. Sorting or alternating changes sequence but does not alter the event rule.",
+  "trace_format_for_target_calibration": [
+    "device_id",
+    "sweep_id",
+    "observation_id",
+    "phase",
+    "start_s",
+    "stop_s",
+    "electrolyte_and_pH",
+    "commanded_mV",
+    "sample_rate_Hz",
+    "filter_Hz",
+    "current_units",
+    "geometry_source",
+    "blank_or_open_pore",
+    "calibration_independence"
+  ],
+  "phases_to_timestamp": [
+    "preparation and initial calibration",
+    "exchange start and stop",
+    "bias command and settled plateau start",
+    "plateau end",
+    "independent zero or electrode calibration",
+    "overhead and failed/retried acquisition"
+  ],
+  "bias_sequences_mV": {
+    "single_salt_21_reading_repeats": [
+      [
+        100.0,
+        -50
+      ],
+      [
+        100.0,
+        -25
+      ],
+      [
+        100.0,
+        -10
+      ],
+      [
+        100.0,
+        0
+      ],
+      [
+        100.0,
+        10
+      ],
+      [
+        100.0,
+        25
+      ],
+      [
+        100.0,
+        50
+      ],
+      [
+        100.0,
+        -50
+      ],
+      [
+        100.0,
+        -25
+      ],
+      [
+        100.0,
+        -10
+      ],
+      [
+        100.0,
+        0
+      ],
+      [
+        100.0,
+        10
+      ],
+      [
+        100.0,
+        25
+      ],
+      [
+        100.0,
+        50
+      ],
+      [
+        100.0,
+        -50
+      ],
+      [
+        100.0,
+        -25
+      ],
+      [
+        100.0,
+        -10
+      ],
+      [
+        100.0,
+        0
+      ],
+      [
+        100.0,
+        10
+      ],
+      [
+        100.0,
+        25
+      ],
+      [
+        100.0,
+        50
+      ]
+    ],
+    "three_salt_21_reading_sweep": [
+      [
+        10.0,
+        -50
+      ],
+      [
+        10.0,
+        -25
+      ],
+      [
+        10.0,
+        -10
+      ],
+      [
+        10.0,
+        0
+      ],
+      [
+        10.0,
+        10
+      ],
+      [
+        10.0,
+        25
+      ],
+      [
+        10.0,
+        50
+      ],
+      [
+        100.0,
+        -50
+      ],
+      [
+        100.0,
+        -25
+      ],
+      [
+        100.0,
+        -10
+      ],
+      [
+        100.0,
+        0
+      ],
+      [
+        100.0,
+        10
+      ],
+      [
+        100.0,
+        25
+      ],
+      [
+        100.0,
+        50
+      ],
+      [
+        1000.0,
+        -50
+      ],
+      [
+        1000.0,
+        -25
+      ],
+      [
+        1000.0,
+        -10
+      ],
+      [
+        1000.0,
+        0
+      ],
+      [
+        1000.0,
+        10
+      ],
+      [
+        1000.0,
+        25
+      ],
+      [
+        1000.0,
+        50
+      ]
+    ],
+    "three_salt_21_reading_alternating": [
+      [
+        10.0,
+        0
+      ],
+      [
+        10.0,
+        50
+      ],
+      [
+        10.0,
+        -50
+      ],
+      [
+        10.0,
+        25
+      ],
+      [
+        10.0,
+        -25
+      ],
+      [
+        10.0,
+        10
+      ],
+      [
+        10.0,
+        -10
+      ],
+      [
+        100.0,
+        0
+      ],
+      [
+        100.0,
+        50
+      ],
+      [
+        100.0,
+        -50
+      ],
+      [
+        100.0,
+        25
+      ],
+      [
+        100.0,
+        -25
+      ],
+      [
+        100.0,
+        10
+      ],
+      [
+        100.0,
+        -10
+      ],
+      [
+        1000.0,
+        0
+      ],
+      [
+        1000.0,
+        50
+      ],
+      [
+        1000.0,
+        -50
+      ],
+      [
+        1000.0,
+        25
+      ],
+      [
+        1000.0,
+        -25
+      ],
+      [
+        1000.0,
+        10
+      ],
+      [
+        1000.0,
+        -10
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "timing": {
+        "label": "fast_turnaround_scenario",
+        "shared_setup_s": 0.0,
+        "salt_exchange_s": 5.0,
+        "salt_calibration_s": 2.0,
+        "changed_bias_settle_s": 0.1,
+        "dwell_s": 0.25,
+        "inter_read_overhead_s": 0.05
+      },
+      "schedules": {
+        "single_salt_21_reading_repeats": {
+          "reading_count": 21,
+          "salt_exchange_count": 0,
+          "calibration_count": 1,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 0.0,
+            "independent_salt_calibrations": 2.0,
+            "bias_settling": 2.1,
+            "collecting_current": 5.25,
+            "inter_read_overhead": 1.0
+          },
+          "total_seconds": 10.35
+        },
+        "three_salt_21_reading_sweep": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 10.0,
+            "independent_salt_calibrations": 6.0,
+            "bias_settling": 2.1,
+            "collecting_current": 5.25,
+            "inter_read_overhead": 1.0
+          },
+          "total_seconds": 24.35
+        },
+        "three_salt_21_reading_alternating": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 20,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 10.0,
+            "independent_salt_calibrations": 6.0,
+            "bias_settling": 2.0,
+            "collecting_current": 5.25,
+            "inter_read_overhead": 1.0
+          },
+          "total_seconds": 24.25
+        }
+      }
+    },
+    {
+      "timing": {
+        "label": "middle_timing_scenario",
+        "shared_setup_s": 0.0,
+        "salt_exchange_s": 45.0,
+        "salt_calibration_s": 10.0,
+        "changed_bias_settle_s": 0.5,
+        "dwell_s": 1.0,
+        "inter_read_overhead_s": 0.1
+      },
+      "schedules": {
+        "single_salt_21_reading_repeats": {
+          "reading_count": 21,
+          "salt_exchange_count": 0,
+          "calibration_count": 1,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 0.0,
+            "independent_salt_calibrations": 10.0,
+            "bias_settling": 10.5,
+            "collecting_current": 21.0,
+            "inter_read_overhead": 2.0
+          },
+          "total_seconds": 43.5
+        },
+        "three_salt_21_reading_sweep": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 90.0,
+            "independent_salt_calibrations": 30.0,
+            "bias_settling": 10.5,
+            "collecting_current": 21.0,
+            "inter_read_overhead": 2.0
+          },
+          "total_seconds": 153.5
+        },
+        "three_salt_21_reading_alternating": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 20,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 90.0,
+            "independent_salt_calibrations": 30.0,
+            "bias_settling": 10.0,
+            "collecting_current": 21.0,
+            "inter_read_overhead": 2.0
+          },
+          "total_seconds": 153.0
+        }
+      }
+    },
+    {
+      "timing": {
+        "label": "slow_exchange_scenario",
+        "shared_setup_s": 0.0,
+        "salt_exchange_s": 180.0,
+        "salt_calibration_s": 30.0,
+        "changed_bias_settle_s": 2.0,
+        "dwell_s": 3.0,
+        "inter_read_overhead_s": 0.3
+      },
+      "schedules": {
+        "single_salt_21_reading_repeats": {
+          "reading_count": 21,
+          "salt_exchange_count": 0,
+          "calibration_count": 1,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 0.0,
+            "independent_salt_calibrations": 30.0,
+            "bias_settling": 42.0,
+            "collecting_current": 63.0,
+            "inter_read_overhead": 6.0
+          },
+          "total_seconds": 141.0
+        },
+        "three_salt_21_reading_sweep": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 21,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 360.0,
+            "independent_salt_calibrations": 90.0,
+            "bias_settling": 42.0,
+            "collecting_current": 63.0,
+            "inter_read_overhead": 6.0
+          },
+          "total_seconds": 561.0
+        },
+        "three_salt_21_reading_alternating": {
+          "reading_count": 21,
+          "salt_exchange_count": 2,
+          "calibration_count": 3,
+          "changed_bias_count": 20,
+          "phase_seconds": {
+            "shared_setup": 0.0,
+            "salt_exchanges": 360.0,
+            "independent_salt_calibrations": 90.0,
+            "bias_settling": 40.0,
+            "collecting_current": 63.0,
+            "inter_read_overhead": 6.0
+          },
+          "total_seconds": 559.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "input_sha256": {
+    "results/step05/forward_truth.json": "ba32bd94c3d921d55bf444e62e4a87e917b027b0766d225210d90126ab55eeb2",
+    "results/step05/forward_truth.npz": "a5d8cc445ea080f3cbe6c520a0947895af46ea347e79993203ab0eaa1b7868b2",
+    "results/step02/terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400"
+  },
+  "output_sha256": {
+    "reduced_transport.npz": "71d95366736bfd6f801e68339b6a128f1a6875423b4c6a64083512653a387811",
+    "reduced_transport.csv": "8a50f203749cbffaf5f8865af5bbe7b9804400ea06f233d4187c86a8f055d51c"
+  },
+  "truth_name": [
+    "reduced_axial_nominal",
+    "reduced_axial_off_geometry"
+  ],
+  "coordinates": {
+    "radius_nm": [
+      5.0,
+      5.125
+    ],
+    "access_multiplier": [
+      1.0,
+      1.125
+    ],
+    "salt_mM": [
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "fraction": [
+      -0.6,
+      -0.3,
+      -0.15,
+      0.0,
+      0.15,
+      0.3,
+      0.6
+    ],
+    "voltage_mV": [
+      -50.0,
+      -25.0,
+      -10.0,
+      0.0,
+      10.0,
+      25.0,
+      50.0
+    ],
+    "electrode_offset_mV": [
+      -0.075,
+      0.0,
+      0.075
+    ],
+    "species_name": [
+      "cation",
+      "anion"
+    ],
+    "axial_cell_count": [
+      61,
+      121,
+      241
+    ]
+  },
+  "mean_axes": [
+    "truth_name",
+    "fraction",
+    "salt_mM",
+    "voltage_mV"
+  ],
+  "shifted_axes": [
+    "truth_name",
+    "fraction",
+    "salt_mM",
+    "voltage_mV",
+    "electrode_offset_mV"
+  ],
+  "physical_scalars": {
+    "reference_source": {
+      "url": "https://github.com/Javad-Alizargar/nanopore-da-pinn",
+      "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+      "configuration": "configs/surface_wall_0p036mC.yaml"
+    },
+    "length_m": 3e-08,
+    "temperature_K": 298.15,
+    "permittivity_F_m": 6.950537433048001e-10,
+    "diffusion_m2_s_by_species": [
+      1.96e-09,
+      2.03e-09
+    ],
+    "wall_mean_C_m2": -3.571544658709793e-05,
+    "bulk_conductivity_S_m_by_salt": [
+      0.1498395600295102,
+      1.4983956002951022,
+      14.983956002951023
+    ]
+  },
+  "equations": {
+    "poisson": "-u'' = [F c_b L^2/(epsilon V_T)] (c_plus - c_minus + 2 sigma/(R F c_b)); u=potential/V_T, axial coordinate z/L, concentrations relative to c_b. A negative wall gives negative fixed volume charge. The finite-volume wall cosine is averaged per cell and antisymmetrized.",
+    "species_flux": "With w=z_i u, B(x)=x/expm1(x), and delta=w_right-w_left, the oriented SG face flux is [B(delta)c_left-B(-delta)c_right]/distance. Positive flux points left to right. Include half-cell distances at equal-concentration Dirichlet baths.",
+    "terminal_current": "Species contributions are pi R^2 F c_b D_i z_i times dimensionless flux divided by L. Anion contribution includes its negative valence. The signed ionic current sums both contributions. Vcmd + offset = Vpore + I times the idealized symmetric two-sided Maxwell-Hall access resistance.",
+    "nonlinear_solver": "Slotboom face resistances analytically eliminate steady-state concentrations. A screened-Poisson-preconditioned Newton method uses directional derivatives of the cumulative face resistances. Near-zero exponential means use a Taylor series. Every signed command and shifted command was evaluated directly; no branch reflection or I-V interpolation is used. Terminal conductance uses analytic tangent differentiation."
+  },
+  "scope": "The reduced model has a different radial closure and independent implementation of charge, species flux, Poisson and terminal root. It shares the continuum PNP equations, ideal equal baths, physical scalar inputs, and lumped access assumptions. Its species contributions describe modeled electrical currents, not an established species-resolved sensor or device measurement.",
+  "checks": {
+    "terminal_targets_across_meshes": 2646,
+    "pore_solves_across_terminal_targets": 7638,
+    "maximum_neutral_analytic_species_error_fA": 7.237830359838992e-10,
+    "maximum_direct_signed_species_reflection_error_fA": 1.5133991837501526e-09,
+    "maximum_species_face_current_range_A": 2.644910008638306e-22,
+    "maximum_poisson_residual_dimensionless": 2.616315731771013e-09,
+    "maximum_terminal_voltage_balance_residual_V": 2.8657631823136853e-15,
+    "minimum_relative_concentration": 0.9903354110331316,
+    "maximum_centered_offset_linearization_error_fA": 3.655657928902656e-05,
+    "maximum_tangent_vs_offset_secant_relative_error": 8.084089666003907e-11,
+    "maximum_mirror_contrast_change_61_to_121_cells_fA": 0.055542688351124525,
+    "maximum_mirror_contrast_change_121_to_241_cells_fA": 0.0062915238086134195,
+    "largest_mirror_contrast_at_50mV_fA_by_mesh_geometry_salt": [
+      [
+        [
+          18.366951015115774,
+          28.774075635679765,
+          32.42491333838552
+        ],
+        [
+          17.156672222983616,
+          26.85565578978276,
+          30.259445707779378
+        ]
+      ],
+      [
+        [
+          18.368043706544995,
+          28.781380527449073,
+          32.480456025572494
+        ],
+        [
+          17.157678269375538,
+          26.862420759280212,
+          30.311209744308144
+        ]
+      ],
+      [
+        [
+          18.368307483615354,
+          28.782775436586235,
+          32.48674754938111
+        ],
+        [
+          17.157920939655014,
+          26.86370920803165,
+          30.317063425900415
+        ]
+      ]
+    ],
+    "corresponding_stage5_mirror_contrast_at_50mV_fA_by_geometry_salt": [
+      [
+        18.362162680890833,
+        28.763645184459165,
+        32.425373242469504
+      ],
+      [
+        17.15228617525281,
+        26.845878873136826,
+        30.25979181029834
+      ]
+    ],
+    "reduced_minus_stage5_relative_mirror_change": [
+      [
+        0.00033464482541129773,
+        0.0006650844148712398,
+        0.0018927864438956377
+      ],
+      [
+        0.0003285138986505693,
+        0.0006641740052200934,
+        0.0018926639007008886
+      ]
+    ]
+  }
+}

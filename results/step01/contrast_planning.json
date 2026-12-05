@@ -1,0 +1,841 @@
+{
+  "status": "Step 1 analytic planning smoke test on simulated finite contrasts",
+  "inputs": {
+    "forward_csv": "forward_preflight.csv",
+    "forward_csv_sha256": "6406fb945b064303acd54d5d11f5d64939ffeaf17334a54a837937bbe84de771",
+    "forward_report": "forward_preflight.json",
+    "forward_report_sha256": "9fc8bb05ade16b1ea74f980d604f6c94b574f05daa5920f1c67c64c10ddf99e7",
+    "source": {
+      "url": "https://github.com/Javad-Alizargar/nanopore-da-pinn",
+      "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+      "configuration": "configs/surface_wall_0p036mC.yaml"
+    },
+    "main_grid": [
+      41,
+      121
+    ]
+  },
+  "definition": {
+    "contrast": "Signed current for plus profile minus minus profile at equal nominal mean wall charge.",
+    "comparison": "Two fixed, simulated profiles. Noise covariance is shared and known within each hypothetical scenario.",
+    "ideal_noise_scale": "Per-reading noise SD that gives 5% two-sided type-I error and 80% power in this conditional Gaussian comparison, using the finite contrast norm divided by the target standardized distance. Null means no positive noise SD can reach that target under exact confounding.",
+    "proposal_status": "These noise scales are instrument requirements under stated assumptions. The experiment has no calibrated detection threshold, noise model or matched-cost ranking yet.",
+    "offset_model": "One unknown, constant additive current offset per salt block. The independent calibration scenario adds one separate measurement per salt, with the stated noise ratio and with no simulated charge signal.",
+    "independent_calibration_noise_sd_to_reading_noise_sd": 1.0,
+    "within_salt_noise_correlations_by_lag_one": {
+      "independent": 0.0,
+      "within_salt_AR1": 0.3
+    },
+    "baseline_comparability": "The positive-only and mixed-polarity examples have equal terminal reading counts, salt sets and sets of absolute biases within each contrast. They are not cost-, covariance-, or geometry-calibrated device protocols. An independent calibration adds measurements outside these counts.",
+    "numerical_triage": "Require common salt/voltage coverage, stable contrast sign and absolute signal at least 10 times the largest observed mesh, available solver-tolerance, or reflection residual diagnostic. Missing tolerance checks are flagged; observed shifts are not certified error bounds.",
+    "excluded_salts_mM_by_contrast": {
+      "first_axial_odd": [],
+      "second_axial_even": [
+        100.0,
+        1000.0
+      ]
+    },
+    "alpha_two_sided": 0.05,
+    "target_power": 0.8,
+    "required_standardized_distance": 2.8015817870136996
+  },
+  "contrasts": [
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": 36.53345741958514,
+      "max_observed_mesh_shift_fA": 0.06755709474933269,
+      "max_observed_tolerance_shift_fA": 3.48968853813858e-10,
+      "max_observed_reflection_residual_fA": 8.950352721765182e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": 9.30815559724669,
+      "max_observed_mesh_shift_fA": 0.016907986653443174,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.2473301391241907e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": 1.4973368795632673,
+      "max_observed_mesh_shift_fA": 0.0027058703181888077,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.0517956600436429e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": 0.05995261487227872,
+      "max_observed_mesh_shift_fA": 0.00010823869603760611,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3627961833179746e-11,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.059952614906004106,
+      "max_observed_mesh_shift_fA": 0.00010823873440780202,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3627961833179746e-11,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 1.4973368797636002,
+      "max_observed_mesh_shift_fA": 0.002705870579914116,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.0517956600436429e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 9.308155596949423,
+      "max_observed_mesh_shift_fA": 0.01690798667929272,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.2473301391241907e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 10.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 36.53345741989857,
+      "max_observed_mesh_shift_fA": 0.06755709506599317,
+      "max_observed_tolerance_shift_fA": 0.0,
+      "max_observed_reflection_residual_fA": 8.950352721765182e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": 57.66049289254214,
+      "max_observed_mesh_shift_fA": 0.25792409682808426,
+      "max_observed_tolerance_shift_fA": 6.72081057473406e-10,
+      "max_observed_reflection_residual_fA": 9.952016744778614e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": 14.453577693841142,
+      "max_observed_mesh_shift_fA": 0.06399247907816985,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.631839876990637e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": 2.3143011882012035,
+      "max_observed_mesh_shift_fA": 0.010216732008523799,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.137373342260413e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": 0.09258470358399819,
+      "max_observed_mesh_shift_fA": 0.0004085074365087482,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3894049351476637e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.09258470357915143,
+      "max_observed_mesh_shift_fA": 0.0004085074704360675,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3894049351476637e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 2.314301189086545,
+      "max_observed_mesh_shift_fA": 0.010216734082937329,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.137373342260413e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 14.453577688684188,
+      "max_observed_mesh_shift_fA": 0.06399247240902639,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.631839876990637e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 100.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 57.66049290810347,
+      "max_observed_mesh_shift_fA": 0.2579241091323965,
+      "max_observed_tolerance_shift_fA": 8.737096379718423e-09,
+      "max_observed_reflection_residual_fA": 9.952016744778614e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": 64.9810120843823,
+      "max_observed_mesh_shift_fA": 0.7245642133602672,
+      "max_observed_tolerance_shift_fA": 0.0,
+      "max_observed_reflection_residual_fA": 4.0531850015098356e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": 16.250135530038005,
+      "max_observed_mesh_shift_fA": 0.18041623891325997,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3855275260263214e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": 2.600240509278772,
+      "max_observed_mesh_shift_fA": 0.028834101261161038,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.4165467989970599e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": 0.10401122438396004,
+      "max_observed_mesh_shift_fA": 0.0011531313138753024,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3393701698765314e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.10401121988616546,
+      "max_observed_mesh_shift_fA": 0.0011531265834361787,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3393701698765314e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 2.6002405188947466,
+      "max_observed_mesh_shift_fA": 0.028834099244908096,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.4165467989970599e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 16.25013554244571,
+      "max_observed_mesh_shift_fA": 0.18041624966660663,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3855275260263214e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "first_axial_odd",
+      "salt_mM": 1000.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 64.98101206907947,
+      "max_observed_mesh_shift_fA": 0.7245641798594704,
+      "max_observed_tolerance_shift_fA": 4.135898734602961e-09,
+      "max_observed_reflection_residual_fA": 4.0531850015098356e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": -0.3301617838840887,
+      "max_observed_mesh_shift_fA": 0.01309461562722991,
+      "max_observed_tolerance_shift_fA": 0.0,
+      "max_observed_reflection_residual_fA": 2.113187971131563e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": -0.17308604221226312,
+      "max_observed_mesh_shift_fA": 0.006667919572877712,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.1487308880772008e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": -0.07017199818591076,
+      "max_observed_mesh_shift_fA": 0.0026812795649748117,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.5671195198758532e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": -0.014069091698135921,
+      "max_observed_mesh_shift_fA": 0.000536777852551398,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.049776176126277e-11,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.014069091695611567,
+      "max_observed_mesh_shift_fA": 0.000536777850027044,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.049776176126277e-11,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 0.07017199803404557,
+      "max_observed_mesh_shift_fA": 0.002681279218431365,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.5671195198758532e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 0.1730860421024032,
+      "max_observed_mesh_shift_fA": 0.006667919729589661,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.1487308880772008e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 10.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 0.3301617845852535,
+      "max_observed_mesh_shift_fA": 0.013094618418964532,
+      "max_observed_tolerance_shift_fA": 0.0,
+      "max_observed_reflection_residual_fA": 2.113187971131563e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": true,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": -0.15032657651127138,
+      "max_observed_mesh_shift_fA": 0.018463141265867872,
+      "max_observed_tolerance_shift_fA": 6.979336553136761e-10,
+      "max_observed_reflection_residual_fA": 1.111523948118131e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": -0.07797787189089103,
+      "max_observed_mesh_shift_fA": 0.009275558663268124,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 5.906586561511463e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": -0.03150847045428515,
+      "max_observed_mesh_shift_fA": 0.0037151499216835394,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 9.370405376577267e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": -0.006313318648705815,
+      "max_observed_mesh_shift_fA": 0.0007432100479851291,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.9710163033490113e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.006313318349822195,
+      "max_observed_mesh_shift_fA": 0.000743209642472758,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.9710163033490113e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 0.031508470447822796,
+      "max_observed_mesh_shift_fA": 0.0037151506777783165,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 9.370405376577267e-10,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 0.0779778746567762,
+      "max_observed_mesh_shift_fA": 0.009275564337210135,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 5.906586561511463e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 100.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 0.1503265698162783,
+      "max_observed_mesh_shift_fA": 0.018463138215639358,
+      "max_observed_tolerance_shift_fA": 6.565746113462723e-09,
+      "max_observed_reflection_residual_fA": 1.111523948118131e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": -50.0,
+      "signed_difference_fA": -0.039325407505280074,
+      "max_observed_mesh_shift_fA": 0.012134498049414053,
+      "max_observed_tolerance_shift_fA": 2.0679515252974845e-09,
+      "max_observed_reflection_residual_fA": 1.406207041340147e-07,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": true
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": -25.0,
+      "signed_difference_fA": -0.020058230709085075,
+      "max_observed_mesh_shift_fA": 0.006080446898175461,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.5155176033503676e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": -10.0,
+      "signed_difference_fA": -0.008067605010792987,
+      "max_observed_mesh_shift_fA": 0.002433615716750797,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3493383742271264e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": -2.0,
+      "signed_difference_fA": -0.001615143080075359,
+      "max_observed_mesh_shift_fA": 0.00048677885913429365,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3781442610899546e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": 2.0,
+      "signed_difference_fA": 0.0016151442949968837,
+      "max_observed_mesh_shift_fA": 0.0004867786781885346,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 2.3781442610899546e-09,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": 10.0,
+      "signed_difference_fA": 0.00806759978921537,
+      "max_observed_mesh_shift_fA": 0.002433626728592702,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 1.3493383742271264e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": 25.0,
+      "signed_difference_fA": 0.020058208995593997,
+      "max_observed_mesh_shift_fA": 0.006080428700201987,
+      "max_observed_tolerance_shift_fA": null,
+      "max_observed_reflection_residual_fA": 3.5155176033503676e-08,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": false
+    },
+    {
+      "contrast": "second_axial_even",
+      "salt_mM": 1000.0,
+      "voltage_mV": 50.0,
+      "signed_difference_fA": 0.039325508421314805,
+      "max_observed_mesh_shift_fA": 0.012134667621439627,
+      "max_observed_tolerance_shift_fA": 1.6709048373392266e-07,
+      "max_observed_reflection_residual_fA": 1.406207041340147e-07,
+      "sign_agrees_across_checks": true,
+      "passes_observed_triage": false,
+      "tolerance_check_available": true
+    }
+  ],
+  "protocol_examples": [
+    {
+      "contrast": "first_axial_odd",
+      "protocol": "positive_only",
+      "salt_mM": [
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "voltage_mV_per_salt_in_order": [
+        25.0,
+        50.0,
+        50.0
+      ],
+      "terminal_reading_count": 9,
+      "number_of_readings_without_tolerance_rerun": 3,
+      "signed_differences_fA_in_protocol_order": [
+        9.308155596949423,
+        36.53345741989857,
+        36.53345741989857,
+        14.453577688684188,
+        57.66049290810347,
+        57.66049290810347,
+        16.25013554244571,
+        64.98101206907947,
+        64.98101206907947
+      ],
+      "noise_scenarios": {
+        "independent": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 135.36443528388614,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 48.317145660836
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 57.63536477535755,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 20.572436986318728
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 84.09672430911172,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 30.017586742935407
+          }
+        },
+        "within_salt_AR1": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 116.99575438496328,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 41.76060642858226
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 63.68645793290529,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 22.732321514979162
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 84.7725099932842,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 30.258802504440204
+          }
+        }
+      }
+    },
+    {
+      "contrast": "first_axial_odd",
+      "protocol": "mixed_polarity",
+      "salt_mM": [
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "voltage_mV_per_salt_in_order": [
+        25.0,
+        50.0,
+        -50.0
+      ],
+      "terminal_reading_count": 9,
+      "number_of_readings_without_tolerance_rerun": 3,
+      "signed_differences_fA_in_protocol_order": [
+        9.308155596949423,
+        36.53345741989857,
+        36.53345741958514,
+        14.453577688684188,
+        57.66049290810347,
+        57.66049289254214,
+        16.25013554244571,
+        64.98101206907947,
+        64.9810120843823
+      ],
+      "noise_scenarios": {
+        "independent": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 135.364435284519,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 48.31714566106189
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 57.63536477573249,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 20.57243698645256
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 84.09672430955912,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 30.017586743095105
+          }
+        },
+        "within_salt_AR1": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 116.99575438552655,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 41.76060642878331
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 63.6864579331953,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 22.732321515082678
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 84.77250999368393,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 30.258802504582885
+          }
+        }
+      }
+    },
+    {
+      "contrast": "second_axial_even",
+      "protocol": "positive_only",
+      "salt_mM": [
+        10.0
+      ],
+      "voltage_mV_per_salt_in_order": [
+        25.0,
+        50.0,
+        50.0
+      ],
+      "terminal_reading_count": 3,
+      "number_of_readings_without_tolerance_rerun": 1,
+      "signed_differences_fA_in_protocol_order": [
+        0.1730860421024032,
+        0.3301617845852535,
+        0.3301617845852535
+      ],
+      "noise_scenarios": {
+        "independent": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 0.49796825799614336,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.17774539380017332
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 0.12825180668393127,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.04577835538424141
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 0.2726343539086697,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.09731443685578775
+          }
+        },
+        "within_salt_AR1": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 0.4168050615623727,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.1487749040539913
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 0.14171686642447592,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.0505845901345385
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 0.26460834584626375,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.094449623806385
+          }
+        }
+      }
+    },
+    {
+      "contrast": "second_axial_even",
+      "protocol": "mixed_polarity",
+      "salt_mM": [
+        10.0
+      ],
+      "voltage_mV_per_salt_in_order": [
+        25.0,
+        50.0,
+        -50.0
+      ],
+      "terminal_reading_count": 3,
+      "number_of_readings_without_tolerance_rerun": 1,
+      "signed_differences_fA_in_protocol_order": [
+        0.1730860421024032,
+        0.3301617845852535,
+        -0.3301617838840887
+      ],
+      "noise_scenarios": {
+        "independent": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 0.4979682575312586,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.1777453936342368
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 0.48783821714196574,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.17412956473491675
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 0.4903903454956758,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.1750405245239688
+          }
+        },
+        "within_salt_AR1": {
+          "fixed_offsets": {
+            "contrast_norm_fA": 0.5634462660513705,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.20111719338808481
+          },
+          "unknown_per_salt_offsets": {
+            "contrast_norm_fA": 0.562058714776787,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.2006219191537165
+          },
+          "independently_calibrated_offsets": {
+            "contrast_norm_fA": 0.5625100443676634,
+            "ideal_per_reading_noise_sd_for_target_power_fA": 0.20078301728512513
+          }
+        }
+      }
+    }
+  ],
+  "analytic_gaussian_check": {
+    "independent_truth_draws_per_group": 100000,
+    "seed": 20261204,
+    "null_rejection_fraction": 0.05054,
+    "alternative_rejection_fraction": 0.80107,
+    "note": "Checks the ideal normal-test calculation with independent seeded draws. These are not new PNP solves or experimental measurements."
+  }
+}

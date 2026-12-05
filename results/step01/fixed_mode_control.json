@@ -1,0 +1,452 @@
+{
+  "source": {
+    "url": "https://github.com/Javad-Alizargar/nanopore-da-pinn",
+    "revision": "59e74a7459aa4c1f1900411361f3d0a32e235b67",
+    "configuration": "configs/surface_wall_0p036mC.yaml"
+  },
+  "environment": {
+    "python": "3.10.6",
+    "numpy": "1.23.5",
+    "scipy": "1.15.3",
+    "platform": "Windows"
+  },
+  "mode": "h(u)=[cos(2\u03c0u)\u2212cos(4\u03c0u)]/2, where u=z/L. No mesh-specific recentering.",
+  "mean_explanation": "The continuum mean vanishes on [0,1]. On an equally spaced active axial grid, the sums of each cosine over interior nodes are both \u22121 for these frequencies and meshes, so their difference has zero mean to roundoff.",
+  "wall_charge": "q\u00b1=q0(1\u00b10.6h). Here q0=-0.01 is the dimensionless wall boundary load.",
+  "geometry": "5 nm radius, 30 nm length, equal 1:1 KCl baths, +50 mV left bias.",
+  "near_wall_relative_l2": "Annular shell clipped to r/R\u22650.8, excluding reservoir nodes, L2 of minus minus plus divided by the L2 norm of plus.",
+  "current_contrast": "Mean axial terminal current of plus minus that of minus, in fA.",
+  "solver_tolerance": 1e-10,
+  "verified_solves": 18,
+  "records": [
+    {
+      "nr": 21,
+      "nz": 61,
+      "salt_mM": 10.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 1.8817339400426382e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999997,
+          "minimum_wall_q": -0.01336437144538108,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.961229134712382e-11,
+          "relative_axial_current_range": 5.5521596583017096e-14,
+          "solver_residual_inf": 6.598055435347305e-12,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9893299259859556
+        },
+        "minus": {
+          "mean_wall_q": -0.010000000000000002,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066356285546189196,
+          "mean_current_A": 1.9612200704817637e-11,
+          "relative_axial_current_range": 1.0840765400082412e-13,
+          "solver_residual_inf": 7.40985051095322e-12,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.986878107119084
+        }
+      },
+      "signed_current_contrast_fA": 0.09064230618211103,
+      "absolute_current_contrast_fA": 0.09064230618211103,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.4205035859275344
+    },
+    {
+      "nr": 21,
+      "nz": 61,
+      "salt_mM": 100.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 1.8817339400426382e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999997,
+          "minimum_wall_q": -0.01336437144538108,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9613722530535486e-10,
+          "relative_axial_current_range": 8.223845279584932e-14,
+          "solver_residual_inf": 1.0257128479906896e-11,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9971883367188134
+        },
+        "minus": {
+          "mean_wall_q": -0.010000000000000002,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066356285546189196,
+          "mean_current_A": 1.961372190165403e-10,
+          "relative_axial_current_range": 1.7620643415625054e-13,
+          "solver_residual_inf": 8.074652058098764e-12,
+          "iterations": 5,
+          "minimum_cation": 0.999970974036062,
+          "minimum_anion": 0.9966704723644504
+        }
+      },
+      "signed_current_contrast_fA": 0.006288814573356971,
+      "absolute_current_contrast_fA": 0.006288814573356971,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.5620333917254843
+    },
+    {
+      "nr": 21,
+      "nz": 61,
+      "salt_mM": 1000.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 1.8817339400426382e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999997,
+          "minimum_wall_q": -0.01336437144538108,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9613927981859256e-09,
+          "relative_axial_current_range": 6.832046052046562e-14,
+          "solver_residual_inf": 4.378497564516692e-12,
+          "iterations": 5,
+          "minimum_cation": 0.9999930286698844,
+          "minimum_anion": 0.9992194628994259
+        },
+        "minus": {
+          "mean_wall_q": -0.010000000000000002,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066356285546189196,
+          "mean_current_A": 1.9613927982084336e-09,
+          "relative_axial_current_range": 6.178362633415597e-14,
+          "solver_residual_inf": 4.058797742345632e-11,
+          "iterations": 5,
+          "minimum_cation": 0.9999917143898751,
+          "minimum_anion": 0.9990710664971487
+        }
+      },
+      "signed_current_contrast_fA": -2.250799805787416e-05,
+      "absolute_current_contrast_fA": 2.250799805787416e-05,
+      "current_contrast_sign": -1,
+      "relative_volume_charge_difference": 0.5789027943620425
+    },
+    {
+      "nr": 41,
+      "nz": 121,
+      "salt_mM": 10.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 4.664802624475448e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.010000000000000004,
+          "minimum_wall_q": -0.013374533346660878,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9612290410598334e-11,
+          "relative_axial_current_range": 8.715408307102403e-14,
+          "solver_residual_inf": 2.1690427232101683e-11,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9893250983776479
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066254666533391215,
+          "mean_current_A": 1.961219994765677e-11,
+          "relative_axial_current_range": 2.0923666549591208e-13,
+          "solver_residual_inf": 3.20896642591606e-11,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9868678061846714
+        }
+      },
+      "signed_current_contrast_fA": 0.09046294156270009,
+      "absolute_current_contrast_fA": 0.09046294156270009,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.42011870509165644
+    },
+    {
+      "nr": 41,
+      "nz": 121,
+      "salt_mM": 100.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 4.664802624475448e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.010000000000000004,
+          "minimum_wall_q": -0.013374533346660878,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9613722103861649e-10,
+          "relative_axial_current_range": 1.9360302850182465e-13,
+          "solver_residual_inf": 9.869860484457149e-11,
+          "iterations": 5,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9971714082137861
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066254666533391215,
+          "mean_current_A": 1.961372149672516e-10,
+          "relative_axial_current_range": 1.4194041398968716e-13,
+          "solver_residual_inf": 2.5107693701897915e-11,
+          "iterations": 5,
+          "minimum_cation": 0.9999712091157474,
+          "minimum_anion": 0.9966470717369745
+        }
+      },
+      "signed_current_contrast_fA": 0.00607136489448933,
+      "absolute_current_contrast_fA": 0.00607136489448933,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.5615612811911554
+    },
+    {
+      "nr": 41,
+      "nz": 121,
+      "salt_mM": 1000.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": 4.664802624475448e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.010000000000000004,
+          "minimum_wall_q": -0.013374533346660878,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.96139278645092e-09,
+          "relative_axial_current_range": 1.463407403854352e-13,
+          "solver_residual_inf": 5.56767965065319e-11,
+          "iterations": 5,
+          "minimum_cation": 0.9999928866967859,
+          "minimum_anion": 0.9991747470141206
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.0066254666533391215,
+          "mean_current_A": 1.9613927865400567e-09,
+          "relative_axial_current_range": 1.2926062514725645e-13,
+          "solver_residual_inf": 6.197398150220579e-11,
+          "iterations": 5,
+          "minimum_cation": 0.9999917925011238,
+          "minimum_anion": 0.9990179033988914
+        }
+      },
+      "signed_current_contrast_fA": -8.913656921840799e-05,
+      "absolute_current_contrast_fA": 8.913656921840799e-05,
+      "current_contrast_sign": -1,
+      "relative_volume_charge_difference": 0.5779449262427484
+    },
+    {
+      "nr": 61,
+      "nz": 181,
+      "salt_mM": 10.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": -1.2404726532124654e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999998,
+          "minimum_wall_q": -0.013374608465375784,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9612290236873865e-11,
+          "relative_axial_current_range": 2.5058858511387104e-13,
+          "solver_residual_inf": 3.4207747745540473e-11,
+          "iterations": 6,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9893242021876223
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.006625391534624217,
+          "mean_current_A": 1.961219980729566e-11,
+          "relative_axial_current_range": 1.291665723801735e-13,
+          "solver_residual_inf": 4.3428372009657323e-11,
+          "iterations": 6,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9868657768846425
+        }
+      },
+      "signed_current_contrast_fA": 0.09042957820527621,
+      "absolute_current_contrast_fA": 0.09042957820527621,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.4200474488887521
+    },
+    {
+      "nr": 61,
+      "nz": 181,
+      "salt_mM": 100.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": -1.2404726532124654e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999998,
+          "minimum_wall_q": -0.013374608465375784,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.961372202352721e-10,
+          "relative_axial_current_range": 1.9518453804328671e-13,
+          "solver_residual_inf": 8.946243745810989e-11,
+          "iterations": 7,
+          "minimum_cation": 1.0,
+          "minimum_anion": 0.9971682358255158
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.006625391534624217,
+          "mean_current_A": 1.961372142050039e-10,
+          "relative_axial_current_range": 2.9086582626987563e-13,
+          "solver_residual_inf": 7.827249959291294e-11,
+          "iterations": 6,
+          "minimum_cation": 0.9999712411979271,
+          "minimum_anion": 0.9966438754770744
+        }
+      },
+      "signed_current_contrast_fA": 0.006030268183513435,
+      "absolute_current_contrast_fA": 0.006030268183513435,
+      "current_contrast_sign": 1,
+      "relative_volume_charge_difference": 0.5614744950393311
+    },
+    {
+      "nr": 61,
+      "nz": 181,
+      "salt_mM": 1000.0,
+      "voltage_mV": 50.0,
+      "mode_active_node_mean": -1.2404726532124654e-18,
+      "mode_reflection_error_inf": 9.43689570931383e-16,
+      "profiles": {
+        "plus": {
+          "mean_wall_q": -0.009999999999999998,
+          "minimum_wall_q": -0.013374608465375784,
+          "maximum_wall_q": -0.004,
+          "mean_current_A": 1.9613927839649277e-09,
+          "relative_axial_current_range": 2.2140890144013774e-13,
+          "solver_residual_inf": 5.844191797166332e-11,
+          "iterations": 6,
+          "minimum_cation": 0.9999928580831715,
+          "minimum_anion": 0.999165411160028
+        },
+        "minus": {
+          "mean_wall_q": -0.01,
+          "minimum_wall_q": -0.016,
+          "maximum_wall_q": -0.006625391534624217,
+          "mean_current_A": 1.9613927840682827e-09,
+          "relative_axial_current_range": 1.7797058362441436e-13,
+          "solver_residual_inf": 4.639888473434439e-11,
+          "iterations": 7,
+          "minimum_cation": 0.9999918061759588,
+          "minimum_anion": 0.9990069439117986
+        }
+      },
+      "signed_current_contrast_fA": -0.00010335497676758198,
+      "absolute_current_contrast_fA": 0.00010335497676758198,
+      "current_contrast_sign": -1,
+      "relative_volume_charge_difference": 0.5777695012378741
+    }
+  ],
+  "mesh_comparisons": [
+    {
+      "old_grid": [
+        21,
+        61
+      ],
+      "new_grid": [
+        41,
+        121
+      ],
+      "salt_mM": 10.0,
+      "old_signed_current_contrast_fA": 0.09064230618211103,
+      "new_signed_current_contrast_fA": 0.09046294156270009,
+      "absolute_current_contrast_change_fA": 0.0001793646194109405,
+      "relative_current_contrast_change": 0.0019788179158921216,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 0.0003848808358779543
+    },
+    {
+      "old_grid": [
+        21,
+        61
+      ],
+      "new_grid": [
+        41,
+        121
+      ],
+      "salt_mM": 100.0,
+      "old_signed_current_contrast_fA": 0.006288814573356971,
+      "new_signed_current_contrast_fA": 0.00607136489448933,
+      "absolute_current_contrast_change_fA": 0.0002174496788676407,
+      "relative_current_contrast_change": 0.03457721265767358,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 0.000472110534328829
+    },
+    {
+      "old_grid": [
+        21,
+        61
+      ],
+      "new_grid": [
+        41,
+        121
+      ],
+      "salt_mM": 1000.0,
+      "old_signed_current_contrast_fA": -2.250799805787416e-05,
+      "new_signed_current_contrast_fA": -8.913656921840799e-05,
+      "absolute_current_contrast_change_fA": 6.662857116053383e-05,
+      "relative_current_contrast_change": 0.7474886204928568,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 0.000957868119294103
+    },
+    {
+      "old_grid": [
+        41,
+        121
+      ],
+      "new_grid": [
+        61,
+        181
+      ],
+      "salt_mM": 10.0,
+      "old_signed_current_contrast_fA": 0.09046294156270009,
+      "new_signed_current_contrast_fA": 0.09042957820527621,
+      "absolute_current_contrast_change_fA": 3.336335742387675e-05,
+      "relative_current_contrast_change": 0.0003688069042145012,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 7.1256202904324e-05
+    },
+    {
+      "old_grid": [
+        41,
+        121
+      ],
+      "new_grid": [
+        61,
+        181
+      ],
+      "salt_mM": 100.0,
+      "old_signed_current_contrast_fA": 0.00607136489448933,
+      "new_signed_current_contrast_fA": 0.006030268183513435,
+      "absolute_current_contrast_change_fA": 4.109671097589536e-05,
+      "relative_current_contrast_change": 0.00676894103551522,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 8.678615182433624e-05
+    },
+    {
+      "old_grid": [
+        41,
+        121
+      ],
+      "new_grid": [
+        61,
+        181
+      ],
+      "salt_mM": 1000.0,
+      "old_signed_current_contrast_fA": -8.913656921840799e-05,
+      "new_signed_current_contrast_fA": -0.00010335497676758198,
+      "absolute_current_contrast_change_fA": 1.4218407549173993e-05,
+      "relative_current_contrast_change": 0.13756867829545774,
+      "current_contrast_sign_preserved": true,
+      "absolute_relative_volume_charge_difference_change": 0.00017542500487433
+    }
+  ],
+  "limits": "This fixed continuum mode checks profile-sampling confounding for one shape. It does not certify continuum accuracy, the mesh behavior of a different mode, measurement precision, or inverse detectability."
+}

@@ -1,0 +1,3495 @@
+{
+  "input_sha256": {
+    "results/step02/contrast_refinement.json": "d0e61f7fbb34bc1441c9c3af4049af35d062de87d4511a14d337dce28aa57751",
+    "results/step02/wall_units.json": "61d099d0b76f6af3fce864cae5bdfc59611f1e91e3150879e9309071aee60d41",
+    "results/step02/terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "results/step05/forward_truth.json": "ba32bd94c3d921d55bf444e62e4a87e917b027b0766d225210d90126ab55eeb2",
+    "results/step04/mechanisms.json": "7563a2db822396506d426eb2356112f57734779a226f74413fd3acdff2d39fd7",
+    "results/step03/benchmark_summary.json": "cb2f3eefe960ef682ab72a162f27c4cc57bc6b37da72b281c95368830db49b6e",
+    "results/step03/rank_sensitivity_summary.json": "2b4add9467e41de76b0d10d7b45422a2b0b8a6712f87bf3d65dbd0bce0ae6250",
+    "results/step04/design_summary.json": "24c85e3049444878c7990fc7095920f0f77fea3ed927547fc4b28497502eca4d",
+    "results/step04/candidate_schedules.json": "729104d471bdbb50c524a30a33b98233f8c1976eae2c3b805d2554d1de553450",
+    "results/step04/selected_schedules.json": "f7c86b363824ba3590d16d58259999c6a14501da2b2e270fe1c03153e9152bd7",
+    "results/step04/control_transfer_summary.json": "feb8d09be8dd1f51eae58d1004d06295e6f634080cceca1e3fad24528188dabb",
+    "results/step05/inference_summary.json": "3e781508a39a67d7379d1f57ac772dcce8c4bca0eb487a180dd7de3ad656a9e9",
+    "results/step05/transfer_union_summary.json": "afc578896d5e7446a6416d0efca680893050f51d2af13cad58232168a3f27e38",
+    "results/step06/validation_summary.json": "8a62335d649a5655729b8d56f61b42a386bbfb1a729beff872da576680cad7b5",
+    "results/step06/reduced_transport.json": "f3ea94f97fd0f4f197a11b545ad40e9c6bdc98bf7690c48c845417383a632c9f",
+    "results/step06/odd_numerical_check.json": "e583e545cc0055abf579eb0b59f502e137f002d01a160f6650ad496f1721c1b7",
+    "results/step06/paired_transport_summary.json": "eee01a127bf0f641d4cc07e010827f4d1b6206edaeb982e461e797978cd32fd1",
+    "results/step06/laboratory_holdout.json": "1f17ac610ec46db1ecc7d05dcca4c9b95ce27d6e33ec1747da11146f6e05bf51",
+    "results/step03/benchmark_cells.csv": "8e89ad47aa4eeefb400e78b15f2773157ed4ccec61cc27566feb8e1ccd36f4a2",
+    "results/step03/rank_sensitivity_cells.csv": "78efd798c3d07b82a8374d54155bac65496cadbca73d9de356b4973455de7b10"
+  },
+  "tables": [
+    {
+      "id": "T1",
+      "title": "Table 1. Main outcomes under the declared simulation conditions",
+      "references": [
+        "P15",
+        "D04",
+        "I03",
+        "D01",
+        "I10"
+      ],
+      "sections": [
+        {
+          "title": "Physical contrast at +50 mV",
+          "columns": [
+            "Salt (mM)",
+            "Fine CPC mirror (fA)",
+            "Axial mirror (fA)",
+            "Difference relative to fine CPC"
+          ],
+          "rows": [
+            [
+              10,
+              "18.362",
+              "18.368",
+              "0.03%"
+            ],
+            [
+              100,
+              "28.764",
+              "28.783",
+              "0.07%"
+            ],
+            [
+              1000,
+              "32.425",
+              "32.487",
+              "0.19%"
+            ]
+          ],
+          "scope": "Nominal radius, opposite axial wall fractions \u00b10.60, matched mean charge.",
+          "sources": [
+            "step05/forward_truth.json",
+            "step06/reduced_transport.json"
+          ],
+          "letter": "A"
+        },
+        {
+          "title": "Schedule allocation at 153.50 s",
+          "columns": [
+            "Schedule",
+            "Terminal readings",
+            "Salts",
+            "Reference readings",
+            "Minimum design distance"
+          ],
+          "rows": [
+            [
+              "Selected + reference",
+              123,
+              1,
+              1,
+              "2.6850"
+            ],
+            [
+              "Selected terminal",
+              75,
+              2,
+              0,
+              "0.7243"
+            ],
+            [
+              "100 mM full + reference",
+              84,
+              1,
+              1,
+              "2.4777"
+            ],
+            [
+              "Three-salt full sweep",
+              21,
+              3,
+              0,
+              "0.3871"
+            ]
+          ],
+          "scope": "Dimensionless whitened separation under the fitted competing rectification family at independent 5 fA.",
+          "sources": [
+            "step04/candidate_schedules.json",
+            "step04/selected_schedules.json"
+          ],
+          "letter": "B"
+        },
+        {
+          "title": "Smallest tested passing coefficient",
+          "columns": [
+            "Schedule",
+            "1 fA (\u00b5C/m\u00b2)",
+            "5 fA (\u00b5C/m\u00b2)",
+            "20 fA (\u00b5C/m\u00b2)"
+          ],
+          "rows": [
+            [
+              "Selected + reference",
+              "10.71",
+              "10.71",
+              "21.43"
+            ],
+            [
+              "Selected terminal",
+              "10.71",
+              "None",
+              "None"
+            ],
+            [
+              "100 mM full + reference",
+              "10.71",
+              "21.43",
+              "None"
+            ],
+            [
+              "Three-salt full sweep",
+              "21.43",
+              "None",
+              "None"
+            ]
+          ],
+          "scope": "Matched generator, independent terminal noise, 5% size gate and 80% power gate. None means no tested level passed.",
+          "sources": [
+            "step04/design_summary.json"
+          ],
+          "letter": "C"
+        },
+        {
+          "title": "Coverage and resolution at 5 fA",
+          "columns": [
+            "Schedule",
+            "Fine CPC minimum",
+            "Axial minimum",
+            "Axial mean set size"
+          ],
+          "rows": [
+            [
+              "Selected + reference",
+              "95.79%",
+              "95.74%",
+              "2.24"
+            ],
+            [
+              "Selected terminal",
+              "95.63%",
+              "95.47%",
+              "5.37"
+            ],
+            [
+              "100 mM full + reference",
+              "95.47%",
+              "95.79%",
+              "2.39"
+            ],
+            [
+              "Three-salt full sweep",
+              "95.42%",
+              "95.42%",
+              "6.24"
+            ],
+            [
+              "100 mM pair, rank 0",
+              "99.85%",
+              "99.85%",
+              "7.00"
+            ]
+          ],
+          "scope": "Off-grid geometry, ideal reference transfer where applicable. Coverage entries are minimum cellwise one-sided 95% lower bounds.",
+          "sources": [
+            "step05/inference_summary.json",
+            "step06/validation_summary.json"
+          ],
+          "letter": "D"
+        },
+        {
+          "title": "Paired alias under selected paid schedule",
+          "columns": [
+            "Signed coefficient (\u00b5C/m\u00b2)",
+            "Zero exclusion, calibrated and chi-square",
+            "Guarded zero and endpoint retained",
+            "Guarded unresolved"
+          ],
+          "rows": [
+            [
+              "21.43",
+              "4,096/4,096 (100.00%)",
+              "4,088/4,096 (99.80%)",
+              "4,088/4,096 (99.80%)"
+            ],
+            [
+              "-21.43",
+              "4,096/4,096 (100.00%)",
+              "4,084/4,096 (99.71%)",
+              "4,084/4,096 (99.71%)"
+            ]
+          ],
+          "scope": "Each sign has 4,096 shared draws with 5 fA terminal SD at the off-grid geometry and zero electrode offset. The calibrated and chi-square rules give identical zero-exclusion counts. Excluding zero is a false positive under this specific zero-contrast alias. Endpoint attribution additionally requires retaining the paired wall label. An unresolved set retains zero with a nonzero value, retains both nonzero signs, or receives an absolute-fit flag.",
+          "sources": [
+            "step05/inference_summary.json"
+          ],
+          "letter": "E"
+        },
+        {
+          "title": "Known-pair full-current limits",
+          "columns": [
+            "Solver",
+            "Best schedule",
+            "Signed coefficient (\u00b5C/m\u00b2)",
+            "Whitened distance at 5 fA",
+            "Known-pair power, 5% size, 5 fA SD",
+            "Max SD for 80% power (fA)"
+          ],
+          "rows": [
+            [
+              "Fine axisymmetric CPC",
+              "Three-salt full sweep",
+              "-21.43",
+              "0.007539363",
+              "5.08%",
+              "0.01516"
+            ],
+            [
+              "Independent axial PNP",
+              "\u00b150 mV pair",
+              "21.43",
+              "0.01010752",
+              "5.11%",
+              "0.02032"
+            ]
+          ],
+          "scope": "Most favorable simple Gaussian pairs per solver at 5% size and zero electrode offset across five schedules, two geometries and both endpoint signs. The maximizing geometries are both nominal. Each comparator keeps the uniform mean wall charge and copies the wall's even-current shift at zero axial contrast. The maximizing signs describe two different simple pairs. This paired-counterpart limit applies to a different null family from the matched generator in C.",
+          "sources": [
+            "step06/validation_summary.json"
+          ],
+          "letter": "F"
+        }
+      ],
+      "generated_verification": {
+        "A_source_pair_currents_fA_by_salt": {
+          "salt_mM": [
+            10,
+            100,
+            1000
+          ],
+          "fine_CPC": [
+            18.362162680890833,
+            28.763645184459165,
+            32.425373242469504
+          ],
+          "axial": [
+            18.368307483615354,
+            28.782775436586235,
+            32.48674754938111
+          ]
+        },
+        "B_source_ranking_rows": [
+          {
+            "arm": "candidate_0033",
+            "min_distance": 2.68498786559146,
+            "terminal_count": 123,
+            "salt_count": 1,
+            "paid_rectification_control": true,
+            "paid_electrode_control": false,
+            "active_seconds": 152.7,
+            "charged_seconds": 153.5
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "min_distance": 2.4776633498542697,
+            "terminal_count": 84,
+            "salt_count": 1,
+            "paid_rectification_control": true,
+            "paid_electrode_control": false,
+            "active_seconds": 150.3,
+            "charged_seconds": 153.5
+          },
+          {
+            "arm": "candidate_0484",
+            "min_distance": 0.7242611974786162,
+            "terminal_count": 75,
+            "salt_count": 2,
+            "paid_rectification_control": false,
+            "paid_electrode_control": false,
+            "active_seconds": 152.4,
+            "charged_seconds": 153.5
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "min_distance": 0.38711300730726805,
+            "terminal_count": 21,
+            "salt_count": 3,
+            "paid_rectification_control": false,
+            "paid_electrode_control": false,
+            "active_seconds": 153.5,
+            "charged_seconds": 153.5
+          }
+        ],
+        "C_source_grid_summary": [
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 1.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.0423412852636701,
+            "max_null_rate": 0.037109375,
+            "max_contrast_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": 10.71463397612938,
+            "residual_dimension": 1,
+            "cutoff": 4.528284454858509
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04311902837491102,
+            "max_null_rate": 0.037841796875,
+            "max_contrast_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": 10.71463397612938,
+            "residual_dimension": 1,
+            "cutoff": 4.428354169802322
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 20.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.0426005885473247,
+            "max_null_rate": 0.037353515625,
+            "max_contrast_min_power_lower95": 0.865384184898205,
+            "min_passing_amplitude_uC_m2": 21.42926795225876,
+            "residual_dimension": 1,
+            "cutoff": 4.409408503149917
+          },
+          {
+            "arm": "candidate_0484",
+            "noise_fA": 1.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04182250932155921,
+            "max_null_rate": 0.03662109375,
+            "max_contrast_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": 10.71463397612938,
+            "residual_dimension": 3,
+            "cutoff": 4.515638706308641
+          },
+          {
+            "arm": "candidate_0484",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04622520566848463,
+            "max_null_rate": 0.040771484375,
+            "max_contrast_min_power_lower95": 0.3317186636887017,
+            "min_passing_amplitude_uC_m2": null,
+            "residual_dimension": 3,
+            "cutoff": 4.408581155657685
+          },
+          {
+            "arm": "candidate_0484",
+            "noise_fA": 20.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04519063789832587,
+            "max_null_rate": 0.039794921875,
+            "max_contrast_min_power_lower95": 0.03316294635885556,
+            "min_passing_amplitude_uC_m2": null,
+            "residual_dimension": 3,
+            "cutoff": 1.9366319242035663
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "noise_fA": 1.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04052455582069494,
+            "max_null_rate": 0.035400390625,
+            "max_contrast_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": 10.71463397612938,
+            "residual_dimension": 3,
+            "cutoff": 4.620383211896992
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.0433781659476512,
+            "max_null_rate": 0.0380859375,
+            "max_contrast_min_power_lower95": 0.9976857760288456,
+            "min_passing_amplitude_uC_m2": 21.42926795225876,
+            "residual_dimension": 3,
+            "cutoff": 4.40812779824763
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "noise_fA": 20.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.043896278922223725,
+            "max_null_rate": 0.03857421875,
+            "max_contrast_min_power_lower95": 0.6371038127640407,
+            "min_passing_amplitude_uC_m2": null,
+            "residual_dimension": 3,
+            "cutoff": 4.395429331146925
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "noise_fA": 1.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04363724929865217,
+            "max_null_rate": 0.038330078125,
+            "max_contrast_min_power_lower95": 0.9887444073369979,
+            "min_passing_amplitude_uC_m2": 21.42926795225876,
+            "residual_dimension": 8,
+            "cutoff": 4.565129999531343
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.042859836078227624,
+            "max_null_rate": 0.03759765625,
+            "max_contrast_min_power_lower95": 0.09867165395010795,
+            "min_passing_amplitude_uC_m2": null,
+            "residual_dimension": 8,
+            "cutoff": 3.484487687232535
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "noise_fA": 20.0,
+            "rho": 0.0,
+            "truth": "matched_family_nominal",
+            "size_pass": true,
+            "max_null_upper95": 0.04182250932155921,
+            "max_null_rate": 0.03662109375,
+            "max_contrast_min_power_lower95": 0.028274617013679393,
+            "min_passing_amplitude_uC_m2": null,
+            "residual_dimension": 8,
+            "cutoff": 1.1064979984051502
+          }
+        ],
+        "D_source_coverage_at_off_grid_5_fA": [
+          {
+            "arm": "candidate_0033",
+            "fine_CPC": 0.9579234755545666,
+            "axial": {
+              "min_coverage_lower95": 0.9573910235178357,
+              "mean_cardinality": 2.2408970424107144
+            }
+          },
+          {
+            "arm": "candidate_0484",
+            "fine_CPC": 0.9563271370613767,
+            "axial": {
+              "min_coverage_lower95": 0.9547337546631821,
+              "mean_cardinality": 5.365152994791667
+            }
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "fine_CPC": 0.9547337546631821,
+            "axial": {
+              "min_coverage_lower95": 0.9579234755545666,
+              "mean_cardinality": 2.390531994047619
+            }
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "fine_CPC": 0.9542032554550726,
+            "axial": {
+              "min_coverage_lower95": 0.9542032554550726,
+              "mean_cardinality": 6.241327194940476
+            }
+          },
+          {
+            "arm": "baseline_100mM_pm50_pair",
+            "fine_CPC": 0.9985383094126193,
+            "axial": {
+              "min_coverage_lower95": 0.9985383094126193,
+              "mean_cardinality": 7.0
+            }
+          }
+        ],
+        "E_source_paired_alias_counts": [
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "calibrated",
+            "fraction": -0.6,
+            "amplitude_uC_m2": 21.42926795225876,
+            "n": 4096,
+            "contains_zero": 0,
+            "contains_endpoint": 4078,
+            "contains_both": 0,
+            "unsupported_endpoint_attribution": 4078,
+            "unresolved": 0,
+            "sign_declared": 4096,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 5.229594535194337e-12
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "chi_square",
+            "fraction": -0.6,
+            "amplitude_uC_m2": 21.42926795225876,
+            "n": 4096,
+            "contains_zero": 0,
+            "contains_endpoint": 4083,
+            "contains_both": 0,
+            "unsupported_endpoint_attribution": 4083,
+            "unresolved": 0,
+            "sign_declared": 4096,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 5.229594535194337e-12
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "alias_admitting",
+            "fraction": -0.6,
+            "amplitude_uC_m2": 21.42926795225876,
+            "n": 4096,
+            "contains_zero": 4088,
+            "contains_endpoint": 4088,
+            "contains_both": 4088,
+            "unsupported_endpoint_attribution": 0,
+            "unresolved": 4088,
+            "sign_declared": 8,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 5.229594535194337e-12
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "calibrated",
+            "fraction": 0.6,
+            "amplitude_uC_m2": -21.42926795225876,
+            "n": 4096,
+            "contains_zero": 0,
+            "contains_endpoint": 4075,
+            "contains_both": 0,
+            "unsupported_endpoint_attribution": 4075,
+            "unresolved": 0,
+            "sign_declared": 4096,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 6.366462912410498e-12
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "chi_square",
+            "fraction": 0.6,
+            "amplitude_uC_m2": -21.42926795225876,
+            "n": 4096,
+            "contains_zero": 0,
+            "contains_endpoint": 4080,
+            "contains_both": 0,
+            "unsupported_endpoint_attribution": 4080,
+            "unresolved": 0,
+            "sign_declared": 4096,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 6.366462912410498e-12
+          },
+          {
+            "arm": "candidate_0033",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "truth": "fine_grid_off_geometry",
+            "method": "alias_admitting",
+            "fraction": 0.6,
+            "amplitude_uC_m2": -21.42926795225876,
+            "n": 4096,
+            "contains_zero": 4084,
+            "contains_endpoint": 4084,
+            "contains_both": 4084,
+            "unsupported_endpoint_attribution": 0,
+            "unresolved": 4084,
+            "sign_declared": 12,
+            "model_inadequate": 0,
+            "projected_mean_difference_norm": 6.366462912410498e-12
+          }
+        ],
+        "F_source_full_grid_model_arm_geometry_coefficient_uC_m2_raw_signal_norm_fA": [
+          [
+            "fine_cpc",
+            "baseline_100mM_pm50_pair",
+            0,
+            21.42926795225876,
+            0.02194453741189301
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_pm50_pair",
+            0,
+            -21.42926795225876,
+            0.02194453741189301
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_pm50_pair",
+            1,
+            21.42926795225876,
+            0.019795366539666036
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_pm50_pair",
+            1,
+            -21.42926795225876,
+            0.019795366539666036
+          ],
+          [
+            "fine_cpc",
+            "baseline_three_salt_full_signed",
+            0,
+            21.42926795225876,
+            0.03769681360350728
+          ],
+          [
+            "fine_cpc",
+            "baseline_three_salt_full_signed",
+            0,
+            -21.42926795225876,
+            0.037696813606208586
+          ],
+          [
+            "fine_cpc",
+            "baseline_three_salt_full_signed",
+            1,
+            21.42926795225876,
+            0.035552369593049624
+          ],
+          [
+            "fine_cpc",
+            "baseline_three_salt_full_signed",
+            1,
+            -21.42926795225876,
+            0.03555236960002244
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_full_signed_rectification_control",
+            0,
+            21.42926795225876,
+            0.01250965365927826
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_full_signed_rectification_control",
+            0,
+            -21.42926795225876,
+            0.012509653699420675
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_full_signed_rectification_control",
+            1,
+            21.42926795225876,
+            0.01123495680195966
+          ],
+          [
+            "fine_cpc",
+            "baseline_100mM_full_signed_rectification_control",
+            1,
+            -21.42926795225876,
+            0.011234956788874964
+          ],
+          [
+            "fine_cpc",
+            "candidate_0484",
+            0,
+            21.42926795225876,
+            0.010640209028323045
+          ],
+          [
+            "fine_cpc",
+            "candidate_0484",
+            0,
+            -21.42926795225876,
+            0.010640209018125487
+          ],
+          [
+            "fine_cpc",
+            "candidate_0484",
+            1,
+            21.42926795225876,
+            0.009764873864590783
+          ],
+          [
+            "fine_cpc",
+            "candidate_0484",
+            1,
+            -21.42926795225876,
+            0.00976487407185758
+          ],
+          [
+            "fine_cpc",
+            "candidate_0033",
+            0,
+            21.42926795225876,
+            0.02118322214046513
+          ],
+          [
+            "fine_cpc",
+            "candidate_0033",
+            0,
+            -21.42926795225876,
+            0.02118322214046513
+          ],
+          [
+            "fine_cpc",
+            "candidate_0033",
+            1,
+            21.42926795225876,
+            0.019108611810355013
+          ],
+          [
+            "fine_cpc",
+            "candidate_0033",
+            1,
+            -21.42926795225876,
+            0.019108611810355013
+          ],
+          [
+            "reduced",
+            "baseline_100mM_pm50_pair",
+            0,
+            21.42926795225876,
+            0.050537586391039356
+          ],
+          [
+            "reduced",
+            "baseline_100mM_pm50_pair",
+            0,
+            -21.42926795225876,
+            0.0505375858450031
+          ],
+          [
+            "reduced",
+            "baseline_100mM_pm50_pair",
+            1,
+            21.42926795225876,
+            0.04785267559137053
+          ],
+          [
+            "reduced",
+            "baseline_100mM_pm50_pair",
+            1,
+            -21.42926795225876,
+            0.04785267531835239
+          ],
+          [
+            "reduced",
+            "baseline_three_salt_full_signed",
+            0,
+            21.42926795225876,
+            0.0403120850994301
+          ],
+          [
+            "reduced",
+            "baseline_three_salt_full_signed",
+            0,
+            -21.42926795225876,
+            0.04031208507715552
+          ],
+          [
+            "reduced",
+            "baseline_three_salt_full_signed",
+            1,
+            21.42926795225876,
+            0.0381624386886784
+          ],
+          [
+            "reduced",
+            "baseline_three_salt_full_signed",
+            1,
+            -21.42926795225876,
+            0.03816243868364624
+          ],
+          [
+            "reduced",
+            "baseline_100mM_full_signed_rectification_control",
+            0,
+            21.42926795225876,
+            0.029446176599498306
+          ],
+          [
+            "reduced",
+            "baseline_100mM_full_signed_rectification_control",
+            0,
+            -21.42926795225876,
+            0.02944617624406737
+          ],
+          [
+            "reduced",
+            "baseline_100mM_full_signed_rectification_control",
+            1,
+            21.42926795225876,
+            0.027848869449588615
+          ],
+          [
+            "reduced",
+            "baseline_100mM_full_signed_rectification_control",
+            1,
+            -21.42926795225876,
+            0.027848869295187255
+          ],
+          [
+            "reduced",
+            "candidate_0484",
+            0,
+            21.42926795225876,
+            0.022027302884721787
+          ],
+          [
+            "reduced",
+            "candidate_0484",
+            0,
+            -21.42926795225876,
+            0.022027302548785918
+          ],
+          [
+            "reduced",
+            "candidate_0484",
+            1,
+            21.42926795225876,
+            0.020852462237282255
+          ],
+          [
+            "reduced",
+            "candidate_0484",
+            1,
+            -21.42926795225876,
+            0.020852462117506545
+          ],
+          [
+            "reduced",
+            "candidate_0033",
+            0,
+            21.42926795225876,
+            0.04878430102537236
+          ],
+          [
+            "reduced",
+            "candidate_0033",
+            0,
+            -21.42926795225876,
+            0.04878430049827958
+          ],
+          [
+            "reduced",
+            "candidate_0033",
+            1,
+            21.42926795225876,
+            0.046192537032849326
+          ],
+          [
+            "reduced",
+            "candidate_0033",
+            1,
+            -21.42926795225876,
+            0.046192536769302926
+          ]
+        ],
+        "F_source_maximizers": {
+          "fine_cpc": {
+            "model": "fine_cpc",
+            "geometry_index": 0,
+            "arm": "baseline_three_salt_full_signed",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "fraction": 0.6,
+            "amplitude_uC_m2": -21.42926795225876,
+            "raw_difference_norm_fA": 0.037696813606208586,
+            "max_terminal_difference_fA": 0.023564728012388514,
+            "raw_distance": 0.007539362721241718,
+            "even_distance": 0.0,
+            "detrended_distance": 0.0001577458886197453,
+            "raw_power": 0.05078241098311012,
+            "even_power": 0.049999999999999975,
+            "detrended_power": 0.05001627133403314,
+            "terminal_sd_ceiling_fA": 0.015160745923752671
+          },
+          "reduced": {
+            "model": "reduced",
+            "geometry_index": 0,
+            "arm": "baseline_100mM_pm50_pair",
+            "noise_fA": 5.0,
+            "rho": 0.0,
+            "fraction": -0.6,
+            "amplitude_uC_m2": 21.42926795225876,
+            "raw_difference_norm_fA": 0.050537586391039356,
+            "max_terminal_difference_fA": 0.005387324810726568,
+            "raw_distance": 0.01010751727820787,
+            "even_distance": 0.0,
+            "detrended_distance": 8.136574330657297e-18,
+            "raw_power": 0.05105114104542732,
+            "even_power": 0.049999999999999975,
+            "detrended_power": 0.049999999999999975,
+            "terminal_sd_ceiling_fA": 0.020324993907391117
+          }
+        }
+      },
+      "markdown": "tables/table_01.md"
+    },
+    {
+      "id": "TS1",
+      "title": "Table S1. Physical and numerical verification",
+      "references": [
+        "U01",
+        "U04",
+        "U08",
+        "I12",
+        "X01"
+      ],
+      "sections": [
+        {
+          "title": "Wall charge units and Gauss recovery",
+          "columns": [
+            "Radius (nm)",
+            "Prescribed charge (\u00b5C/m\u00b2)",
+            "Wall q (dimensionless)",
+            "Relative Gauss error"
+          ],
+          "rows": [
+            [
+              3.0,
+              "-35.7154",
+              "-0.00600",
+              "6.98e-12"
+            ],
+            [
+              3.0,
+              "35.7154",
+              "0.00600",
+              "6.98e-12"
+            ],
+            [
+              5.0,
+              "-35.7154",
+              "-0.01000",
+              "3.71e-12"
+            ],
+            [
+              5.0,
+              "35.7154",
+              "0.01000",
+              "3.71e-12"
+            ],
+            [
+              8.0,
+              "-35.7154",
+              "-0.01600",
+              "6.62e-13"
+            ],
+            [
+              8.0,
+              "35.7154",
+              "0.01600",
+              "6.62e-13"
+            ]
+          ],
+          "scope": "The dimensionless wall input is q = \u03c3R/(\u03b5V\u209c). Liquid-outward normal, prescribed wall flux, and zero solid-side displacement in the model.",
+          "sources": [
+            "step02/wall_units.json"
+          ],
+          "letter": "A"
+        },
+        {
+          "title": "Endpoint mesh triage",
+          "columns": [
+            "Salt and bias",
+            "Wall pair",
+            "Grid",
+            "Endpoint (fA)",
+            "Max. change (fA)",
+            "Ratio",
+            "Sign retained",
+            "10\u00d7 gate"
+          ],
+          "rows": [
+            [
+              "100 mM, +50 mV",
+              "odd",
+              "81 \u00d7 241",
+              "57.726",
+              "0.0655161",
+              "881",
+              "Yes",
+              "Pass"
+            ],
+            [
+              "100 mM, +50 mV",
+              "fixed_even",
+              "81 \u00d7 241",
+              "0.0060158",
+              "5.65074e-05",
+              "106",
+              "Yes",
+              "Pass"
+            ],
+            [
+              "1000 mM, +50 mV",
+              "odd",
+              "121 \u00d7 361",
+              "65.2253",
+              "0.204971",
+              "318",
+              "Yes",
+              "Pass"
+            ],
+            [
+              "1000 mM, +50 mV",
+              "fixed_even",
+              "121 \u00d7 361",
+              "-0.00011221",
+              "1.95537e-05",
+              "5.74",
+              "Yes",
+              "Numerically unresolved"
+            ],
+            [
+              "1000 mM, +25 mV",
+              "odd",
+              "81 \u00d7 241",
+              "16.3012",
+              "0.0510605",
+              "319",
+              "Yes",
+              "Pass"
+            ]
+          ],
+          "scope": "The wall fractions are \u00b10.60. The ratio divides the absolute endpoint contrast by its own largest checked recent refinement or tolerance change. The gate requires a ratio of at least 10 plus retained sign. The signed fixed-even value at 1,000 mM remains below the resolution criterion. The 1,000 mM +50 mV odd endpoint used the recorded 2.5\u00d710\u207b\u00b9\u00b9 fallback.",
+          "sources": [
+            "step02/contrast_refinement.json"
+          ],
+          "letter": "B"
+        },
+        {
+          "title": "Terminal circuit interpolation checks",
+          "columns": [
+            "Salt (mM)",
+            "Command (mV)",
+            "Direct pair (fA)",
+            "Abs. interpolation error (fA)",
+            "PNP evaluations"
+          ],
+          "rows": [
+            [
+              10.0,
+              17.0,
+              "2.15232",
+              "9.736e-05",
+              10
+            ],
+            [
+              10.0,
+              37.0,
+              "10.1251",
+              "0.0001542",
+              10
+            ],
+            [
+              10.0,
+              50.0,
+              "18.35713",
+              "0.0001334",
+              10
+            ],
+            [
+              100.0,
+              17.0,
+              "3.328891",
+              "2.109e-05",
+              9
+            ],
+            [
+              100.0,
+              37.0,
+              "15.75382",
+              "3.446e-05",
+              10
+            ],
+            [
+              100.0,
+              50.0,
+              "28.73981",
+              "3.079e-05",
+              10
+            ],
+            [
+              1000.0,
+              17.0,
+              "3.740547",
+              "2.677e-06",
+              10
+            ],
+            [
+              1000.0,
+              37.0,
+              "17.71713",
+              "4.441e-06",
+              10
+            ],
+            [
+              1000.0,
+              50.0,
+              "32.35047",
+              "3.919e-06",
+              10
+            ]
+          ],
+          "scope": "Absolute error is the magnitude of the interpolated minus direct terminal pair contrast at the same salt and command. Both use the same Hall access geometry and conductivity. Evaluations count the PNP solves for both terminal roots in a row.",
+          "sources": [
+            "step02/terminal_forward.json"
+          ],
+          "letter": "C"
+        },
+        {
+          "title": "Fresh truth and reduced model counts",
+          "columns": [
+            "Output",
+            "Cases",
+            "PNP evaluations",
+            "Summarized mesh"
+          ],
+          "rows": [
+            [
+              "Fresh CPC knots",
+              168,
+              168,
+              "61 \u00d7 181"
+            ],
+            [
+              "Fresh CPC direct terminal checks",
+              42,
+              65,
+              "61 \u00d7 181"
+            ],
+            [
+              "Independent axial targets",
+              2646,
+              7638,
+              "61, 121, 241 axial cells"
+            ],
+            [
+              "Added CPC uniform direct roots",
+              12,
+              16,
+              "61 \u00d7 181"
+            ]
+          ],
+          "scope": "Fresh CPC pore-voltage knots are distinct from terminal-root checks, and reflected values are excluded.",
+          "sources": [
+            "step05/forward_truth.json",
+            "step06/reduced_transport.json",
+            "step06/odd_numerical_check.json"
+          ],
+          "letter": "D"
+        },
+        {
+          "title": "Targeted error checks",
+          "columns": [
+            "Quantity",
+            "Maximum",
+            "Units"
+          ],
+          "rows": [
+            [
+              "Fine CPC direct current difference",
+              "0.000616041",
+              "fA"
+            ],
+            [
+              "Fine CPC direct mirror difference",
+              "0.00120879",
+              "fA"
+            ],
+            [
+              "Fresh uniform direct odd check",
+              "2.8349e-06",
+              "fA"
+            ],
+            [
+              "Reduced axial odd refinement",
+              "3.6738e-06",
+              "fA"
+            ],
+            [
+              "Reduced signed species reflection",
+              "1.5134e-09",
+              "fA"
+            ],
+            [
+              "Reduced terminal voltage balance",
+              "2.86576e-15",
+              "V"
+            ]
+          ],
+          "scope": "The quantities test different numerical operations and apply to the checked points.",
+          "sources": [
+            "step05/forward_truth.json",
+            "step06/reduced_transport.json",
+            "step06/odd_numerical_check.json"
+          ],
+          "letter": "E"
+        },
+        {
+          "title": "Salt dependence of model signatures",
+          "columns": [
+            "Salt (mM)",
+            "Wall normalized response",
+            "Modeled rectifier"
+          ],
+          "rows": [
+            [
+              10,
+              "0.63874",
+              "0.49880"
+            ],
+            [
+              100,
+              "1.00000",
+              "1.00000"
+            ],
+            [
+              1000,
+              "1.12563",
+              "1.49633"
+            ]
+          ],
+          "scope": "Absolute 50 mV command and a nominal 5 nm pore. Both signals are divided by their own signed 100 mM response, so the ratios indicate change relative to that response.",
+          "sources": [
+            "step04/mechanisms.json"
+          ],
+          "letter": "F"
+        }
+      ],
+      "generated_verification": {
+        "A_wall_unit_source_rows": [
+          {
+            "radius_nm": 3.0,
+            "sigma_prescribed_C_m2": -3.571544658709793e-05,
+            "wall_q_dimensionless": -0.006,
+            "sigma_recovered_gauss_C_m2": -3.571544658734735e-05,
+            "gauss_relative_error": 6.983552877381424e-12,
+            "active_wall_area_m2": 5.560618996853935e-16,
+            "prescribed_wall_charge_C": -1.9859999077333877e-20,
+            "axial_displacement_charge_C": -1.0016671981041949e-21,
+            "mobile_charge_C": 1.8858331879368373e-20,
+            "wall_mid_potential_V": -6.0250689591582344e-05,
+            "wall_mid_cation_relative_to_bath": 1.0023478137542623,
+            "wall_mid_anion_relative_to_bath": 0.9976576855636664,
+            "max_zero_bias_current_A": 7.52019505833646e-24,
+            "manufactured_phi_max_error_V": 8.829293565259903e-16,
+            "fixed_point_residual_inf": 1.2079837997946985e-12
+          },
+          {
+            "radius_nm": 3.0,
+            "sigma_prescribed_C_m2": 3.571544658709793e-05,
+            "wall_q_dimensionless": 0.006,
+            "sigma_recovered_gauss_C_m2": 3.571544658734735e-05,
+            "gauss_relative_error": 6.983552877381424e-12,
+            "active_wall_area_m2": 5.560618996853935e-16,
+            "prescribed_wall_charge_C": 1.9859999077333877e-20,
+            "axial_displacement_charge_C": 1.0016671981041949e-21,
+            "mobile_charge_C": -1.8858331879368373e-20,
+            "wall_mid_potential_V": 6.0250689591582344e-05,
+            "wall_mid_cation_relative_to_bath": 0.9976576855636664,
+            "wall_mid_anion_relative_to_bath": 1.0023478137542623,
+            "max_zero_bias_current_A": 7.739641489614557e-24,
+            "manufactured_phi_max_error_V": 8.829293565259903e-16,
+            "fixed_point_residual_inf": 1.2079837997946985e-12
+          },
+          {
+            "radius_nm": 5.0,
+            "sigma_prescribed_C_m2": -3.571544658709793e-05,
+            "wall_q_dimensionless": -0.01,
+            "sigma_recovered_gauss_C_m2": -3.5715446586965405e-05,
+            "gauss_relative_error": 3.710534221445026e-12,
+            "active_wall_area_m2": 9.26769832808989e-16,
+            "prescribed_wall_charge_C": -3.3099998462223124e-20,
+            "axial_displacement_charge_C": -1.6694453900677756e-21,
+            "mobile_charge_C": 3.143055307203253e-20,
+            "wall_mid_potential_V": -5.4646660239579505e-05,
+            "wall_mid_cation_relative_to_bath": 1.0021292068959005,
+            "wall_mid_anion_relative_to_bath": 0.997875316993796,
+            "max_zero_bias_current_A": 6.679637886062472e-24,
+            "manufactured_phi_max_error_V": 6.042766927030069e-16,
+            "fixed_point_residual_inf": 4.199004425414765e-13
+          },
+          {
+            "radius_nm": 5.0,
+            "sigma_prescribed_C_m2": 3.571544658709793e-05,
+            "wall_q_dimensionless": 0.01,
+            "sigma_recovered_gauss_C_m2": 3.5715446586965405e-05,
+            "gauss_relative_error": 3.710534221445026e-12,
+            "active_wall_area_m2": 9.26769832808989e-16,
+            "prescribed_wall_charge_C": 3.3099998462223124e-20,
+            "axial_displacement_charge_C": 1.6694453900677756e-21,
+            "mobile_charge_C": -3.143055307203253e-20,
+            "wall_mid_potential_V": 5.4646660239579505e-05,
+            "wall_mid_cation_relative_to_bath": 0.997875316993796,
+            "wall_mid_anion_relative_to_bath": 1.0021292068959005,
+            "max_zero_bias_current_A": 6.77888634752452e-24,
+            "manufactured_phi_max_error_V": 6.042766927030069e-16,
+            "fixed_point_residual_inf": 4.199004425414765e-13
+          },
+          {
+            "radius_nm": 8.0,
+            "sigma_prescribed_C_m2": -3.571544658709793e-05,
+            "wall_q_dimensionless": -0.016,
+            "sigma_recovered_gauss_C_m2": -3.571544658712158e-05,
+            "gauss_relative_error": 6.621549538703861e-13,
+            "active_wall_area_m2": 1.4828317324943825e-15,
+            "prescribed_wall_charge_C": -5.2959997539557004e-20,
+            "axial_displacement_charge_C": -2.671112651509796e-21,
+            "mobile_charge_C": 5.028888488808228e-20,
+            "wall_mid_potential_V": -5.167400873248187e-05,
+            "wall_mid_cation_relative_to_bath": 1.0020132664698935,
+            "wall_mid_anion_relative_to_bath": 0.997990778628121,
+            "max_zero_bias_current_A": 1.0718195443999678e-23,
+            "manufactured_phi_max_error_V": 8.059416849170997e-16,
+            "fixed_point_residual_inf": 8.002328183778773e-14
+          },
+          {
+            "radius_nm": 8.0,
+            "sigma_prescribed_C_m2": 3.571544658709793e-05,
+            "wall_q_dimensionless": 0.016,
+            "sigma_recovered_gauss_C_m2": 3.571544658712158e-05,
+            "gauss_relative_error": 6.621549538703861e-13,
+            "active_wall_area_m2": 1.4828317324943825e-15,
+            "prescribed_wall_charge_C": 5.2959997539557004e-20,
+            "axial_displacement_charge_C": 2.671112651509796e-21,
+            "mobile_charge_C": -5.028888488808228e-20,
+            "wall_mid_potential_V": 5.167400873248187e-05,
+            "wall_mid_cation_relative_to_bath": 0.997990778628121,
+            "wall_mid_anion_relative_to_bath": 1.0020132664698935,
+            "max_zero_bias_current_A": 1.0660490288990644e-23,
+            "manufactured_phi_max_error_V": 8.059416849170997e-16,
+            "fixed_point_residual_inf": 8.002328183778773e-14
+          }
+        ],
+        "B_refinement_source_rows": [
+          {
+            "salt_mM": 100.0,
+            "bias_mV": 50.0,
+            "mode": "odd",
+            "endpoint_grid": [
+              81,
+              241
+            ],
+            "endpoint_tolerance": 1e-10,
+            "endpoint_accepted_tolerance": 1e-10,
+            "endpoint_nominal_tolerance_met": true,
+            "endpoint_contrast_fA": 57.72600906353764,
+            "max_recent_change_fA": 0.06551609311127748,
+            "contrast_over_observed_recent_change": 881.0966332423305,
+            "all_contrast_signs_retained": true,
+            "passes_practical_10x_gate": true,
+            "observed_2x2_interaction_fA": 1.3131490561590908e-08,
+            "tight_tolerance_checked": true
+          },
+          {
+            "salt_mM": 100.0,
+            "bias_mV": 50.0,
+            "mode": "fixed_even",
+            "endpoint_grid": [
+              81,
+              241
+            ],
+            "endpoint_tolerance": 1e-10,
+            "endpoint_accepted_tolerance": 1e-10,
+            "endpoint_nominal_tolerance_met": true,
+            "endpoint_contrast_fA": 0.006015799967419269,
+            "max_recent_change_fA": 5.650739598048876e-05,
+            "contrast_over_observed_recent_change": 106.46039979432858,
+            "all_contrast_signs_retained": true,
+            "passes_practical_10x_gate": true,
+            "observed_2x2_interaction_fA": -1.9076852877768224e-08,
+            "tight_tolerance_checked": true
+          },
+          {
+            "salt_mM": 1000.0,
+            "bias_mV": 50.0,
+            "mode": "odd",
+            "endpoint_grid": [
+              121,
+              361
+            ],
+            "endpoint_tolerance": 2.5e-12,
+            "endpoint_accepted_tolerance": 2.5e-11,
+            "endpoint_nominal_tolerance_met": false,
+            "endpoint_contrast_fA": 65.22529675239787,
+            "max_recent_change_fA": 0.2049713948362779,
+            "contrast_over_observed_recent_change": 318.2165823894449,
+            "all_contrast_signs_retained": true,
+            "passes_practical_10x_gate": true,
+            "observed_2x2_interaction_fA": -8.768114412305295e-08,
+            "tight_tolerance_checked": true
+          },
+          {
+            "salt_mM": 1000.0,
+            "bias_mV": 50.0,
+            "mode": "fixed_even",
+            "endpoint_grid": [
+              121,
+              361
+            ],
+            "endpoint_tolerance": 2.5e-12,
+            "endpoint_accepted_tolerance": 2.5e-12,
+            "endpoint_nominal_tolerance_met": true,
+            "endpoint_contrast_fA": -0.00011220994522496214,
+            "max_recent_change_fA": 1.955372250014102e-05,
+            "contrast_over_observed_recent_change": 5.7385464698168285,
+            "all_contrast_signs_retained": true,
+            "passes_practical_10x_gate": false,
+            "observed_2x2_interaction_fA": -2.6469779601696886e-08,
+            "tight_tolerance_checked": true
+          },
+          {
+            "salt_mM": 1000.0,
+            "bias_mV": 25.0,
+            "mode": "odd",
+            "endpoint_grid": [
+              81,
+              241
+            ],
+            "endpoint_tolerance": 1e-10,
+            "endpoint_accepted_tolerance": 1e-10,
+            "endpoint_nominal_tolerance_met": true,
+            "endpoint_contrast_fA": 16.301196047770745,
+            "max_recent_change_fA": 0.05106050346387647,
+            "contrast_over_observed_recent_change": 319.2525522060955,
+            "all_contrast_signs_retained": true,
+            "passes_practical_10x_gate": true,
+            "observed_2x2_interaction_fA": 1.1166939373197238e-08,
+            "tight_tolerance_checked": false
+          }
+        ],
+        "C_terminal_interpolation_source_rows": [
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 2.1524172092859684,
+            "direct_pair_contrast_fA": 2.152319845989544,
+            "absolute_pair_error_fA": 9.736329642429098e-05,
+            "relative_pair_error": 4.523644411201697e-05,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 3.469446951953614e-17
+          },
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 10.125255331094797,
+            "direct_pair_contrast_fA": 10.125101165850971,
+            "absolute_pair_error_fA": 0.00015416524382594332,
+            "relative_pair_error": 1.522604478717684e-05,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 4.3021142204224816e-16
+          },
+          {
+            "salt_mM": 10.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 667380496.7146556,
+            "surrogate_pair_contrast_fA": 18.35726226406447,
+            "direct_pair_contrast_fA": 18.357128905647453,
+            "absolute_pair_error_fA": 0.00013335841701689333,
+            "relative_pair_error": 7.264666370342176e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 9.020562075079397e-17
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 3.328911972837478,
+            "direct_pair_contrast_fA": 3.328890877993486,
+            "absolute_pair_error_fA": 2.10948439920422e-05,
+            "relative_pair_error": 6.336898614338863e-06,
+            "direct_solves": 9,
+            "maximum_direct_balance_residual_V": 1.5959455978986625e-16
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 15.753856687490305,
+            "direct_pair_contrast_fA": 15.753822223669243,
+            "absolute_pair_error_fA": 3.4463821062757916e-05,
+            "relative_pair_error": 2.187648214728356e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 3.5388358909926865e-16
+          },
+          {
+            "salt_mM": 100.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 66738049.67146557,
+            "surrogate_pair_contrast_fA": 28.73984325110452,
+            "direct_pair_contrast_fA": 28.739812459047723,
+            "absolute_pair_error_fA": 3.079205679767938e-05,
+            "relative_pair_error": 1.071407715048801e-06,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 2.220446049250313e-16
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 17.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 3.7405494471873375,
+            "direct_pair_contrast_fA": 3.740546770534273,
+            "absolute_pair_error_fA": 2.6766530645261355e-06,
+            "relative_pair_error": 7.155780234085461e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 6.938893903907228e-17
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 37.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 17.717138522260754,
+            "direct_pair_contrast_fA": 17.717134081128044,
+            "absolute_pair_error_fA": 4.441132709587237e-06,
+            "relative_pair_error": 2.506687983085169e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 2.220446049250313e-16
+          },
+          {
+            "salt_mM": 1000.0,
+            "commanded_mV": 50.0,
+            "bidirectional_pair_fraction": 0.6,
+            "series_resistance_ohm": 6673804.967146556,
+            "surrogate_pair_contrast_fA": 32.35047325419597,
+            "direct_pair_contrast_fA": 32.35046933522102,
+            "absolute_pair_error_fA": 3.918974947225706e-06,
+            "relative_pair_error": 1.211412083891775e-07,
+            "direct_solves": 10,
+            "maximum_direct_balance_residual_V": 8.326672684688674e-17
+          }
+        ]
+      },
+      "markdown": "tables/table_S01.md"
+    },
+    {
+      "id": "TS2",
+      "title": "Table S2. Conditional decisions and reference-transfer stress",
+      "references": [
+        "B01",
+        "B02",
+        "D07",
+        "I03",
+        "I10"
+      ],
+      "sections": [
+        {
+          "title": "Step 3 rank perturbation at 43.50 s",
+          "columns": [
+            "Schedule",
+            "Primary residual dimension",
+            "Secondary residual dimension",
+            "Smallest passing tested |A| primary (\u00b5C/m\u00b2)",
+            "Smallest passing tested |A| secondary (\u00b5C/m\u00b2)"
+          ],
+          "rows": [
+            [
+              "single magnitude pair",
+              0,
+              0,
+              "None",
+              "None"
+            ],
+            [
+              "single magnitude zero",
+              1,
+              0,
+              "21.43",
+              "None"
+            ],
+            [
+              "two magnitudes zero",
+              2,
+              1,
+              "21.43",
+              "None"
+            ],
+            [
+              "conventional full signed",
+              3,
+              2,
+              "21.43",
+              "None"
+            ],
+            [
+              "full signed independent calibration",
+              4,
+              4,
+              "21.43",
+              "21.43"
+            ]
+          ],
+          "scope": "Independent 5 fA. The primary and secondary relative rank cutoffs are 10\u207b\u2078 and 10\u207b\u00b9\u00b9, respectively. The test rejects only when its score is strictly above the calibrated threshold. The null upper bound must be \u22645% and the power lower bound \u226580% at both signs, every offset and all larger tested levels. That is a two-sided nonzero rejection criterion. None means no tested level passed.",
+          "sources": [
+            "step03/benchmark_summary.json",
+            "step03/rank_sensitivity_summary.json"
+          ],
+          "letter": "A"
+        },
+        {
+          "title": "Simulation threshold bookkeeping",
+          "columns": [
+            "Analysis",
+            "Null or score cells",
+            "Order statistic",
+            "Evaluation scope"
+          ],
+          "rows": [
+            [
+              "Step 3",
+              27,
+              3932,
+              "Per tested arm and noise scenario"
+            ],
+            [
+              "Step 4",
+              27,
+              3932,
+              "Per selected arm and noise scenario"
+            ],
+            [
+              "Step 5",
+              3780,
+              3948,
+              "Joint finite tolerance budget"
+            ],
+            [
+              "Transfer-set union",
+              1512,
+              3946,
+              "Joint finite tolerance across transfer branches"
+            ]
+          ],
+          "scope": "Each calibration cell uses 4,096 draws. Steps 3\u20134 use finite per-condition null families. Step 5 and the transfer-set union allocate tolerance jointly across the stated arm, level and nuisance families.",
+          "sources": [
+            "step03/benchmark_summary.json",
+            "step04/design_summary.json",
+            "step05/inference_summary.json",
+            "step05/transfer_union_summary.json"
+          ],
+          "letter": "B"
+        },
+        {
+          "title": "Step 4 control gain errors",
+          "columns": [
+            "Gain",
+            "Maximum null point rate",
+            "Maximum null upper bound",
+            "Pass tested amplitude at zero leakage (\u00b5C/m\u00b2)"
+          ],
+          "rows": [
+            [
+              0.5,
+              "19.43%",
+              "20.48%",
+              "None"
+            ],
+            [
+              0.75,
+              "7.35%",
+              "8.05%",
+              "None"
+            ],
+            [
+              1.0,
+              "3.69%",
+              "4.21%",
+              "10.71"
+            ],
+            [
+              1.25,
+              "7.59%",
+              "8.31%",
+              "None"
+            ],
+            [
+              1.5,
+              "20.73%",
+              "21.80%",
+              "None"
+            ]
+          ],
+          "scope": "Selected paid schedule at independent 5 fA terminal and 2 fA reference SD. Gain is a dimensionless multiplier of the competing rectification signal in the reference mean. Original fit and cutoff are frozen. None means no tested level passed.",
+          "sources": [
+            "step04/control_transfer_summary.json"
+          ],
+          "letter": "C"
+        },
+        {
+          "title": "Step 4 wall leakage errors",
+          "columns": [
+            "Leakage",
+            "Worst lower power bound at largest level",
+            "Passing amplitude (\u00b5C/m\u00b2)"
+          ],
+          "rows": [
+            [
+              0.0,
+              "99.85%",
+              "10.71"
+            ],
+            [
+              0.1,
+              "99.77%",
+              "21.43"
+            ],
+            [
+              0.25,
+              "99.30%",
+              "21.43"
+            ],
+            [
+              0.5,
+              "84.71%",
+              "21.43"
+            ],
+            [
+              1.0,
+              "2.43%",
+              "None"
+            ]
+          ],
+          "scope": "Unit gain at the same assumed clocks and noise. Leakage is the fraction of the local parity-even wall signal added to the reference mean. None means no tested level passed.",
+          "sources": [
+            "step04/control_transfer_summary.json"
+          ],
+          "letter": "D"
+        },
+        {
+          "title": "Step 5 union versus fixed reference",
+          "columns": [
+            "Fresh truth at 5 fA",
+            "Fixed min. coverage",
+            "Union min. coverage",
+            "Fixed mean labels",
+            "Union mean labels"
+          ],
+          "rows": [
+            [
+              "fine grid nominal",
+              "96.34%",
+              "97.80%",
+              "2.16",
+              "3.24"
+            ],
+            [
+              "fine grid off geometry",
+              "96.14%",
+              "98.05%",
+              "2.22",
+              "3.34"
+            ],
+            [
+              "offgrid gain error",
+              "92.53%",
+              "97.66%",
+              "2.22",
+              "3.32"
+            ],
+            [
+              "offgrid wall leakage",
+              "81.74%",
+              "97.75%",
+              "2.47",
+              "3.84"
+            ],
+            [
+              "offgrid combined transfer",
+              "64.01%",
+              "97.66%",
+              "2.45",
+              "3.84"
+            ]
+          ],
+          "scope": "Four declared gain and leakage combinations, with shared raw draws. Both methods omit the primary absolute-fit fallback.",
+          "sources": [
+            "step05/transfer_union_summary.json"
+          ],
+          "letter": "E"
+        },
+        {
+          "title": "Fresh and cross-model coverage gates",
+          "columns": [
+            "Set rule",
+            "Fresh CPC passing groups",
+            "Axial passing groups",
+            "Groups per model"
+          ],
+          "rows": [
+            [
+              "calibrated",
+              37,
+              38,
+              40
+            ],
+            [
+              "chi_square",
+              16,
+              16,
+              40
+            ],
+            [
+              "alias_admitting",
+              38,
+              38,
+              40
+            ]
+          ],
+          "scope": "Each group must have an exact one-sided 95% lower bound of at least 95% for true-label coverage in every analyzed cell. Truth and assay settings are those of Steps 5 and 6.",
+          "sources": [
+            "step05/inference_summary.json",
+            "step06/validation_summary.json"
+          ],
+          "letter": "F"
+        }
+      ],
+      "generated_verification": {
+        "A_scope": "Exact CSV null cells and the limiting alternative cell for each magnitude at independent 5 fA and 43.50 s. The recomputation checks all cells at full precision and requires all larger tested amplitudes to pass.",
+        "A_rank_checks": [
+          {
+            "projection": "primary",
+            "arm": "single_magnitude_pair",
+            "cutoff": 0.0,
+            "residual_dimension": 0,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.0,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                -5.35731698806469,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -10.71463397612938,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -21.42926795225876,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ]
+            ],
+            "recomputed_passing_amplitude": null
+          },
+          {
+            "projection": "primary",
+            "arm": "single_magnitude_zero",
+            "cutoff": 4.276852018558086,
+            "residual_dimension": 1,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                139,
+                0.03896501687567519
+              ],
+              [
+                0.0,
+                4096,
+                177,
+                0.04880823862112065
+              ],
+              [
+                0.1,
+                4096,
+                138,
+                0.038704873497435156
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                5.35731698806469,
+                0.0,
+                2048,
+                504,
+                0.23046990535121706
+              ],
+              [
+                10.71463397612938,
+                0.1,
+                2048,
+                1609,
+                0.7701858414845811
+              ],
+              [
+                -21.42926795225876,
+                -0.1,
+                2048,
+                2048,
+                0.9985383094126193
+              ]
+            ],
+            "recomputed_passing_amplitude": 21.42926795225876
+          },
+          {
+            "projection": "primary",
+            "arm": "two_magnitudes_zero",
+            "cutoff": 4.453320216972828,
+            "residual_dimension": 2,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                156,
+                0.0433781659476512
+              ],
+              [
+                0.0,
+                4096,
+                116,
+                0.03296403190066724
+              ],
+              [
+                0.1,
+                4096,
+                153,
+                0.0426005885473247
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                -5.35731698806469,
+                0.1,
+                2048,
+                420,
+                0.19047769584772856
+              ],
+              [
+                -10.71463397612938,
+                -0.1,
+                2048,
+                1435,
+                0.6835880771498524
+              ],
+              [
+                21.42926795225876,
+                0.1,
+                2048,
+                2045,
+                0.9962184267255717
+              ]
+            ],
+            "recomputed_passing_amplitude": 21.42926795225876
+          },
+          {
+            "projection": "primary",
+            "arm": "conventional_full_signed",
+            "cutoff": 4.472493270449903,
+            "residual_dimension": 3,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                153,
+                0.0426005885473247
+              ],
+              [
+                0.0,
+                4096,
+                142,
+                0.03974506565009374
+              ],
+              [
+                0.1,
+                4096,
+                122,
+                0.03453329059640469
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                5.35731698806469,
+                0.0,
+                2048,
+                426,
+                0.19332712449096617
+              ],
+              [
+                10.71463397612938,
+                0.0,
+                2048,
+                1460,
+                0.6959834489014555
+              ],
+              [
+                21.42926795225876,
+                -0.1,
+                2048,
+                2044,
+                0.9955361294031849
+              ]
+            ],
+            "recomputed_passing_amplitude": 21.42926795225876
+          },
+          {
+            "projection": "primary",
+            "arm": "full_signed_independent_calibration",
+            "cutoff": 4.5493421533227485,
+            "residual_dimension": 4,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                144,
+                0.04026478679215271
+              ],
+              [
+                0.0,
+                4096,
+                125,
+                0.03531686426162057
+              ],
+              [
+                0.1,
+                4096,
+                131,
+                0.03688202023806581
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                5.35731698806469,
+                0.0,
+                2048,
+                397,
+                0.17956603362680806
+              ],
+              [
+                10.71463397612938,
+                0.1,
+                2048,
+                1356,
+                0.6445091008118051
+              ],
+              [
+                21.42926795225876,
+                -0.1,
+                2048,
+                2041,
+                0.9935896566759437
+              ]
+            ],
+            "recomputed_passing_amplitude": 21.42926795225876
+          },
+          {
+            "projection": "secondary",
+            "arm": "single_magnitude_pair",
+            "cutoff": 0.0,
+            "residual_dimension": 0,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.0,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                -5.35731698806469,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -10.71463397612938,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -21.42926795225876,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ]
+            ],
+            "recomputed_passing_amplitude": null
+          },
+          {
+            "projection": "secondary",
+            "arm": "single_magnitude_zero",
+            "cutoff": 0.0,
+            "residual_dimension": 0,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.0,
+                4096,
+                0,
+                0.0007311125564754342
+              ],
+              [
+                0.1,
+                4096,
+                0,
+                0.0007311125564754342
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                -5.35731698806469,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -10.71463397612938,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ],
+              [
+                -21.42926795225876,
+                -0.1,
+                2048,
+                0,
+                0.0
+              ]
+            ],
+            "recomputed_passing_amplitude": null
+          },
+          {
+            "projection": "secondary",
+            "arm": "two_magnitudes_zero",
+            "cutoff": 0.002022997427565915,
+            "residual_dimension": 1,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                138,
+                0.038704873497435156
+              ],
+              [
+                0.0,
+                4096,
+                142,
+                0.03974506565009374
+              ],
+              [
+                0.1,
+                4096,
+                145,
+                0.04052455582069494
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                5.35731698806469,
+                0.0,
+                2048,
+                66,
+                0.02606635023772691
+              ],
+              [
+                -10.71463397612938,
+                0.1,
+                2048,
+                61,
+                0.0238679767349879
+              ],
+              [
+                21.42926795225876,
+                0.1,
+                2048,
+                62,
+                0.02430680552112379
+              ]
+            ],
+            "recomputed_passing_amplitude": null
+          },
+          {
+            "projection": "secondary",
+            "arm": "conventional_full_signed",
+            "cutoff": 0.19481999148938509,
+            "residual_dimension": 2,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                139,
+                0.03896501687567519
+              ],
+              [
+                0.0,
+                4096,
+                148,
+                0.04130350393120193
+              ],
+              [
+                0.1,
+                4096,
+                142,
+                0.03974506565009374
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                -5.35731698806469,
+                -0.1,
+                2048,
+                61,
+                0.0238679767349879
+              ],
+              [
+                10.71463397612938,
+                0.0,
+                2048,
+                51,
+                0.019506012765695333
+              ],
+              [
+                -21.42926795225876,
+                0.0,
+                2048,
+                60,
+                0.023429591082909977
+              ]
+            ],
+            "recomputed_passing_amplitude": null
+          },
+          {
+            "projection": "secondary",
+            "arm": "full_signed_independent_calibration",
+            "cutoff": 4.5493421533227485,
+            "residual_dimension": 4,
+            "null_offset_n_rejected_upper95": [
+              [
+                -0.1,
+                4096,
+                144,
+                0.04026478679215271
+              ],
+              [
+                0.0,
+                4096,
+                125,
+                0.03531686426162057
+              ],
+              [
+                0.1,
+                4096,
+                131,
+                0.03688202023806581
+              ]
+            ],
+            "worst_cell_signed_A_offset_n_rejected_lower95_by_tested_magnitude": [
+              [
+                5.35731698806469,
+                0.0,
+                2048,
+                397,
+                0.17956603362680806
+              ],
+              [
+                10.71463397612938,
+                0.1,
+                2048,
+                1356,
+                0.6445091008118051
+              ],
+              [
+                21.42926795225876,
+                -0.1,
+                2048,
+                2041,
+                0.9935896566759437
+              ]
+            ],
+            "recomputed_passing_amplitude": 21.42926795225876
+          }
+        ],
+        "B_source_calibration_counts_and_orders": {
+          "Step 3 example": {
+            "cell_count": 27,
+            "cell_order": 3932
+          },
+          "Step 4 example": {
+            "cell_count": 27,
+            "cell_order": 3932
+          },
+          "Step 5": {
+            "calibration_total_cells": 3780,
+            "calibration_order": 3948
+          },
+          "Transfer union": {
+            "calibration_total_cells": 1512,
+            "calibration_order": 3946
+          }
+        },
+        "C_D_source_transfer_summaries": [
+          {
+            "gain": 0.5,
+            "leakage": 0.0,
+            "max_null_rate": 0.1943359375,
+            "max_null_upper95": 0.20478779423539592,
+            "largest_amplitude_min_power_lower95": 0.9962184267255717,
+            "min_passing_amplitude_uC_m2": null
+          },
+          {
+            "gain": 0.75,
+            "leakage": 0.0,
+            "max_null_rate": 0.073486328125,
+            "max_null_upper95": 0.08054286930814596,
+            "largest_amplitude_min_power_lower95": 0.9976857760288456,
+            "min_passing_amplitude_uC_m2": null
+          },
+          {
+            "gain": 1.0,
+            "leakage": 0.0,
+            "max_null_rate": 0.036865234375,
+            "max_null_upper95": 0.04208192570028691,
+            "largest_amplitude_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": 10.71463397612938
+          },
+          {
+            "gain": 1.0,
+            "leakage": 0.1,
+            "max_null_rate": 0.036865234375,
+            "max_null_upper95": 0.04208192570028691,
+            "largest_amplitude_min_power_lower95": 0.9976857760288456,
+            "min_passing_amplitude_uC_m2": 21.42926795225876
+          },
+          {
+            "gain": 1.0,
+            "leakage": 0.25,
+            "max_null_rate": 0.036865234375,
+            "max_null_upper95": 0.04208192570028691,
+            "largest_amplitude_min_power_lower95": 0.992962901686162,
+            "min_passing_amplitude_uC_m2": 21.42926795225876
+          },
+          {
+            "gain": 1.0,
+            "leakage": 0.5,
+            "max_null_rate": 0.036865234375,
+            "max_null_upper95": 0.04208192570028691,
+            "largest_amplitude_min_power_lower95": 0.8471264406694698,
+            "min_passing_amplitude_uC_m2": 21.42926795225876
+          },
+          {
+            "gain": 1.0,
+            "leakage": 1.0,
+            "max_null_rate": 0.036865234375,
+            "max_null_upper95": 0.04208192570028691,
+            "largest_amplitude_min_power_lower95": 0.02430680552112379,
+            "min_passing_amplitude_uC_m2": null
+          },
+          {
+            "gain": 1.25,
+            "leakage": 0.0,
+            "max_null_rate": 0.075927734375,
+            "max_null_upper95": 0.08308431647774213,
+            "largest_amplitude_min_power_lower95": 0.9985383094126193,
+            "min_passing_amplitude_uC_m2": null
+          },
+          {
+            "gain": 1.5,
+            "leakage": 0.0,
+            "max_null_rate": 0.207275390625,
+            "max_null_upper95": 0.21796862614459064,
+            "largest_amplitude_min_power_lower95": 0.9969291044984901,
+            "min_passing_amplitude_uC_m2": null
+          }
+        ],
+        "E_source_union_summaries": [
+          {
+            "truth": "fine_grid_nominal",
+            "method": "ideal_fixed",
+            "min_coverage_rate": 0.96337890625,
+            "mean_cardinality": 2.1591796875
+          },
+          {
+            "truth": "fine_grid_nominal",
+            "method": "transfer_union",
+            "min_coverage_rate": 0.97802734375,
+            "mean_cardinality": 3.2371070498511907
+          },
+          {
+            "truth": "fine_grid_off_geometry",
+            "method": "ideal_fixed",
+            "min_coverage_rate": 0.96142578125,
+            "mean_cardinality": 2.2235514322916665
+          },
+          {
+            "truth": "fine_grid_off_geometry",
+            "method": "transfer_union",
+            "min_coverage_rate": 0.98046875,
+            "mean_cardinality": 3.3440173921130953
+          },
+          {
+            "truth": "offgrid_gain_error",
+            "method": "ideal_fixed",
+            "min_coverage_rate": 0.92529296875,
+            "mean_cardinality": 2.2244117373511907
+          },
+          {
+            "truth": "offgrid_gain_error",
+            "method": "transfer_union",
+            "min_coverage_rate": 0.9765625,
+            "mean_cardinality": 3.3157784598214284
+          },
+          {
+            "truth": "offgrid_wall_leakage",
+            "method": "ideal_fixed",
+            "min_coverage_rate": 0.8173828125,
+            "mean_cardinality": 2.4744466145833335
+          },
+          {
+            "truth": "offgrid_wall_leakage",
+            "method": "transfer_union",
+            "min_coverage_rate": 0.9775390625,
+            "mean_cardinality": 3.8448428199404763
+          },
+          {
+            "truth": "offgrid_combined_transfer",
+            "method": "ideal_fixed",
+            "min_coverage_rate": 0.64013671875,
+            "mean_cardinality": 2.4539039248511907
+          },
+          {
+            "truth": "offgrid_combined_transfer",
+            "method": "transfer_union",
+            "min_coverage_rate": 0.9765625,
+            "mean_cardinality": 3.8377162388392856
+          }
+        ],
+        "F_source_minimum_coverage_lower_bounds_by_model_and_method": {
+          "fresh CPC": {
+            "calibrated": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9563271370613767,
+              0.9489141609448918,
+              0.9579234755545666,
+              0.9542032554550726,
+              0.9520842500632519,
+              0.9568589129091973,
+              0.9552645640734062,
+              0.9568589129091973,
+              0.9589894317512468,
+              0.9611257618328707,
+              0.9589894317512468,
+              0.9547337546631821,
+              0.9573910235178357,
+              0.9520842500632519,
+              0.9573910235178357,
+              0.9573910235178357,
+              0.9579234755545666,
+              0.9552645640734062,
+              0.9557956895279912,
+              0.9563271370613767,
+              0.9547337546631821,
+              0.9542032554550726,
+              0.9531431651867124,
+              0.9504979925569145,
+              0.9557956895279912,
+              0.9557956895279912,
+              0.9531431651867124,
+              0.9579234755545666,
+              0.9457533179105359,
+              0.9504979925569145,
+              0.9499697851124125,
+              0.9573910235178357
+            ],
+            "chi_square": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9331875416294518,
+              0.9300626181231597,
+              0.9681158674857947,
+              0.9605911073949606,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9648799340442298,
+              0.9654180205401275,
+              0.9405036022123527,
+              0.9389327700212688,
+              0.9410276143616246,
+              0.9378865257653906,
+              0.9352741910134511,
+              0.9342305188853693,
+              0.9373636892094219,
+              0.9389327700212688,
+              0.932666308417759,
+              0.9342305188853693,
+              0.9352741910134511,
+              0.936318575155341,
+              0.9899268235700222,
+              0.9905238099896237,
+              0.9300626181231597,
+              0.9305830323824442,
+              0.9342305188853693,
+              0.932666308417759,
+              0.9321452428165651,
+              0.9399797925697818,
+              0.9394561827223349,
+              0.9410276143616246,
+              0.9264240529960507,
+              0.9389327700212688
+            ],
+            "alias_admitting": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9573910235178357,
+              0.9489141609448918,
+              0.9579234755545666,
+              0.9547337546631821,
+              0.9552645640734062,
+              0.9568589129091973,
+              0.9573910235178357,
+              0.9568589129091973,
+              0.9589894317512468,
+              0.9611257618328707,
+              0.9589894317512468,
+              0.9595229504507365,
+              0.9573910235178357,
+              0.9520842500632519,
+              0.9605911073949606,
+              0.9573910235178357,
+              0.9579234755545666,
+              0.9552645640734062,
+              0.9557956895279912,
+              0.9563271370613767,
+              0.9547337546631821,
+              0.9542032554550726,
+              0.9531431651867124,
+              0.953673060790534,
+              0.9557956895279912,
+              0.9563271370613767,
+              0.9542032554550726,
+              0.9584562759183394,
+              0.9457533179105359,
+              0.9504979925569145,
+              0.9547337546631821,
+              0.9573910235178357
+            ]
+          },
+          "axial": {
+            "calibrated": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9552645640734062,
+              0.9499697851124125,
+              0.9526135633288739,
+              0.9542032554550726,
+              0.953673060790534,
+              0.953673060790534,
+              0.953673060790534,
+              0.9515552203902786,
+              0.9595229504507365,
+              0.9563271370613767,
+              0.9568589129091973,
+              0.9579234755545666,
+              0.9542032554550726,
+              0.9494418426811346,
+              0.9579234755545666,
+              0.953673060790534,
+              0.9589894317512468,
+              0.9605911073949606,
+              0.9573910235178357,
+              0.9547337546631821,
+              0.9573910235178357,
+              0.9557956895279912,
+              0.9557956895279912,
+              0.9547337546631821,
+              0.9595229504507365,
+              0.9600568396826219,
+              0.953673060790534,
+              0.9573910235178357,
+              0.9568589129091973,
+              0.9573910235178357,
+              0.9573910235178357,
+              0.9520842500632519
+            ],
+            "chi_square": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.936318575155341,
+              0.936318575155341,
+              0.9681158674857947,
+              0.9664956378117296,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9648799340442298,
+              0.9648799340442298,
+              0.9378865257653906,
+              0.9337089444414152,
+              0.9368410397938669,
+              0.9394561827223349,
+              0.932666308417759,
+              0.9347522670362378,
+              0.9384095518786462,
+              0.9331875416294518,
+              0.932666308417759,
+              0.936318575155341,
+              0.9378865257653906,
+              0.9378865257653906,
+              0.9923439895848291,
+              0.9917317439776671,
+              0.9352741910134511,
+              0.9447016115836829,
+              0.9347522670362378,
+              0.9321452428165651,
+              0.9274628858493318,
+              0.9357962929822993,
+              0.9373636892094219,
+              0.9384095518786462,
+              0.9405036022123527,
+              0.9357962929822993
+            ],
+            "alias_admitting": [
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9985383094126193,
+              0.9563271370613767,
+              0.9499697851124125,
+              0.9526135633288739,
+              0.9542032554550726,
+              0.9542032554550726,
+              0.953673060790534,
+              0.9579234755545666,
+              0.9552645640734062,
+              0.9595229504507365,
+              0.9563271370613767,
+              0.9611257618328707,
+              0.9616608115543627,
+              0.9542032554550726,
+              0.9494418426811346,
+              0.9589894317512468,
+              0.9568589129091973,
+              0.9589894317512468,
+              0.9605911073949606,
+              0.9573910235178357,
+              0.9547337546631821,
+              0.9579234755545666,
+              0.9563271370613767,
+              0.9557956895279912,
+              0.9547337546631821,
+              0.9595229504507365,
+              0.9600568396826219,
+              0.9557956895279912,
+              0.9595229504507365,
+              0.9568589129091973,
+              0.9573910235178357,
+              0.9600568396826219,
+              0.9579234755545666
+            ]
+          }
+        }
+      },
+      "markdown": "tables/table_S02.md"
+    },
+    {
+      "id": "TS3",
+      "title": "Table S3. Identifiability, computation and external qualification",
+      "references": [
+        "D01",
+        "D02",
+        "I12",
+        "X11",
+        "X12",
+        "X13"
+      ],
+      "sections": [
+        {
+          "title": "Species proxy contrast at the selected slot",
+          "columns": [
+            "Partition",
+            "Geometry",
+            "Signed coefficient (\u00b5C/m\u00b2)",
+            "Gap magnitude (fA)",
+            "Distance from signed readings (dimensionless)",
+            "Min. combined oracle power"
+          ],
+          "rows": [
+            [
+              "$\\eta=0$",
+              "Off-grid",
+              "-21.43",
+              "6.59424",
+              "0.009238507",
+              "37.22%"
+            ],
+            [
+              "$\\eta=0.5$",
+              "Off-grid",
+              "21.43",
+              "0.116664",
+              "0.009238507",
+              "5.26%"
+            ],
+            [
+              "$\\eta=1$",
+              "Off-grid",
+              "21.43",
+              "6.83259",
+              "0.009238507",
+              "39.04%"
+            ],
+            [
+              "Least-separating split",
+              "Off-grid",
+              "-21.43",
+              "0",
+              "0.009238507",
+              "5.10%"
+            ]
+          ],
+          "scope": "Known Gaussian power at 5% size is $\\Phi(\\Phi^{-1}(0.05)+\\sqrt{d_G^2+(g_c/s_c)^2})$, where $g_c$ is the cation gap and $s_c=5$ fA is the proxy SD. The distance $d_G$ uses all signed terminal readings at 5 fA SD and zero electrode offset. The pair shares a geometry, and the zero-contrast member copies the wall member's even-current shift with fraction $\\eta$ assigned to cations. Each row minimizes power over both geometries and endpoint signs. The proxy replaces the six-second reference at 100 mM and +50 mV.",
+          "sources": [
+            "step06/validation_summary.json"
+          ],
+          "letter": "A"
+        },
+        {
+          "title": "Matched noise transport replay",
+          "columns": [
+            "Quantity",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Paired cells",
+              "1,680"
+            ],
+            [
+              "Shared draws",
+              "3,440,640"
+            ],
+            [
+              "Modeled evaluations",
+              "6,881,280"
+            ],
+            [
+              "Maximum change in observed coverage",
+              "0.195 percentage points"
+            ],
+            [
+              "Maximum nonmatching coverage decisions per cell",
+              4
+            ],
+            [
+              "Maximum whitened mean difference",
+              "0.02687"
+            ]
+          ],
+          "scope": "Both solvers use the same 2,048 Gaussian innovations and fixed cutoffs within each paired cell under ideal reference transfer.",
+          "sources": [
+            "step06/paired_transport_summary.json"
+          ],
+          "letter": "B"
+        },
+        {
+          "title": "Inference calculation time per batch",
+          "columns": [
+            "Schedule",
+            "Setup (ms)",
+            "Profile losses (ms)",
+            "Sets and flags (ms)",
+            "Batch"
+          ],
+          "rows": [
+            [
+              "100 mM pair, rank 0",
+              "0.889",
+              "2.349",
+              "0.158",
+              2048
+            ],
+            [
+              "Three-salt full sweep",
+              "0.546",
+              "3.771",
+              "0.160",
+              2048
+            ],
+            [
+              "100 mM full + reference",
+              "0.944",
+              "3.858",
+              "0.159",
+              2048
+            ],
+            [
+              "Selected terminal",
+              "0.874",
+              "4.094",
+              "0.160",
+              2048
+            ],
+            [
+              "Selected + reference",
+              "1.295",
+              "3.798",
+              "0.164",
+              2048
+            ]
+          ],
+          "scope": "Median of seven warm local timings. Arrays are loaded before timing.",
+          "sources": [
+            "step06/validation_summary.json"
+          ],
+          "letter": "C"
+        },
+        {
+          "title": "Numerical workflow size",
+          "columns": [
+            "Run",
+            "Calibration draws",
+            "Evaluation count or shared draws",
+            "Counting note"
+          ],
+          "rows": [
+            [
+              "Step 3 primary",
+              4976640,
+              8847360,
+              "Independent role streams"
+            ],
+            [
+              "Step 4 held-out tests",
+              3981312,
+              24772608,
+              "Null and alternative evaluations"
+            ],
+            [
+              "Step 4 equal-law pairs",
+              "Frozen",
+              294912,
+              "Shared draws for both generators"
+            ],
+            [
+              "Step 5 held-out sets",
+              15482880,
+              8601600,
+              "Set scores, transfer errors reuse off-grid innovations"
+            ],
+            [
+              "Step 5 equal-law pairs",
+              "Frozen",
+              327680,
+              "Shared draws for both generators"
+            ],
+            [
+              "Step 6",
+              "Frozen",
+              3440640,
+              "Independent reduced-model stream"
+            ],
+            [
+              "Step 6 paired replay",
+              "Frozen",
+              6881280,
+              "Two modeled means per shared draw, 3,440,640 draws"
+            ]
+          ],
+          "scope": "Counts distinguish decision evaluations and common-draw comparisons.",
+          "sources": [
+            "step03/benchmark_summary.json",
+            "step04/design_summary.json",
+            "step05/inference_summary.json",
+            "step06/validation_summary.json",
+            "step06/paired_transport_summary.json"
+          ],
+          "letter": "D"
+        },
+        {
+          "title": "Public source eligibility",
+          "columns": [
+            "Public candidate",
+            "Qualified",
+            "Reference information"
+          ],
+          "rows": [
+            [
+              "AutoNanopore example ABF",
+              "No",
+              "No separate competitor or species-current reference calibration in those files."
+            ],
+            [
+              "Ionique signed current/command fixture",
+              "No",
+              "Recorded Vc is the command channel with units mV, not an independent electrode, rectification or species-current reference."
+            ],
+            [
+              "SiN Nanopore Translocation Signal (B-Net)",
+              "No",
+              "No separately calibrated interference or species-current reference reported."
+            ],
+            [
+              "Exploratory feature analysis of baseline ionic currents in MoS2 nanopores",
+              "No",
+              "Voltage-matched within-pore control does not supply an independent gain/leakage or species-current measurement."
+            ],
+            [
+              "In situ generation of subnanometer MoS2 pores source data",
+              "No",
+              "Chemical selectivity across different salts is an additional observation in that experiment. No calibrated target competitor or species-current transfer for the target cylinder is provided."
+            ],
+            [
+              "Quartz nanopipette polymer-electrolyte I\u2013V and ABFs",
+              "No",
+              "The independent apparatus and PEG controls do not calibrate gain/leakage of a rectification- or species-specific reference in the target assay."
+            ],
+            [
+              "Precipitate-assisted nanopore currents metadata",
+              "No",
+              "No separate reference calibration series in the public inventory."
+            ],
+            [
+              "Rectifying artificial nanochannels with interconvertible permeability states",
+              "No",
+              "Dye fluorescence is a different channel and was used in transport controls; it is not calibrated for K+ partial current or the target concurrent reference transfer."
+            ],
+            [
+              "Streaming-current SiN surface-potential measurements",
+              "No",
+              "A physically separate pressure control exists for the article. Its gain and leakage relative to the two target mechanisms, species selectivity, acquisition cost and noise are unvalidated."
+            ],
+            [
+              "Charged membrane access conductance COMSOL files",
+              "No",
+              "No physical reference acquisition. This source independently simulates access behavior for a different geometry."
+            ],
+            [
+              "Electrostatic gating of ionic conductance in layered nanopores",
+              "No",
+              "A separate gate electrode changes the electrical state; gate setting is not a calibrated independent partial-current or competitor readback."
+            ]
+          ],
+          "scope": "The full criterion also requires geometry, timed signed plateau repeats and a known wall-charge pattern. The source log records each condition.",
+          "sources": [
+            "step06/laboratory_holdout.json"
+          ],
+          "letter": "E"
+        },
+        {
+          "title": "Interpretation boundaries",
+          "columns": [
+            "Analysis",
+            "Evidence",
+            "Required condition"
+          ],
+          "rows": [
+            [
+              "Matched coverage",
+              "Finite bank and fresh simulated means",
+              "Known covariance and stated reference transfer"
+            ],
+            [
+              "Transfer union",
+              "Four fixed gain/leakage hypotheses",
+              "Applicability of a declared transfer branch"
+            ],
+            [
+              "Even-current alias",
+              "Identical full retained joint laws for the specified paired observations",
+              "Admit the matched counterfeit"
+            ],
+            [
+              "Signed oracle",
+              "Known mean difference and covariance",
+              "5% size at that paired null"
+            ],
+            [
+              "Public-source eligibility",
+              "0 eligible public candidates",
+              "Wall truth and reference calibration on the same device"
+            ]
+          ],
+          "scope": "Each row states the conditioning needed for its result.",
+          "sources": [
+            "step05/transfer_union_summary.json",
+            "step06/validation_summary.json",
+            "step06/laboratory_holdout.json"
+          ],
+          "letter": "F"
+        }
+      ],
+      "generated_verification": {
+        "A_species_pair_columns": [
+          "partition",
+          "geometry_index",
+          "amplitude_uC_m2",
+          "eta",
+          "wall_cation_change_fA",
+          "counterfeit_total_even_fA",
+          "species_gap_fA",
+          "raw_distance",
+          "oracle_power"
+        ],
+        "A_all_species_proxy_pairs_at_5_fA": [
+          [
+            "eta_0.0",
+            0,
+            21.42926795225876,
+            0.0,
+            -7.070820605324116,
+            -14.391387718293117,
+            7.070820605324116,
+            0.00975686020507447,
+            0.40879108834863237
+          ],
+          [
+            "eta_0.5",
+            0,
+            21.42926795225876,
+            0.5,
+            -7.070820605324116,
+            -14.391387718293117,
+            0.12487325382244308,
+            0.00975686020507447,
+            0.05282690623977853
+          ],
+          [
+            "eta_1.0",
+            0,
+            21.42926795225876,
+            1.0,
+            -7.070820605324116,
+            -14.391387718293117,
+            7.320567112969002,
+            0.00975686020507447,
+            0.42829850931262536
+          ],
+          [
+            "least_separation",
+            0,
+            21.42926795225876,
+            0.4913230567984966,
+            -7.070820605324116,
+            -14.391387718293117,
+            0.0,
+            0.00975686020507447,
+            0.05101438193245044
+          ],
+          [
+            "eta_0.0",
+            0,
+            -21.42926795225876,
+            0.0,
+            7.065520109143108,
+            14.39138771823491,
+            7.065520109143108,
+            0.00975686009965591,
+            0.408379331933059
+          ],
+          [
+            "eta_0.5",
+            0,
+            -21.42926795225876,
+            0.5,
+            7.065520109143108,
+            14.39138771823491,
+            0.13017374997434672,
+            0.00975686009965591,
+            0.052933672139337425
+          ],
+          [
+            "eta_1.0",
+            0,
+            -21.42926795225876,
+            1.0,
+            7.065520109143108,
+            14.39138771823491,
+            7.325867609091802,
+            0.00975686009965591,
+            0.42871460906865594
+          ],
+          [
+            "least_separation",
+            0,
+            -21.42926795225876,
+            0.49095474651069215,
+            7.065520109143108,
+            14.39138771823491,
+            0.0,
+            0.00975686009965591,
+            0.05101438192140264
+          ],
+          [
+            "eta_0.0",
+            1,
+            21.42926795225876,
+            0.0,
+            -6.599263601747225,
+            -13.431854603928514,
+            6.599263601747225,
+            0.009238507406569861,
+            0.3726024281904701
+          ],
+          [
+            "eta_0.5",
+            1,
+            21.42926795225876,
+            0.5,
+            -6.599263601747225,
+            -13.431854603928514,
+            0.11666370021703187,
+            0.009238507406569861,
+            0.052642085050792285
+          ],
+          [
+            "eta_1.0",
+            1,
+            21.42926795225876,
+            1.0,
+            -6.599263601747225,
+            -13.431854603928514,
+            6.832591002181289,
+            0.009238507406569861,
+            0.3903894269683746
+          ],
+          [
+            "least_separation",
+            1,
+            21.42926795225876,
+            0.4913144012009399,
+            -6.599263601747225,
+            -13.431854603928514,
+            0.0,
+            0.009238507406569861,
+            0.050960081996696265
+          ],
+          [
+            "eta_0.0",
+            1,
+            -21.42926795225876,
+            0.0,
+            6.594244854451972,
+            13.431854604074033,
+            6.594244854451972,
+            0.009238507353860585,
+            0.37222265692522183
+          ],
+          [
+            "eta_0.5",
+            1,
+            -21.42926795225876,
+            0.5,
+            6.594244854451972,
+            13.431854604074033,
+            0.12168244758504443,
+            0.009238507353860585,
+            0.052742719795770755
+          ],
+          [
+            "eta_1.0",
+            1,
+            -21.42926795225876,
+            1.0,
+            6.594244854451972,
+            13.431854604074033,
+            6.837609749622061,
+            0.009238507353860585,
+            0.3907746988529679
+          ],
+          [
+            "least_separation",
+            1,
+            -21.42926795225876,
+            0.4909407560480787,
+            6.594244854451972,
+            13.431854604074033,
+            0.0,
+            0.009238507353860585,
+            0.05096008199117705
+          ]
+        ],
+        "B_source_paired_replay_summary": {
+          "scope": "Secondary paired model comparison of the calibrated set at ideal reference transfer. Both models share exactly the Step 6 projected standard Gaussian innovations per cell. Current means are computed at the exact shifted electrode command. The reduced side reproduces the primary calibrated per-cell coverage counts; the fine comparison here has the same draws as reduced.",
+          "cell_count": 1680,
+          "draw_pairs": 3440640,
+          "maximum_coverage_rate_difference": 0.001953125,
+          "maximum_paired_nonmatching_coverage_count": 4,
+          "maximum_whitened_mean_difference": 0.026866825288579383
+        },
+        "C_source_runtime_rows": [
+          {
+            "arm": "baseline_100mM_pm50_pair",
+            "n_draws": 2048,
+            "retained_dimension": 0,
+            "setup_ms_median": 0.8895,
+            "setup_ms_min": 0.8583,
+            "setup_ms_max": 0.9276,
+            "profile_ms_median": 2.3485,
+            "profile_ms_min": 2.1441,
+            "profile_ms_max": 2.4919,
+            "sets_ms_median": 0.1583,
+            "sets_ms_min": 0.1568,
+            "sets_ms_max": 0.1945
+          },
+          {
+            "arm": "baseline_three_salt_full_signed",
+            "n_draws": 2048,
+            "retained_dimension": 8,
+            "setup_ms_median": 0.5462,
+            "setup_ms_min": 0.5406,
+            "setup_ms_max": 0.649,
+            "profile_ms_median": 3.7713,
+            "profile_ms_min": 3.6645,
+            "profile_ms_max": 3.9183,
+            "sets_ms_median": 0.1595,
+            "sets_ms_min": 0.1572,
+            "sets_ms_max": 0.2849
+          },
+          {
+            "arm": "baseline_100mM_full_signed_rectification_control",
+            "n_draws": 2048,
+            "retained_dimension": 3,
+            "setup_ms_median": 0.9442,
+            "setup_ms_min": 0.9194,
+            "setup_ms_max": 1.1967,
+            "profile_ms_median": 3.8578,
+            "profile_ms_min": 3.6642,
+            "profile_ms_max": 4.0096,
+            "sets_ms_median": 0.1588,
+            "sets_ms_min": 0.1569,
+            "sets_ms_max": 0.1923
+          },
+          {
+            "arm": "candidate_0484",
+            "n_draws": 2048,
+            "retained_dimension": 3,
+            "setup_ms_median": 0.8737,
+            "setup_ms_min": 0.8709,
+            "setup_ms_max": 0.933,
+            "profile_ms_median": 4.094,
+            "profile_ms_min": 3.7306,
+            "profile_ms_max": 5.2599,
+            "sets_ms_median": 0.1595,
+            "sets_ms_min": 0.1577,
+            "sets_ms_max": 0.2405
+          },
+          {
+            "arm": "candidate_0033",
+            "n_draws": 2048,
+            "retained_dimension": 1,
+            "setup_ms_median": 1.2954,
+            "setup_ms_min": 1.2872,
+            "setup_ms_max": 1.4016,
+            "profile_ms_median": 3.7977,
+            "profile_ms_min": 3.7501,
+            "profile_ms_max": 5.1298,
+            "sets_ms_median": 0.1639,
+            "sets_ms_min": 0.1591,
+            "sets_ms_max": 0.2264
+          }
+        ],
+        "D_source_counts": {
+          "step3": {
+            "cutoff_draws": 4976640,
+            "held_out_null_draws": 2211840,
+            "held_out_alternative_draws": 6635520
+          },
+          "step4": {
+            "cutoff": 3981312,
+            "alternative": 18579456,
+            "null": 6193152,
+            "alias_common_draws": 294912
+          },
+          "step5": {
+            "calibration": 15482880,
+            "holdout_sets_scored": 8601600,
+            "alias_shared_draws": 327680
+          },
+          "step6_fresh": 3440640,
+          "step6_replay_shared": 3440640
+        },
+        "E_source_qualification": {
+          "criteria": {
+            "geometry": "Device-resolved geometry, material and electrolyte sufficient to apply the observation model or validate a prespecified adaptation.",
+            "signed_plateau_repeats": "Raw current and signed command/time records with zero and multiple matched voltage magnitudes, repeat and device identifiers, noise/settling and exchange/calibration timing.",
+            "labeled_axial_truth": "Independent measurement or fabrication-backed quantitative verification of the signed axial wall contrast, including a zero or matched-mean control in the same coordinate convention.",
+            "independent_reference_transfer": "Separate paired observations and calibration of reference sensitivity, gain, target leakage, uncertainty, independence and elapsed cost for the reference-assisted claim."
+          },
+          "qualified_count": 0,
+          "candidates": [
+            {
+              "title": "AutoNanopore example ABF",
+              "qualified": false,
+              "independent_reference_transfer": "No separate competitor or species-current reference calibration in those files."
+            },
+            {
+              "title": "Ionique signed current/command fixture",
+              "qualified": false,
+              "independent_reference_transfer": "Recorded Vc is the command channel with units mV, not an independent electrode, rectification or species-current reference."
+            },
+            {
+              "title": "SiN Nanopore Translocation Signal (B-Net)",
+              "qualified": false,
+              "independent_reference_transfer": "No separately calibrated interference or species-current reference reported."
+            },
+            {
+              "title": "Exploratory feature analysis of baseline ionic currents in MoS2 nanopores",
+              "qualified": false,
+              "independent_reference_transfer": "Voltage-matched within-pore control does not supply an independent gain/leakage or species-current measurement."
+            },
+            {
+              "title": "In situ generation of subnanometer MoS2 pores source data",
+              "qualified": false,
+              "independent_reference_transfer": "Chemical selectivity across different salts is an additional observation in that experiment. No calibrated target competitor or species-current transfer for the target cylinder is provided."
+            },
+            {
+              "title": "Quartz nanopipette polymer-electrolyte I\u2013V and ABFs",
+              "qualified": false,
+              "independent_reference_transfer": "The independent apparatus and PEG controls do not calibrate gain/leakage of a rectification- or species-specific reference in the target assay."
+            },
+            {
+              "title": "Precipitate-assisted nanopore currents metadata",
+              "qualified": false,
+              "independent_reference_transfer": "No separate reference calibration series in the public inventory."
+            },
+            {
+              "title": "Rectifying artificial nanochannels with interconvertible permeability states",
+              "qualified": false,
+              "independent_reference_transfer": "Dye fluorescence is a different channel and was used in transport controls; it is not calibrated for K+ partial current or the target concurrent reference transfer."
+            },
+            {
+              "title": "Streaming-current SiN surface-potential measurements",
+              "qualified": false,
+              "independent_reference_transfer": "A physically separate pressure control exists for the article. Its gain and leakage relative to the two target mechanisms, species selectivity, acquisition cost and noise are unvalidated."
+            },
+            {
+              "title": "Charged membrane access conductance COMSOL files",
+              "qualified": false,
+              "independent_reference_transfer": "No physical reference acquisition. This source independently simulates access behavior for a different geometry."
+            },
+            {
+              "title": "Electrostatic gating of ionic conductance in layered nanopores",
+              "qualified": false,
+              "independent_reference_transfer": "A separate gate electrode changes the electrical state; gate setting is not a calibrated independent partial-current or competitor readback."
+            }
+          ]
+        }
+      },
+      "markdown": "tables/table_S03.md"
+    }
+  ]
+}

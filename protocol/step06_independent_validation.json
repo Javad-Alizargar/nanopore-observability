@@ -1,0 +1,32 @@
+{
+  "version": "0.6.0-prespecified",
+  "scope": "Independent implementation and radial-closure stress for the existing matched-cost nanopore assay. Identical 153.50 s schedules and a fixed Step 5 inference model. This is independent numerical and reduced-physics evidence. Real device geometry, wall profiles and reference transfer remain unmeasured in this project.",
+  "cross_model": "Compare steady axial 1D Scharfetter–Gummel Poisson–Nernst–Planck with volume-averaged wall charge 2σ/R against the fine 2D CPC truth. Same mean physical wall charge and signed cosine coefficients, nominal and off-grid radii/access, bath concentrations and terminal commands. Keep diffusion constants and series resistance inputs pinned. Quantify baseline current, the parity-even change and the parity-odd change relative to zero wall contrast at the same geometry.",
+  "frozen_inference": "Reuse Step 5 arm IDs, noise scenarios, radius/access fit bank, rectification and electrode profile, amplitude cutoffs, chi-square reference and absolute-fit fallback. Verify the Step 5 source hashes and cutoff table before use. Apply the independent truth bank at matched physical amplitude, with its nonlinear electrode shifts. Simulated rectification-specific readout still has ideal transfer. Do not retrain, recalibrate, or change the operating threshold after seeing model mismatch.",
+  "coverage_target": 0.95,
+  "validation_draws_per_cell": 2048,
+  "electrode_offsets_mV": [-0.075, 0.0, 0.075],
+  "rectification_scale_fA": [-5.5, 5.5],
+  "seed": 620260204,
+  "calibration_scope": "Use the Step 5 finite-bank conditional calibration. Held-out cross-model empirical bounds use one-sided exact binomial limits per cell, retaining the distinction between observed coverage and its lower confidence bound. Report false nonzero, directional errors, cardinality and absolute misfit separately.",
+  "simple_pair": {
+    "signal": "At each sign of fraction 0.60, a zero-wall counterfeit takes the true uniform current plus only the parity-even contrast of the wall mode. Equal covariances and identical independent-reference means are assigned. The retained even observations have identical means; full signed current adds the odd difference relative to uniform.",
+    "conditions": "Evaluate both geometries, both transport models, each Step 5 schedule and noise scenario using the raw covariance and the same acquisition clock. The exact overlap is only on the parity-even observation vector.",
+    "calculation": "For known simple Gaussian means with common covariance, d is the norm of their whitened difference. Maximum size-0.05 power at that pair is Φ[Φ⁻¹(0.05)+d]. This is an upper bound for a composite decision that must control size on this paired null. Report the raw and even-only oracles. Also report a diagnostic after removing a free linear odd conductance term per salt with GLS.",
+    "target_power": 0.80,
+    "target_size": 0.05
+  },
+  "species_observation": {
+    "arm": "candidate_0033",
+    "salt_mM": 100.0,
+    "command_mV": 50.0,
+    "rectification_reference_slot_s": 6.0,
+    "terminal_noise_fA": 5.0,
+    "species_sd_fA": [0.001, 0.01, 0.1, 1.0, 5.0, 20.0],
+    "counterfeit_partitions": [0.0, 0.5, 1.0],
+    "calculation": "Keep the selected 123 signed terminal readings, acquire one independent cation electrical-current proxy in the paid reference slot, using the existing final +50 mV command. The synthetic counterfeit assigns fraction η of its even total-current perturbation to cations and 1−η to anions. Range η continuously over [0,1] for a known-pair least separation. Under the known means and assumed independent noise, squared whitened species separation adds to squared signed-current separation. Show prespecified η values and the interval worst case.",
+    "limits": "This proxy is a computed channel, with stipulated duration and noise SD. Its baseline and readout transfer are known for the oracle. A free proxy intercept can erase one reading's contrast. Species partition behavior beyond the tested class can mimic the extra channel. This exercise specifies a conditional measurement requirement and has no evidence of apparatus, specificity or sampled target-device precision."
+  },
+  "runtime": "Report separately warm assay setup, bank fit and confidence-set decisions per batch of 2,048 observations for the actual tested local Python runtime, using seven timed repetitions after warmup. These numbers describe the bank-based calculation and exclude measured instrument time.",
+  "laboratory_holdout": "Qualify public material against geometry, paired signed plateau replicates and timing, known signed fixed-mean wall truth, and independently measured transfer of the proposed control. Public traces not meeting the full criteria may contextualize acquisition or noise only."
+}

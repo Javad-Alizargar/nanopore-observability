@@ -1,0 +1,40 @@
+{
+  "version": "0.5.0-prespecified",
+  "question": "Which signed wall-mode coefficients can a matched-cost parity-even assay retain with calibrated coverage on a discrete grid, and when does it have to withhold directional or charge attribution?",
+  "scope": "Reuse the frozen Step 4 153.50 s measurement sequences, forward fit bank, and one modeled competing rectification signature. Use fresh fine-grid finite-volume truth for validation. Simulated truth and fit use the same continuum transport assumptions and solver implementation. Experimental and independent-physics validation are distinct later tasks.",
+  "arms": [
+    "baseline_100mM_pm50_pair",
+    "baseline_three_salt_full_signed",
+    "baseline_100mM_full_signed_rectification_control",
+    "candidate_0484",
+    "candidate_0033"
+  ],
+  "noise_scenarios": [
+    {"noise_fA": 1.0, "rho": 0.0},
+    {"noise_fA": 5.0, "rho": 0.0},
+    {"noise_fA": 20.0, "rho": 0.0},
+    {"noise_fA": 5.0, "rho": 0.3}
+  ],
+  "fit": "Stage 4 paired-even GLS and finite radius/access bank. Profile per-salt current intercepts, the amplitude of a modeled competitor, and the shared electrode voltage shift bounded to ±0.10 mV using its nominal local derivative. Use the specified covariance for each scenario. The simulated independent rectification reference has 2 fA SD; the fit assumes unit rectification gain and zero wall sensitivity.",
+  "target_coverage": 0.95,
+  "tolerance_failure_budget": 0.05,
+  "calibration_draws_per_cell": 4096,
+  "validation_draws_per_cell": 2048,
+  "alias_draws_per_cell": 4096,
+  "seed": 520260204,
+  "calibration_offsets_mV": [-0.1, 0.0, 0.1],
+  "validation_offsets_mV": [-0.075, 0.0, 0.075],
+  "validation_rectification_scales_fA": [-5.5, 5.5],
+  "streams": "Separate seed roles and arm/scenario indices for calibration, validation and alias experiments. Within a fresh off-grid geometry cell, reuse the validation innovations across the ideal reference, gain error and wall leakage scenarios. For the exact alias, use one shared draw per pair of data-generating stories.",
+  "calibration": "For each fitted signed amplitude, calculate the profile drop from the global minimum. Calibrate at all nine radius/access nodes and the three declared offsets using the same nominal electrode basis as the fit. Take the maximum of the kth order statistics. Choose k by a single binomial-tail tolerance failure budget of 0.05 across every arm, covariance, amplitude and finite calibration cell. The 95% simultaneous statement concerns these simulated calibration cells and the random calibrated cutoffs. It establishes no guarantee for a continuous nuisance family or fresh model mismatch. Use independent validation innovations.",
+  "confidence_set": "For each signed discrete amplitude keep that level when its profile drop is at or below its own cutoff. A shared chi-square-1 95% cutoff is a reference comparator without a finite-grid calibration claim. Preserve the discrete levels. Do not interpret their convex hull as a continuous interval.",
+  "absolute_misfit": "Flag if the globally minimized absolute whitened squared residual exceeds the 99th percentile of chi-square with the number of retained whitened coordinates as degrees of freedom. For truth in the fitted family and known covariance this is conservative because the minimum residual cannot exceed the squared noise norm. On flag, return the full grid with the status model_inadequate. This expands the unflagged profile set, and therefore cannot lower coverage. The diagnostic can miss structured discrepancy and has zero flag rate by construction for rank-zero readouts.",
+  "decisions": "Distinguish only-zero, zero plus nonzero, both nonzero signs without zero, one positive sign, one negative sign, and model-inadequate. Report nonzero only when the set excludes zero, sign only when every retained value has the same nonzero physical sign. Unresolved denotes both kinds of ambiguous set or any model-inadequate flag. Benchmark coverage, false nonzero at true zero, wrong directional declaration, singleton frequency, and cardinality.",
+  "alias_admitting": "A declared adversarial zero-wall generator can produce the same joint parity-even and blind-reference laws as either endpoint fraction ±0.60. Augment the zero-profile loss by taking its minimum with the two endpoint losses; use the maximum nominal cutoff of these three hypotheses for all three. The global minimum over hypotheses stays unchanged. If either endpoint is retained then zero is retained. This is a mechanism-family-specific refusal to attribute the matched observation, not protection against arbitrary counterfeit shapes.",
+  "alias_validation": "At zero electrode offset and zero modeled rectification scale, construct the endpoint parity-even mean from each fresh finite-volume geometry. Give the zero-wall counterfeit the same parity-even mean and the same independent-reference and noise law. Use the same observations for both stories. Record coverage of both labels, any unsupported attribution, and the proportion explicitly unresolved.",
+  "reference_transfer_stress": {
+    "true_gain": 0.75,
+    "true_wall_leakage": 0.25,
+    "interpretation": "Evaluate gain and leakage separately at the off-grid fresh geometry. Gain multiplies the 100 mM rectification-specific amplitude. Leakage adds the stated fraction of the true signed 100 mM, 50 mV wall even-current contrast to the independent reference. The fit is frozen at ideal transfer."
+  }
+}

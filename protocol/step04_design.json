@@ -1,0 +1,41 @@
+{
+  "version": "0.4.0-prespecified",
+  "question": "Can voltage and salt allocation or a paid rectification-specific control discriminate a signed axial wall-charge mode from a competing even-current mechanism at the same elapsed acquisition cost?",
+  "scope": "Synthetic 5 nm reference pore, symmetric baths at each salt, discrete Step 3 wall-mode grid, parity-even terminal data, known timing and covariance scenarios. Compare schedules at one 153.50 s cap with 100 mM prefilled. The 43.50 s Step 3 results motivate this benchmark but cannot be compared directly.",
+  "candidate_selection": {
+    "criterion": "At 5 fA independent plateau-mean SD, maximize the worst squared whitened distance between a bank alternative at either sign of fraction 0.30 and the zero-amplitude model, over all nine alternative and null radius/access possibilities. Profile per-salt readout intercepts and the known rectification template with an unrestricted common fA scale. Profile the difference of bounded electrode shifts over ±0.20 mV for the local selection distance. This is a finite-library, finite-bank criterion.",
+    "selected_categories": ["terminal_only", "paid_rectification_control"],
+    "ties": "Order by larger minimum separation, then shorter active time, then lexicographic arm identifier.",
+    "evaluation": "Score every candidate from the modeled mean curves only. Evaluate the prespecified baselines and one winner per category. Fix the comparison list before Monte Carlo. Do not change winners, covariance, cutoffs or held-out truths in response to validation."
+  },
+  "fit": {
+    "electrode_bound_mV": 0.10,
+    "state": "Step 3 radius/access and signed amplitude bank. Profile the unrestricted per-salt additive readout offsets and one shared scale on the known cross-salt rectification response. Profile one shared static electrode voltage shift constrained to ±0.10 mV with a nominal local derivative. Apply the same nuisance fit under both hypotheses.",
+    "electrode_reference_sd_mV": 0.002,
+    "rectification_control_sd_fA": 2.0,
+    "control_observable": "A separately paid independent reading of the 100 mM terminal-equivalent amplitude of the specified interfering mechanism. It has unit loading on the competitor and zero wall-mode sensitivity. Its transfer to a different interference mechanism is a synthetic scenario. No apparatus, accuracy or selectivity is established.",
+    "statistic": "Two-sided difference of minimum squared whitened residuals for the null bank and full signed bank. Use strict score > cutoff. Fit and generate using scenario-aware covariance. The correlation stress is indexed by terminal observation order within each salt block."
+  },
+  "nominal_rectification_name": "stage3_rectification",
+  "noise_scenarios": [
+    {"noise_fA": 1.0, "rho": 0.0},
+    {"noise_fA": 5.0, "rho": 0.0},
+    {"noise_fA": 20.0, "rho": 0.0},
+    {"noise_fA": 5.0, "rho": 0.3}
+  ],
+  "control_precision_diagnostic_fA": [0.5, 1.0, 2.0, 5.0, 10.0, 20.0],
+  "electrode_calibration_grid_mV": [-0.1, 0.0, 0.1],
+  "electrode_holdout_grid_mV": [-0.075, 0.0, 0.075],
+  "rectification_holdout_scales_fA": [-5.5, 5.5],
+  "readout_truth_fA": 100.0,
+  "target_size": 0.05,
+  "target_power": 0.80,
+  "calibration_draws_per_cell": 4096,
+  "null_validation_draws_per_cell": 4096,
+  "alternative_draws_per_cell": 2048,
+  "seed": 420260204,
+  "calibration": "Use the Step 3 order-statistic tolerance cutoff, maximizing the 3,932nd order statistic over 27 finite radius/access/offset cells. The nominal competing amplitude is projected out exactly. Holdout role seeds are disjoint from cutoff draws, and common raw innovations within each scenario can pair schedules. Report cellwise exact one-sided 95% bounds.",
+  "decision": "For each named truth family, every evaluated null cell must have upper bound at most 0.05. At both signs and every holdout offset and rectification scale, the passing level and all larger tested levels must have lower power bounds at least 0.80. Report no passing tested level after a size or power failure. Claim robustness only to scenarios that actually pass; separate exact alias.",
+  "exact_alias": "Create an alternate wall profile at each sign of fraction 0.60 and a no-wall counterfeit with the identical joint parity-even template and identical Gaussian noise. The synthetic proxy is blind to this separate counterfeit. Both hypotheses also share electrode truth 0 mV and target competitor scale 0 fA. Couple draws exactly to check equal decisions and report unresolved when this pair is admitted. With equal joint laws, any size-controlled decision has no greater power on this pair than its size.",
+  "sensitivity_limits": "Synthetic stress shapes and salt laws reuse Step 2/3 physics and do not establish an independent transport solution or a measured target mechanism. The scalar electrode fit and close PNP-bank reconstruction are stage assumptions. The parameter-dependent competitor challenge is at the even-current endpoint. A separate noise or geometry model and laboratory coverage are later stages."
+}

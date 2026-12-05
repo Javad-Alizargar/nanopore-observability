@@ -1,0 +1,3258 @@
+{
+  "scope": "Step 2 measurement-model evidence. Inputs are forward simulations and timing/noise scenarios. No calibrated target sensor covariance, target cycle time or measured detectability is inferred.",
+  "panels": {
+    "2A": {
+      "checked_signed_cases": [
+        {
+          "radius_nm": 3.0,
+          "sigma_prescribed_C_m2": -3.571544658709793e-05,
+          "wall_q_dimensionless": -0.006,
+          "sigma_recovered_gauss_C_m2": -3.571544658734735e-05,
+          "gauss_relative_error": 6.983552877381424e-12,
+          "active_wall_area_m2": 5.560618996853935e-16,
+          "prescribed_wall_charge_C": -1.9859999077333877e-20,
+          "axial_displacement_charge_C": -1.0016671981041949e-21,
+          "mobile_charge_C": 1.8858331879368373e-20,
+          "wall_mid_potential_V": -6.0250689591582344e-05,
+          "wall_mid_cation_relative_to_bath": 1.0023478137542623,
+          "wall_mid_anion_relative_to_bath": 0.9976576855636664,
+          "max_zero_bias_current_A": 7.52019505833646e-24,
+          "manufactured_phi_max_error_V": 8.829293565259903e-16,
+          "fixed_point_residual_inf": 1.2079837997946985e-12
+        },
+        {
+          "radius_nm": 3.0,
+          "sigma_prescribed_C_m2": 3.571544658709793e-05,
+          "wall_q_dimensionless": 0.006,
+          "sigma_recovered_gauss_C_m2": 3.571544658734735e-05,
+          "gauss_relative_error": 6.983552877381424e-12,
+          "active_wall_area_m2": 5.560618996853935e-16,
+          "prescribed_wall_charge_C": 1.9859999077333877e-20,
+          "axial_displacement_charge_C": 1.0016671981041949e-21,
+          "mobile_charge_C": -1.8858331879368373e-20,
+          "wall_mid_potential_V": 6.0250689591582344e-05,
+          "wall_mid_cation_relative_to_bath": 0.9976576855636664,
+          "wall_mid_anion_relative_to_bath": 1.0023478137542623,
+          "max_zero_bias_current_A": 7.739641489614557e-24,
+          "manufactured_phi_max_error_V": 8.829293565259903e-16,
+          "fixed_point_residual_inf": 1.2079837997946985e-12
+        },
+        {
+          "radius_nm": 5.0,
+          "sigma_prescribed_C_m2": -3.571544658709793e-05,
+          "wall_q_dimensionless": -0.01,
+          "sigma_recovered_gauss_C_m2": -3.5715446586965405e-05,
+          "gauss_relative_error": 3.710534221445026e-12,
+          "active_wall_area_m2": 9.26769832808989e-16,
+          "prescribed_wall_charge_C": -3.3099998462223124e-20,
+          "axial_displacement_charge_C": -1.6694453900677756e-21,
+          "mobile_charge_C": 3.143055307203253e-20,
+          "wall_mid_potential_V": -5.4646660239579505e-05,
+          "wall_mid_cation_relative_to_bath": 1.0021292068959005,
+          "wall_mid_anion_relative_to_bath": 0.997875316993796,
+          "max_zero_bias_current_A": 6.679637886062472e-24,
+          "manufactured_phi_max_error_V": 6.042766927030069e-16,
+          "fixed_point_residual_inf": 4.199004425414765e-13
+        },
+        {
+          "radius_nm": 5.0,
+          "sigma_prescribed_C_m2": 3.571544658709793e-05,
+          "wall_q_dimensionless": 0.01,
+          "sigma_recovered_gauss_C_m2": 3.5715446586965405e-05,
+          "gauss_relative_error": 3.710534221445026e-12,
+          "active_wall_area_m2": 9.26769832808989e-16,
+          "prescribed_wall_charge_C": 3.3099998462223124e-20,
+          "axial_displacement_charge_C": 1.6694453900677756e-21,
+          "mobile_charge_C": -3.143055307203253e-20,
+          "wall_mid_potential_V": 5.4646660239579505e-05,
+          "wall_mid_cation_relative_to_bath": 0.997875316993796,
+          "wall_mid_anion_relative_to_bath": 1.0021292068959005,
+          "max_zero_bias_current_A": 6.77888634752452e-24,
+          "manufactured_phi_max_error_V": 6.042766927030069e-16,
+          "fixed_point_residual_inf": 4.199004425414765e-13
+        },
+        {
+          "radius_nm": 8.0,
+          "sigma_prescribed_C_m2": -3.571544658709793e-05,
+          "wall_q_dimensionless": -0.016,
+          "sigma_recovered_gauss_C_m2": -3.571544658712158e-05,
+          "gauss_relative_error": 6.621549538703861e-13,
+          "active_wall_area_m2": 1.4828317324943825e-15,
+          "prescribed_wall_charge_C": -5.2959997539557004e-20,
+          "axial_displacement_charge_C": -2.671112651509796e-21,
+          "mobile_charge_C": 5.028888488808228e-20,
+          "wall_mid_potential_V": -5.167400873248187e-05,
+          "wall_mid_cation_relative_to_bath": 1.0020132664698935,
+          "wall_mid_anion_relative_to_bath": 0.997990778628121,
+          "max_zero_bias_current_A": 1.0718195443999678e-23,
+          "manufactured_phi_max_error_V": 8.059416849170997e-16,
+          "fixed_point_residual_inf": 8.002328183778773e-14
+        },
+        {
+          "radius_nm": 8.0,
+          "sigma_prescribed_C_m2": 3.571544658709793e-05,
+          "wall_q_dimensionless": 0.016,
+          "sigma_recovered_gauss_C_m2": 3.571544658712158e-05,
+          "gauss_relative_error": 6.621549538703861e-13,
+          "active_wall_area_m2": 1.4828317324943825e-15,
+          "prescribed_wall_charge_C": 5.2959997539557004e-20,
+          "axial_displacement_charge_C": 2.671112651509796e-21,
+          "mobile_charge_C": -5.028888488808228e-20,
+          "wall_mid_potential_V": 5.167400873248187e-05,
+          "wall_mid_cation_relative_to_bath": 0.997990778628121,
+          "wall_mid_anion_relative_to_bath": 1.0020132664698935,
+          "max_zero_bias_current_A": 1.0660490288990644e-23,
+          "manufactured_phi_max_error_V": 8.059416849170997e-16,
+          "fixed_point_residual_inf": 8.002328183778773e-14
+        }
+      ],
+      "convention": {
+        "normal": "n points outward from liquid into solid, radially for the cylinder.",
+        "maxwell_jump": "n·(D_solid-D_liquid)=σ and D_liquid=-ε_liquid∇φ. In the one-sided model n·D_solid=0, so σ=ε_liquid ∂φ/∂n.",
+        "dimensionless_input": "ψ=φ/V_T and r̃=r/R. Thus q=∂ψ/∂r̃=σR/(ε_liquid V_T). A physical sign extends to situations with nonzero solid flux only after incorporating that flux in the displacement jump.",
+        "code": "The discrete negative Laplacian moves a prescribed outward derivative into the positive load term radial_metric*q/w_last.",
+        "historical_disagreement": "The historical SG solver notes write a minus sign when mapping q to σ. That expression is inconsistent with the stated q radial derivative under this liquid-outward, zero-solid-flux convention.",
+        "change_radius": "For a fixed physical σ and fixed material/temperature, update q linearly with R. Holding q fixed instead changes σ in inverse proportion to R."
+      },
+      "pilot_at_5_nm": {
+        "nominal_q": -0.01,
+        "nominal_sigma_C_m2": -3.571544658709793e-05,
+        "nominal_sigma_mC_m2": -0.03571544658709793
+      }
+    },
+    "2B": {
+      "scenarios": [
+        {
+          "salt_mM": 10.0,
+          "pair_difference_terminal_50mV_fA": 18.357262264064047,
+          "half_pair_signal_fA": 9.178631132032024,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 31.086750307201328,
+          "relative_offset_to_half_pair_signal": 3.3868612715803894,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        },
+        {
+          "salt_mM": 100.0,
+          "pair_difference_terminal_50mV_fA": 28.739843251096318,
+          "half_pair_signal_fA": 14.369921625548159,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 310.8857109254168,
+          "relative_offset_to_half_pair_signal": 21.634475053273484,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        },
+        {
+          "salt_mM": 1000.0,
+          "pair_difference_terminal_50mV_fA": 32.35047325422056,
+          "half_pair_signal_fA": 16.17523662711028,
+          "induced_even_signal_from_0p1mV_voltage_offset_fA": 3108.882944142446,
+          "relative_offset_to_half_pair_signal": 192.2001523570818,
+          "terminal_nuisance_note": "0.1 mV is an assumed single-step voltage offset, not an instrument calibration."
+        }
+      ],
+      "target_definition": "Half of the signed ±0.6 axial-odd mirror contrast in fA. Offset prediction compares the even component of +50/−50 mV traces for uniform wall with and without +0.1 mV voltage offset."
+    },
+    "2C": {
+      "series_points": [
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 0.0,
+          "uniform_current_pA": 19.612259304504757,
+          "odd_pair_contrast_fA": 36.533457419107435
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 0.25,
+          "uniform_current_pA": 18.407587851977173,
+          "odd_pair_contrast_fA": 30.287749949729914
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 0.5,
+          "uniform_current_pA": 17.34234481286398,
+          "odd_pair_contrast_fA": 25.39876728791205
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 0.75,
+          "uniform_current_pA": 16.393648175523047,
+          "odd_pair_contrast_fA": 21.49906853702487
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 1.0,
+          "uniform_current_pA": 15.543363247493145,
+          "odd_pair_contrast_fA": 18.357262264064047
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 1.25,
+          "uniform_current_pA": 14.776932181669146,
+          "odd_pair_contrast_fA": 15.797496270166448
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 1.5,
+          "uniform_current_pA": 14.082533550291586,
+          "odd_pair_contrast_fA": 13.691281541745411
+        },
+        {
+          "salt_mM": 10.0,
+          "hall_multiplier": 2.0,
+          "uniform_current_pA": 12.872703696431785,
+          "odd_pair_contrast_fA": 10.479830718501034
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 0.0,
+          "uniform_current_pA": 196.13722056590632,
+          "odd_pair_contrast_fA": 57.6604929008754
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 0.25,
+          "uniform_current_pA": 184.0887795314986,
+          "odd_pair_contrast_fA": 47.67787376543856
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 0.5,
+          "uniform_current_pA": 173.43491037087068,
+          "odd_pair_contrast_fA": 39.897404624323826
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 0.75,
+          "uniform_current_pA": 163.9467327566672,
+          "odd_pair_contrast_fA": 33.71092469917494
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 1.0,
+          "uniform_current_pA": 155.44285424335754,
+          "odd_pair_contrast_fA": 28.739843251096318
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 1.25,
+          "uniform_current_pA": 147.77766165891086,
+          "odd_pair_contrast_fA": 24.699690747220302
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 1.5,
+          "uniform_current_pA": 140.83291394572515,
+          "odd_pair_contrast_fA": 21.38242732558865
+        },
+        {
+          "salt_mM": 100.0,
+          "hall_multiplier": 2.0,
+          "uniform_current_pA": 128.73337469871132,
+          "odd_pair_contrast_fA": 16.33616363684996
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 0.0,
+          "uniform_current_pA": 1961.3927855937861,
+          "odd_pair_contrast_fA": 64.9810121699702
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 0.25,
+          "uniform_current_pA": 1840.905926116713,
+          "odd_pair_contrast_fA": 53.710405132267624
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 0.5,
+          "uniform_current_pA": 1734.365197812268,
+          "odd_pair_contrast_fA": 44.93165587820113
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 0.75,
+          "uniform_current_pA": 1639.4817097845416,
+          "odd_pair_contrast_fA": 37.954638773342595
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 1.0,
+          "uniform_current_pA": 1554.4414720163252,
+          "odd_pair_contrast_fA": 32.35047325422056
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 1.25,
+          "uniform_current_pA": 1477.7883029662542,
+          "odd_pair_contrast_fA": 27.797432380728424
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 1.5,
+          "uniform_current_pA": 1408.3397536577115,
+          "odd_pair_contrast_fA": 24.060202211141586
+        },
+        {
+          "salt_mM": 1000.0,
+          "hall_multiplier": 2.0,
+          "uniform_current_pA": 1287.3426162692572,
+          "odd_pair_contrast_fA": 18.37698628893122
+        }
+      ],
+      "holdouts": [
+        {
+          "salt_mM": 10.0,
+          "commanded_mV": 17.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 667380496.7146556,
+          "surrogate_pair_contrast_fA": 2.1524172092859684,
+          "direct_pair_contrast_fA": 2.152319845989544,
+          "absolute_pair_error_fA": 9.736329642429098e-05,
+          "relative_pair_error": 4.523644411201697e-05,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 3.469446951953614e-17
+        },
+        {
+          "salt_mM": 10.0,
+          "commanded_mV": 37.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 667380496.7146556,
+          "surrogate_pair_contrast_fA": 10.125255331094797,
+          "direct_pair_contrast_fA": 10.125101165850971,
+          "absolute_pair_error_fA": 0.00015416524382594332,
+          "relative_pair_error": 1.522604478717684e-05,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 4.3021142204224816e-16
+        },
+        {
+          "salt_mM": 10.0,
+          "commanded_mV": 50.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 667380496.7146556,
+          "surrogate_pair_contrast_fA": 18.35726226406447,
+          "direct_pair_contrast_fA": 18.357128905647453,
+          "absolute_pair_error_fA": 0.00013335841701689333,
+          "relative_pair_error": 7.264666370342176e-06,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 9.020562075079397e-17
+        },
+        {
+          "salt_mM": 100.0,
+          "commanded_mV": 17.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 66738049.67146557,
+          "surrogate_pair_contrast_fA": 3.328911972837478,
+          "direct_pair_contrast_fA": 3.328890877993486,
+          "absolute_pair_error_fA": 2.10948439920422e-05,
+          "relative_pair_error": 6.336898614338863e-06,
+          "direct_solves": 9,
+          "maximum_direct_balance_residual_V": 1.5959455978986625e-16
+        },
+        {
+          "salt_mM": 100.0,
+          "commanded_mV": 37.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 66738049.67146557,
+          "surrogate_pair_contrast_fA": 15.753856687490305,
+          "direct_pair_contrast_fA": 15.753822223669243,
+          "absolute_pair_error_fA": 3.4463821062757916e-05,
+          "relative_pair_error": 2.187648214728356e-06,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 3.5388358909926865e-16
+        },
+        {
+          "salt_mM": 100.0,
+          "commanded_mV": 50.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 66738049.67146557,
+          "surrogate_pair_contrast_fA": 28.73984325110452,
+          "direct_pair_contrast_fA": 28.739812459047723,
+          "absolute_pair_error_fA": 3.079205679767938e-05,
+          "relative_pair_error": 1.071407715048801e-06,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 2.220446049250313e-16
+        },
+        {
+          "salt_mM": 1000.0,
+          "commanded_mV": 17.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 6673804.967146556,
+          "surrogate_pair_contrast_fA": 3.7405494471873375,
+          "direct_pair_contrast_fA": 3.740546770534273,
+          "absolute_pair_error_fA": 2.6766530645261355e-06,
+          "relative_pair_error": 7.155780234085461e-07,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 6.938893903907228e-17
+        },
+        {
+          "salt_mM": 1000.0,
+          "commanded_mV": 37.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 6673804.967146556,
+          "surrogate_pair_contrast_fA": 17.717138522260754,
+          "direct_pair_contrast_fA": 17.717134081128044,
+          "absolute_pair_error_fA": 4.441132709587237e-06,
+          "relative_pair_error": 2.506687983085169e-07,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 2.220446049250313e-16
+        },
+        {
+          "salt_mM": 1000.0,
+          "commanded_mV": 50.0,
+          "bidirectional_pair_fraction": 0.6,
+          "series_resistance_ohm": 6673804.967146556,
+          "surrogate_pair_contrast_fA": 32.35047325419597,
+          "direct_pair_contrast_fA": 32.35046933522102,
+          "absolute_pair_error_fA": 3.918974947225706e-06,
+          "relative_pair_error": 1.211412083891775e-07,
+          "direct_solves": 10,
+          "maximum_direct_balance_residual_V": 8.326672684688674e-17
+        }
+      ],
+      "relative_interpolation_error_limit": 0.015,
+      "measured": false,
+      "error_gate_pass": true
+    },
+    "2D": {
+      "projections": [
+        {
+          "plan": "one_magnitude_pair",
+          "salt_mM": [
+            10.0
+          ],
+          "commands_mV": [
+            -50.0,
+            50.0
+          ],
+          "reading_count": 2,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              8.635508522760761e-16
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 0.6057393117829905,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 2.2887833992611187e-16,
+            "fraction_amplitude_retained": 3.7784957237199893e-16,
+            "fraction_information_retained_iid": 1.4277029934170246e-31
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623731162,
+              1.4142135623730743
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 0.0,
+            "fraction_amplitude_retained": 0.0,
+            "fraction_information_retained_iid": 0.0
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731162,
+                1.4142135623730743
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731162,
+                1.4142135623730743
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731162,
+                1.4142135623730743
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_pair",
+          "salt_mM": [
+            100.0
+          ],
+          "commands_mV": [
+            -50.0,
+            50.0
+          ],
+          "reading_count": 2,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              3.1401849173675503e-16
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 0.9483356710121491,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.0
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 3.1401849173675503e-16,
+            "fraction_amplitude_retained": 3.311258885807873e-16,
+            "fraction_information_retained_iid": 1.0964435408841595e-31
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730956,
+              1.4142135623730943
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 0.0,
+            "fraction_amplitude_retained": 0.0,
+            "fraction_information_retained_iid": 0.0
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730943
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730943
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730943
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_pair",
+          "salt_mM": [
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            50.0
+          ],
+          "reading_count": 2,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              2.3551386880256624e-16
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 1.0674764582059488,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              0.9999999999999998
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 3.510833468576701e-16,
+            "fraction_amplitude_retained": 3.2889095038940465e-16,
+            "fraction_information_retained_iid": 1.0816925724804583e-31
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.4142135623730947
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 0.0,
+            "fraction_amplitude_retained": 0.0,
+            "fraction_information_retained_iid": 0.0
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.0,
+              "fraction_amplitude_retained": 0.0,
+              "fraction_information_retained_iid": 0.0
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_pair",
+          "salt_mM": [
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            50.0
+          ],
+          "reading_count": 6,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725627,
+              1.227134629171511e-06
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 1.5510533993313418,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.414213562372563,
+              1.0000000000000004,
+              0.9999999999999999,
+              0.9999999999999999,
+              1.2271346291715108e-06
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 6.191456129505258e-13,
+            "fraction_amplitude_retained": 3.9917749654360005e-13,
+            "fraction_information_retained_iid": 1.5934267374681584e-25
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.414213562373095,
+              1.414213562373095,
+              1.414213562372563,
+              1.2271346290993693e-06,
+              3.28330941106131e-14
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 6.046539145984856e-13,
+            "fraction_amplitude_retained": 3.898343634456116e-13,
+            "fraction_information_retained_iid": 1.5197083092304518e-25
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 5,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562372563,
+                1.2271346290993693e-06,
+                3.28330941106131e-14
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 6.046539145984856e-13,
+              "fraction_amplitude_retained": 3.898343634456116e-13,
+              "fraction_information_retained_iid": 1.5197083092304518e-25
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562372563,
+                1.2271346290993693e-06,
+                3.28330941106131e-14
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 1.5828179852302533e-12,
+              "fraction_amplitude_retained": 1.020479363194462e-12,
+              "fraction_information_retained_iid": 1.0413781307057749e-24
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562373095,
+                1.414213562372563,
+                1.2271346290993693e-06,
+                3.28330941106131e-14
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 1.5828179852302533e-12,
+              "fraction_amplitude_retained": 1.020479363194462e-12,
+              "fraction_information_retained_iid": 1.0413781307057749e-24
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_and_zero",
+          "salt_mM": [
+            10.0
+          ],
+          "commands_mV": [
+            -50.0,
+            0.0,
+            50.0
+          ],
+          "reading_count": 3,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              9.7952388476264e-16
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 0.6057393117829905,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0,
+              7.629827571692211e-16
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 0.349723754716164,
+            "fraction_amplitude_retained": 0.5773502691888265,
+            "fraction_information_retained_iid": 0.3333333333324104
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 3,
+            "scaled_nuisance_singular_values": [
+              1.4142135623731003,
+              1.4142135623730374,
+              3.8379425336006803e-07
+            ],
+            "raw_signature_norm": 0.6057393117829905,
+            "profiled_signature_norm": 1.2601018290508e-16,
+            "fraction_amplitude_retained": 2.080270843478355e-16,
+            "fraction_information_retained_iid": 4.327526782226147e-32
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 3,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731003,
+                1.4142135623730374,
+                3.8379425336006803e-07
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 1.2601018290508e-16,
+              "fraction_amplitude_retained": 2.080270843478355e-16,
+              "fraction_information_retained_iid": 4.327526782226147e-32
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731003,
+                1.4142135623730374,
+                3.8379425336006803e-07
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 0.3497236204941839,
+              "fraction_amplitude_retained": 0.5773500476050898,
+              "fraction_information_retained_iid": 0.33333307746959945
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623731003,
+                1.4142135623730374,
+                3.8379425336006803e-07
+              ],
+              "raw_signature_norm": 0.6057393117829905,
+              "profiled_signature_norm": 0.3497236204941839,
+              "fraction_amplitude_retained": 0.5773500476050898,
+              "fraction_information_retained_iid": 0.33333307746959945
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_and_zero",
+          "salt_mM": [
+            100.0
+          ],
+          "commands_mV": [
+            -50.0,
+            0.0,
+            50.0
+          ],
+          "reading_count": 3,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              2.358139437609625e-16
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 0.9483356710121491,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.0000000000000002,
+              1.456842538293199e-16
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 0.5475218549343455,
+            "fraction_amplitude_retained": 0.5773502691826207,
+            "fraction_information_retained_iid": 0.33333333332524456
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              1.4142135623730945,
+              3.899891859247009e-09
+            ],
+            "raw_signature_norm": 0.9483356710121491,
+            "profiled_signature_norm": 0.5475218527990693,
+            "fraction_amplitude_retained": 0.5773502669310169,
+            "fraction_information_retained_iid": 0.33333333072531646
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 3,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730945,
+                3.899891859247009e-09
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 2.7536769388021667e-17,
+              "fraction_amplitude_retained": 2.9036943594699913e-17,
+              "fraction_information_retained_iid": 8.431440933217844e-34
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730945,
+                3.899891859247009e-09
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 0.5475218527990693,
+              "fraction_amplitude_retained": 0.5773502669310169,
+              "fraction_information_retained_iid": 0.33333333072531646
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730945,
+                3.899891859247009e-09
+              ],
+              "raw_signature_norm": 0.9483356710121491,
+              "profiled_signature_norm": 0.5475218527990693,
+              "fraction_amplitude_retained": 0.5773502669310169,
+              "fraction_information_retained_iid": 0.33333333072531646
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_and_zero",
+          "salt_mM": [
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            0.0,
+            50.0
+          ],
+          "reading_count": 3,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              5.516575106479857e-16
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 1.0674764582059488,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0,
+              2.713417923874797e-16
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 0.6163078205480075,
+            "fraction_amplitude_retained": 0.5773502692357295,
+            "fraction_information_retained_iid": 0.33333333338656934
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              1.4142135623730943,
+              1.760544520097238e-11
+            ],
+            "raw_signature_norm": 1.0674764582059488,
+            "profiled_signature_norm": 0.6163078205371572,
+            "fraction_amplitude_retained": 0.577350269225565,
+            "fraction_information_retained_iid": 0.33333333337483234
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730943,
+                1.760544520097238e-11
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.6163078205371572,
+              "fraction_amplitude_retained": 0.577350269225565,
+              "fraction_information_retained_iid": 0.33333333337483234
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730943,
+                1.760544520097238e-11
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.6163078205371572,
+              "fraction_amplitude_retained": 0.577350269225565,
+              "fraction_information_retained_iid": 0.33333333337483234
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.4142135623730943,
+                1.760544520097238e-11
+              ],
+              "raw_signature_norm": 1.0674764582059488,
+              "profiled_signature_norm": 0.6163078205371572,
+              "fraction_amplitude_retained": 0.577350269225565,
+              "fraction_information_retained_iid": 0.33333333337483234
+            }
+          ]
+        },
+        {
+          "plan": "one_magnitude_and_zero",
+          "salt_mM": [
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            0.0,
+            50.0
+          ],
+          "reading_count": 9,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725627,
+              1.227134629171511e-06
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 1.5510533993313418,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.414213562372563,
+              1.0000000000000004,
+              1.0,
+              1.0,
+              1.227134629171511e-06
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 0.8955010976610545,
+            "fraction_amplitude_retained": 0.5773502692087226,
+            "fraction_information_retained_iid": 0.3333333333553844
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 6,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              1.414213562373095,
+              1.4142135623730427,
+              1.4142135623725627,
+              1.2271346291715104e-06,
+              3.8379425318901005e-07,
+              3.8998917623982285e-09,
+              1.7605666283235243e-11
+            ],
+            "raw_signature_norm": 1.5510533993313418,
+            "profiled_signature_norm": 0.8243879602608901,
+            "fraction_amplitude_retained": 0.5315019847906483,
+            "fraction_information_retained_iid": 0.2824943598363985
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 7,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.414213562373095,
+                1.4142135623730427,
+                1.4142135623725627,
+                1.2271346291715104e-06,
+                3.8379425318901005e-07,
+                3.8998917623982285e-09,
+                1.7605666283235243e-11
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 0.6163078126688892,
+              "fraction_amplitude_retained": 0.3973479010681252,
+              "fraction_information_retained_iid": 0.1578853544832446
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.414213562373095,
+                1.4142135623730427,
+                1.4142135623725627,
+                1.2271346291715104e-06,
+                3.8379425318901005e-07,
+                3.8998917623982285e-09,
+                1.7605666283235243e-11
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 0.8955010439297917,
+              "fraction_amplitude_retained": 0.5773502345669348,
+              "fraction_information_retained_iid": 0.33333329335449463
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730954,
+                1.414213562373095,
+                1.4142135623730427,
+                1.4142135623725627,
+                1.2271346291715104e-06,
+                3.8379425318901005e-07,
+                3.8998917623982285e-09,
+                1.7605666283235243e-11
+              ],
+              "raw_signature_norm": 1.5510533993313418,
+              "profiled_signature_norm": 0.8955010439297917,
+              "fraction_amplitude_retained": 0.5773502345669348,
+              "fraction_information_retained_iid": 0.33333329335449463
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes",
+          "salt_mM": [
+            10.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 4,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730518,
+              3.493467639434998e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 0.6248271345182521,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 3,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730518,
+              1.0,
+              3.493467639434998e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 0.3199507131275746,
+            "fraction_amplitude_retained": 0.5120627697679291,
+            "fraction_information_retained_iid": 0.26220828018240316
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 4,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730752,
+              1.4142135623730399,
+              3.493467639434998e-07,
+              3.0219423100727726e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 6.359601310784502e-17,
+            "fraction_amplitude_retained": 1.0178177226070402e-16,
+            "fraction_information_retained_iid": 1.035952916452982e-32
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730752,
+                1.4142135623730399,
+                3.493467639434998e-07,
+                3.0219423100727726e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 6.359601310784502e-17,
+              "fraction_amplitude_retained": 1.0178177226070402e-16,
+              "fraction_information_retained_iid": 1.035952916452982e-32
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730752,
+                1.4142135623730399,
+                3.493467639434998e-07,
+                3.0219423100727726e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 0.31995059844485885,
+              "fraction_amplitude_retained": 0.5120625862248187,
+              "fraction_information_retained_iid": 0.2622080922112499
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730752,
+                1.4142135623730399,
+                3.493467639434998e-07,
+                3.0219423100727726e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 0.31995059844485885,
+              "fraction_amplitude_retained": 0.5120625862248187,
+              "fraction_information_retained_iid": 0.2622080922112499
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes",
+          "salt_mM": [
+            100.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 4,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              3.688659478797138e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.9776184993211119,
+            "fraction_amplitude_retained": 0.9999999999999999,
+            "fraction_information_retained_iid": 0.9999999999999998
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0,
+              3.6886594787971372e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.5026499201982226,
+            "fraction_amplitude_retained": 0.5141575374722124,
+            "fraction_information_retained_iid": 0.26435797333948946
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.4142135623730951,
+              3.6886594788490002e-09,
+              3.100300307160641e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.5026499183600283,
+            "fraction_amplitude_retained": 0.5141575355919346,
+            "fraction_information_retained_iid": 0.26435797140597145
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788490002e-09,
+                3.100300307160641e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 3.532708032038494e-16,
+              "fraction_amplitude_retained": 3.6135854983224166e-16,
+              "fraction_information_retained_iid": 1.3058000153686068e-31
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788490002e-09,
+                3.100300307160641e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 0.5026499183600283,
+              "fraction_amplitude_retained": 0.5141575355919346,
+              "fraction_information_retained_iid": 0.26435797140597145
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788490002e-09,
+                3.100300307160641e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 0.5026499183600283,
+              "fraction_amplitude_retained": 0.5141575355919346,
+              "fraction_information_retained_iid": 0.26435797140597145
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes",
+          "salt_mM": [
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 4,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.6588020023063688e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 1.1003417684066612,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0,
+              1.6588020022647044e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 0.5660792552031951,
+            "fraction_amplitude_retained": 0.5144576634793211,
+            "fraction_information_retained_iid": 0.26466668751260236
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.414213562373095,
+              1.658802820034746e-11,
+              1.4026925216534358e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 0.5660792551938364,
+            "fraction_amplitude_retained": 0.5144576634708158,
+            "fraction_information_retained_iid": 0.26466668750385114
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.414213562373095,
+                1.658802820034746e-11,
+                1.4026925216534358e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.5660792551938364,
+              "fraction_amplitude_retained": 0.5144576634708158,
+              "fraction_information_retained_iid": 0.26466668750385114
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.414213562373095,
+                1.658802820034746e-11,
+                1.4026925216534358e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.5660792551938364,
+              "fraction_amplitude_retained": 0.5144576634708158,
+              "fraction_information_retained_iid": 0.26466668750385114
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.414213562373095,
+                1.658802820034746e-11,
+                1.4026925216534358e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.5660792551938364,
+              "fraction_amplitude_retained": 0.5144576634708158,
+              "fraction_information_retained_iid": 0.26466668750385114
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes",
+          "salt_mM": [
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 12,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725616,
+              1.2283415527317561e-06
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 1.5990306080702306,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725618,
+              1.0000000000000002,
+              0.9999999999999999,
+              0.9999999999999998,
+              1.2283415527317561e-06
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 0.8218705033504532,
+            "fraction_amplitude_retained": 0.5139804699187822,
+            "fraction_information_retained_iid": 0.26417592345793217
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 6,
+            "scaled_nuisance_singular_values": [
+              1.414213562373096,
+              1.414213562373095,
+              1.4142135623730627,
+              1.4142135623725618,
+              1.2283415527317561e-06,
+              3.021942310625948e-07,
+              3.100300412228e-09,
+              1.4026859532505698e-11
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 0.7570354441236451,
+            "fraction_amplitude_retained": 0.47343399200923586,
+            "fraction_information_retained_iid": 0.2241397447898012
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 7,
+              "scaled_nuisance_singular_values": [
+                1.414213562373096,
+                1.414213562373095,
+                1.4142135623730627,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.021942310625948e-07,
+                3.100300412228e-09,
+                1.4026859532505698e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.5660792676772206,
+              "fraction_amplitude_retained": 0.35401402876233,
+              "fraction_information_retained_iid": 0.1253259325605358
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373096,
+                1.414213562373095,
+                1.4142135623730627,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.021942310625948e-07,
+                3.100300412228e-09,
+                1.4026859532505698e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.821870457574291,
+              "fraction_amplitude_retained": 0.5139804412913364,
+              "fraction_information_retained_iid": 0.2641758940300369
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373096,
+                1.414213562373095,
+                1.4142135623730627,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.021942310625948e-07,
+                3.100300412228e-09,
+                1.4026859532505698e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.821870457574291,
+              "fraction_amplitude_retained": 0.5139804412913364,
+              "fraction_information_retained_iid": 0.2641758940300369
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes_and_zero",
+          "salt_mM": [
+            10.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            0.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 5,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730518,
+              3.493467639434998e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 0.6248271345182521,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 3,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730518,
+              0.9999999999999999,
+              3.493467639434998e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 0.39997069476460173,
+            "fraction_amplitude_retained": 0.6401301618774656,
+            "fraction_information_retained_iid": 0.4097666241452704
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 4,
+            "scaled_nuisance_singular_values": [
+              1.414213562373068,
+              1.414213562373038,
+              3.4934676394349973e-07,
+              3.3910618768641746e-07
+            ],
+            "raw_signature_norm": 0.6248271345182521,
+            "profiled_signature_norm": 0.0019049627656758893,
+            "fraction_amplitude_retained": 0.003048783672214611,
+            "fraction_information_retained_iid": 9.295081879962408e-06
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373068,
+                1.414213562373038,
+                3.4934676394349973e-07,
+                3.3910618768641746e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 0.0019049627656758893,
+              "fraction_amplitude_retained": 0.003048783672214611,
+              "fraction_information_retained_iid": 9.295081879962408e-06
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.414213562373068,
+                1.414213562373038,
+                3.4934676394349973e-07,
+                3.3910618768641746e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 0.3999705796613487,
+              "fraction_amplitude_retained": 0.6401299776613094,
+              "fraction_information_retained_iid": 0.40976638830066847
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.414213562373068,
+                1.414213562373038,
+                3.4934676394349973e-07,
+                3.3910618768641746e-07
+              ],
+              "raw_signature_norm": 0.6248271345182521,
+              "profiled_signature_norm": 0.3999705796613487,
+              "fraction_amplitude_retained": 0.6401299776613094,
+              "fraction_information_retained_iid": 0.40976638830066847
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes_and_zero",
+          "salt_mM": [
+            100.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            0.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 5,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              3.688659478797138e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.9776184993211119,
+            "fraction_amplitude_retained": 0.9999999999999999,
+            "fraction_information_retained_iid": 0.9999999999999998
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              0.9999999999999999,
+              3.6886594787971372e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.627114933531118,
+            "fraction_amplitude_retained": 0.641472040439707,
+            "fraction_information_retained_iid": 0.41148637866588106
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.4142135623730951,
+              3.6886594788997184e-09,
+              3.459833472814758e-09
+            ],
+            "raw_signature_norm": 0.977618499321112,
+            "profiled_signature_norm": 0.6271149316963215,
+            "fraction_amplitude_retained": 0.6414720385629048,
+            "fraction_information_retained_iid": 0.41148637625804885
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788997184e-09,
+                3.459833472814758e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 4.82549490084805e-05,
+              "fraction_amplitude_retained": 4.935969301111855e-05,
+              "fraction_information_retained_iid": 2.4363792941518653e-09
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788997184e-09,
+                3.459833472814758e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 0.6271149316963215,
+              "fraction_amplitude_retained": 0.6414720385629048,
+              "fraction_information_retained_iid": 0.41148637625804885
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                3.6886594788997184e-09,
+                3.459833472814758e-09
+              ],
+              "raw_signature_norm": 0.977618499321112,
+              "profiled_signature_norm": 0.6271149316963215,
+              "fraction_amplitude_retained": 0.6414720385629048,
+              "fraction_information_retained_iid": 0.41148637625804885
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes_and_zero",
+          "salt_mM": [
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            0.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 5,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.6588020029064628e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 1.1003417684066612,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.0,
+              1.6588020028796094e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 0.7060502673625172,
+            "fraction_amplitude_retained": 0.6416645151850467,
+            "fraction_information_retained_iid": 0.4117333500476611
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.4142135623730951,
+              1.6588035671115035e-11,
+              1.56337910857982e-11
+            ],
+            "raw_signature_norm": 1.1003417684066612,
+            "profiled_signature_norm": 0.7060502673531875,
+            "fraction_amplitude_retained": 0.6416645151765679,
+            "fraction_information_retained_iid": 0.4117333500367799
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                1.6588035671115035e-11,
+                1.56337910857982e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.7060502673531875,
+              "fraction_amplitude_retained": 0.6416645151765679,
+              "fraction_information_retained_iid": 0.4117333500367799
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                1.6588035671115035e-11,
+                1.56337910857982e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.7060502673531875,
+              "fraction_amplitude_retained": 0.6416645151765679,
+              "fraction_information_retained_iid": 0.4117333500367799
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730951,
+                1.6588035671115035e-11,
+                1.56337910857982e-11
+              ],
+              "raw_signature_norm": 1.1003417684066612,
+              "profiled_signature_norm": 0.7060502673531875,
+              "fraction_amplitude_retained": 0.6416645151765679,
+              "fraction_information_retained_iid": 0.4117333500367799
+            }
+          ]
+        },
+        {
+          "plan": "two_magnitudes_and_zero",
+          "salt_mM": [
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            0.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 15,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725616,
+              1.2283415527317561e-06
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 1.5990306080702306,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725614,
+              1.0,
+              0.9999999999999999,
+              0.9999999999999999,
+              1.2283415527317563e-06
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 1.0255518887754527,
+            "fraction_amplitude_retained": 0.6413585103371641,
+            "fraction_information_retained_iid": 0.4113407387819062
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 6,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730956,
+              1.4142135623730951,
+              1.4142135623730543,
+              1.4142135623725618,
+              1.2283415527317561e-06,
+              3.391061876846748e-07,
+              3.459833568263608e-09,
+              1.56337560766334e-11
+            ],
+            "raw_signature_norm": 1.5990306080702306,
+            "profiled_signature_norm": 0.9443430237227819,
+            "fraction_amplitude_retained": 0.5905721997794965,
+            "fraction_information_retained_iid": 0.3487755231523935
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 7,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730543,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.391061876846748e-07,
+                3.459833568263608e-09,
+                1.56337560766334e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 0.7060528388576377,
+              "fraction_amplitude_retained": 0.44155054649624775,
+              "fraction_information_retained_iid": 0.19496688511113505
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730543,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.391061876846748e-07,
+                3.459833568263608e-09,
+                1.56337560766334e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 1.0255518427561938,
+              "fraction_amplitude_retained": 0.6413584815576906,
+              "fraction_information_retained_iid": 0.41134070186598654
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730543,
+                1.4142135623725618,
+                1.2283415527317561e-06,
+                3.391061876846748e-07,
+                3.459833568263608e-09,
+                1.56337560766334e-11
+              ],
+              "raw_signature_norm": 1.5990306080702306,
+              "profiled_signature_norm": 1.0255518427561938,
+              "fraction_amplitude_retained": 0.6413584815576906,
+              "fraction_information_retained_iid": 0.41134070186598654
+            }
+          ]
+        },
+        {
+          "plan": "three_magnitudes_and_zero",
+          "salt_mM": [
+            10.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            -10.0,
+            0.0,
+            10.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 7,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730434,
+              3.818965077846955e-07
+            ],
+            "raw_signature_norm": 0.6253114680507466,
+            "profiled_signature_norm": 0.6253114680507466,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 3,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730434,
+              0.9999999999999998,
+              3.818965077846956e-07
+            ],
+            "raw_signature_norm": 0.6253114680507466,
+            "profiled_signature_norm": 0.4643001658009134,
+            "fraction_amplitude_retained": 0.7425102361360075,
+            "fraction_information_retained_iid": 0.5513214507667497
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 4,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730634,
+              1.4142135623730352,
+              3.8189650778469554e-07,
+              3.3453747076080924e-07
+            ],
+            "raw_signature_norm": 0.6253114680507466,
+            "profiled_signature_norm": 0.00471064604623976,
+            "fraction_amplitude_retained": 0.007533279472586727,
+            "fraction_information_retained_iid": 5.675029961209656e-05
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730634,
+                1.4142135623730352,
+                3.8189650778469554e-07,
+                3.3453747076080924e-07
+              ],
+              "raw_signature_norm": 0.6253114680507466,
+              "profiled_signature_norm": 0.00471064604623976,
+              "fraction_amplitude_retained": 0.007533279472586727,
+              "fraction_information_retained_iid": 5.675029961209656e-05
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730634,
+                1.4142135623730352,
+                3.8189650778469554e-07,
+                3.3453747076080924e-07
+              ],
+              "raw_signature_norm": 0.6253114680507466,
+              "profiled_signature_norm": 0.4643000667242158,
+              "fraction_amplitude_retained": 0.7425100776922517,
+              "fraction_information_retained_iid": 0.5513212154745537
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730634,
+                1.4142135623730352,
+                3.8189650778469554e-07,
+                3.3453747076080924e-07
+              ],
+              "raw_signature_norm": 0.6253114680507466,
+              "profiled_signature_norm": 0.4643000667242158,
+              "fraction_amplitude_retained": 0.7425100776922517,
+              "fraction_information_retained_iid": 0.5513212154745537
+            }
+          ]
+        },
+        {
+          "plan": "three_magnitudes_and_zero",
+          "salt_mM": [
+            100.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            -10.0,
+            0.0,
+            10.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 7,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              4.025307484082665e-09
+            ],
+            "raw_signature_norm": 0.9783573418459232,
+            "profiled_signature_norm": 0.9783573418459232,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              0.9999999999999999,
+              4.025307484082665e-09
+            ],
+            "raw_signature_norm": 0.9783573418459232,
+            "profiled_signature_norm": 0.7274957927415056,
+            "fraction_amplitude_retained": 0.7435890360559847,
+            "fraction_information_retained_iid": 0.5529246545426685
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.414213562373095,
+              1.4142135623730945,
+              4.025307484104754e-09,
+              3.406452371363028e-09
+            ],
+            "raw_signature_norm": 0.9783573418459232,
+            "profiled_signature_norm": 0.7274957911658392,
+            "fraction_amplitude_retained": 0.7435890344454624,
+            "fraction_information_retained_iid": 0.5529246521475351
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.4142135623730945,
+                4.025307484104754e-09,
+                3.406452371363028e-09
+              ],
+              "raw_signature_norm": 0.9783573418459232,
+              "profiled_signature_norm": 0.0051650988368459935,
+              "fraction_amplitude_retained": 0.0052793581812354004,
+              "fraction_information_retained_iid": 2.7871622805777157e-05
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.4142135623730945,
+                4.025307484104754e-09,
+                3.406452371363028e-09
+              ],
+              "raw_signature_norm": 0.9783573418459232,
+              "profiled_signature_norm": 0.7274957911658392,
+              "fraction_amplitude_retained": 0.7435890344454624,
+              "fraction_information_retained_iid": 0.5529246521475351
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.414213562373095,
+                1.4142135623730945,
+                4.025307484104754e-09,
+                3.406452371363028e-09
+              ],
+              "raw_signature_norm": 0.9783573418459232,
+              "profiled_signature_norm": 0.7274957911658392,
+              "fraction_amplitude_retained": 0.7435890344454624,
+              "fraction_information_retained_iid": 0.5529246521475351
+            }
+          ]
+        },
+        {
+          "plan": "three_magnitudes_and_zero",
+          "salt_mM": [
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            -10.0,
+            0.0,
+            10.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 7,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 1,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730954,
+              1.810586970775755e-11
+            ],
+            "raw_signature_norm": 1.101170332988657,
+            "profiled_signature_norm": 1.101170332988657,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              0.9999999999999999,
+              1.8105869707756773e-11
+            ],
+            "raw_signature_norm": 1.101170332988657,
+            "profiled_signature_norm": 0.8189884226797647,
+            "fraction_amplitude_retained": 0.7437436317930669,
+            "fraction_information_retained_iid": 0.5531545898327411
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730951,
+              1.4142135623730947,
+              1.81058746462754e-11,
+              1.537246363341146e-11
+            ],
+            "raw_signature_norm": 1.101170332988657,
+            "profiled_signature_norm": 0.8189884226717636,
+            "fraction_amplitude_retained": 0.7437436317858009,
+            "fraction_information_retained_iid": 0.553154589821933
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947,
+                1.81058746462754e-11,
+                1.537246363341146e-11
+              ],
+              "raw_signature_norm": 1.101170332988657,
+              "profiled_signature_norm": 0.8189884226717636,
+              "fraction_amplitude_retained": 0.7437436317858009,
+              "fraction_information_retained_iid": 0.553154589821933
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947,
+                1.81058746462754e-11,
+                1.537246363341146e-11
+              ],
+              "raw_signature_norm": 1.101170332988657,
+              "profiled_signature_norm": 0.8189884226717636,
+              "fraction_amplitude_retained": 0.7437436317858009,
+              "fraction_information_retained_iid": 0.553154589821933
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 2,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730951,
+                1.4142135623730947,
+                1.81058746462754e-11,
+                1.537246363341146e-11
+              ],
+              "raw_signature_norm": 1.101170332988657,
+              "profiled_signature_norm": 0.8189884226717636,
+              "fraction_amplitude_retained": 0.7437436317858009,
+              "fraction_information_retained_iid": 0.553154589821933
+            }
+          ]
+        },
+        {
+          "plan": "three_magnitudes_and_zero",
+          "salt_mM": [
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "commands_mV": [
+            -50.0,
+            -25.0,
+            -10.0,
+            0.0,
+            10.0,
+            25.0,
+            50.0
+          ],
+          "reading_count": 21,
+          "geometry_only": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 2,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725616,
+              1.228546871253053e-06
+            ],
+            "raw_signature_norm": 1.600241738823841,
+            "profiled_signature_norm": 1.600241738823841,
+            "fraction_amplitude_retained": 1.0,
+            "fraction_information_retained_iid": 1.0
+          },
+          "geometry_and_readout_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 5,
+            "scaled_nuisance_singular_values": [
+              1.4142135623725614,
+              1.0,
+              1.0,
+              0.9999999999999999,
+              1.2285468712530533e-06
+            ],
+            "raw_signature_norm": 1.600241738823841,
+            "profiled_signature_norm": 1.1897759490352946,
+            "fraction_amplitude_retained": 0.743497635494601,
+            "fraction_information_retained_iid": 0.5527887339860627
+          },
+          "geometry_readout_and_electrode_offsets": {
+            "relative_svd_threshold": 1e-08,
+            "nuisance_rank": 6,
+            "scaled_nuisance_singular_values": [
+              1.4142135623730956,
+              1.4142135623730951,
+              1.4142135623730545,
+              1.4142135623725614,
+              1.2285468712530533e-06,
+              3.3453747075532947e-07,
+              3.406452347889824e-09,
+              1.537255990103777e-11
+            ],
+            "raw_signature_norm": 1.600241738823841,
+            "profiled_signature_norm": 1.0954516661313853,
+            "fraction_amplitude_retained": 0.684553864303358,
+            "fraction_information_retained_iid": 0.4686139931326602
+          },
+          "svd_threshold_sensitivity": [
+            {
+              "relative_svd_threshold": 1e-10,
+              "nuisance_rank": 7,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730545,
+                1.4142135623725614,
+                1.2285468712530533e-06,
+                3.3453747075532947e-07,
+                3.406452347889824e-09,
+                1.537255990103777e-11
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 0.8190182566314093,
+              "fraction_amplitude_retained": 0.5118090828160613,
+              "fraction_information_retained_iid": 0.2619485372530179
+            },
+            {
+              "relative_svd_threshold": 1e-06,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730545,
+                1.4142135623725614,
+                1.2285468712530533e-06,
+                3.3453747075532947e-07,
+                3.406452347889824e-09,
+                1.537255990103777e-11
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 1.1897759094024827,
+              "fraction_amplitude_retained": 0.7434976107278355,
+              "fraction_information_retained_iid": 0.5527886971579999
+            },
+            {
+              "relative_svd_threshold": 0.0001,
+              "nuisance_rank": 4,
+              "scaled_nuisance_singular_values": [
+                1.4142135623730956,
+                1.4142135623730951,
+                1.4142135623730545,
+                1.4142135623725614,
+                1.2285468712530533e-06,
+                3.3453747075532947e-07,
+                3.406452347889824e-09,
+                1.537255990103777e-11
+              ],
+              "raw_signature_norm": 1.600241738823841,
+              "profiled_signature_norm": 1.1897759094024827,
+              "fraction_amplitude_retained": 0.7434976107278355,
+              "fraction_information_retained_iid": 0.5527886971579999
+            }
+          ]
+        }
+      ],
+      "plot_floor": 1e-09,
+      "model": "Projection uses identity observation weighting for a local, i.i.d. scenario. The modeled readout and voltage offsets are unknown by salt. Radius and Hall scale are shared. Salt concatenation assumes a common physical contrast. Fractions describe geometry of sensitivity vectors, not device power or measured covariance."
+    },
+    "2E": {
+      "grid_rows": [
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613722103861649e-10,
+          "current_minus_A": 1.961372149672516e-10,
+          "signed_contrast_fA": 0.00607136489448933,
+          "absolute_contrast_fA": 0.00607136489448933,
+          "relative_shell_l2": 0.5615612811911554,
+          "peak_relative_axial_current_range": 1.9360302850182465e-13,
+          "max_solver_residual": 9.869860484457149e-11,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 5,
+          "source": "step01_fixed_even_control"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961372200641754e-10,
+          "current_minus_A": 1.9613721404929882e-10,
+          "signed_contrast_fA": 0.006014876575361719,
+          "absolute_contrast_fA": 0.006014876575361719,
+          "relative_shell_l2": 0.5614622707876835,
+          "peak_relative_axial_current_range": 1.054339166582427e-15,
+          "max_solver_residual": 9.629991336963187e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 61,
+          "nz": 181,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961372202352721e-10,
+          "current_minus_A": 1.961372142050039e-10,
+          "signed_contrast_fA": 0.006030268183513435,
+          "absolute_contrast_fA": 0.006030268183513435,
+          "relative_shell_l2": 0.5614744950393311,
+          "peak_relative_axial_current_range": 2.9086582626987563e-13,
+          "max_solver_residual": 8.946243745810989e-11,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 7,
+          "source": "step01_fixed_even_control"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613722092778313e-10,
+          "current_minus_A": 1.9613721485547576e-10,
+          "signed_contrast_fA": 0.006072307363399758,
+          "absolute_contrast_fA": 0.006072307363399758,
+          "relative_shell_l2": 0.5615430724005251,
+          "peak_relative_axial_current_range": 1.4497163476676212e-15,
+          "max_solver_residual": 2.5629758731993135e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613721995312128e-10,
+          "current_minus_A": 1.961372139373213e-10,
+          "signed_contrast_fA": 0.006015799967419269,
+          "absolute_contrast_fA": 0.006015799967419269,
+          "relative_shell_l2": 0.5614442316593145,
+          "peak_relative_axial_current_range": 1.317923958974251e-15,
+          "max_solver_residual": 2.4203906836672145e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-12,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613721995312128e-10,
+          "current_minus_A": 1.961372139373213e-10,
+          "signed_contrast_fA": 0.006015799967419269,
+          "absolute_contrast_fA": 0.006015799967419269,
+          "relative_shell_l2": 0.5614442316593145,
+          "peak_relative_axial_current_range": 1.317923958974251e-15,
+          "max_solver_residual": 2.4203906836672145e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961660483248987e-10,
+          "current_minus_A": 1.961083878319906e-10,
+          "signed_contrast_fA": 57.66049290810347,
+          "absolute_contrast_fA": 57.66049290810347,
+          "relative_shell_l2": 0.7456266369368809,
+          "peak_relative_axial_current_range": 1.7807770423434977e-13,
+          "max_solver_residual": 5.6358473443651746e-11,
+          "central_derivative_fA_per_amplitude": 48.050410756752896,
+          "max_iterations": 5,
+          "source": "step01_forward_pilot"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9616608014420324e-10,
+          "current_minus_A": 1.9610835413521516e-10,
+          "signed_contrast_fA": 57.72600898808326,
+          "absolute_contrast_fA": 57.72600898808326,
+          "relative_shell_l2": 0.7457298692123064,
+          "peak_relative_axial_current_range": 1.0541840515253205e-15,
+          "max_solver_residual": 5.879116637963477e-13,
+          "central_derivative_fA_per_amplitude": 48.10500749006938,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 61,
+          "nz": 181,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9616607178582974e-10,
+          "current_minus_A": 1.961083628033783e-10,
+          "signed_contrast_fA": 57.70898245145377,
+          "absolute_contrast_fA": 57.70898245145377,
+          "relative_shell_l2": 0.7456823611833422,
+          "peak_relative_axial_current_range": 2.1603952219862034e-13,
+          "max_solver_residual": 8.921263727756923e-11,
+          "central_derivative_fA_per_amplitude": 48.09081870954481,
+          "max_iterations": 7,
+          "source": "step01_forward_pilot"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9616604820481685e-10,
+          "current_minus_A": 1.9610838771184642e-10,
+          "signed_contrast_fA": 57.66049297042636,
+          "absolute_contrast_fA": 57.66049297042636,
+          "relative_shell_l2": 0.7455984911647622,
+          "peak_relative_axial_current_range": 9.226824059246714e-16,
+          "max_solver_residual": 4.34299948434691e-13,
+          "central_derivative_fA_per_amplitude": 48.05041080868864,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9616608002385143e-10,
+          "current_minus_A": 1.961083540147879e-10,
+          "signed_contrast_fA": 57.72600906353764,
+          "absolute_contrast_fA": 57.72600906353764,
+          "relative_shell_l2": 0.745701442917114,
+          "peak_relative_axial_current_range": 1.4495030717366138e-15,
+          "max_solver_residual": 5.07413121936251e-13,
+          "central_derivative_fA_per_amplitude": 48.10500755294803,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-12,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9616608002385143e-10,
+          "current_minus_A": 1.961083540147879e-10,
+          "signed_contrast_fA": 57.72600906353764,
+          "absolute_contrast_fA": 57.72600906353764,
+          "relative_shell_l2": 0.745701442917114,
+          "peak_relative_axial_current_range": 1.4495030717366138e-15,
+          "max_solver_residual": 5.07413121936251e-13,
+          "central_derivative_fA_per_amplitude": 48.10500755294803,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.96139278645092e-09,
+          "current_minus_A": 1.9613927865400567e-09,
+          "signed_contrast_fA": -8.913656921840799e-05,
+          "absolute_contrast_fA": 8.913656921840799e-05,
+          "relative_shell_l2": 0.5779449262427484,
+          "peak_relative_axial_current_range": 1.463407403854352e-13,
+          "max_solver_residual": 6.197398150220579e-11,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 5,
+          "source": "step01_fixed_even_control"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961392783396633e-09,
+          "current_minus_A": 1.961392783505297e-09,
+          "signed_contrast_fA": -0.00010866382193894731,
+          "absolute_contrast_fA": 0.00010866382193894731,
+          "relative_shell_l2": 0.5777067467957043,
+          "peak_relative_axial_current_range": 8.434624819211999e-16,
+          "max_solver_residual": 1.4461836676110673e-12,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 61,
+          "nz": 181,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613927839649277e-09,
+          "current_minus_A": 1.9613927840682827e-09,
+          "signed_contrast_fA": -0.00010335497676758198,
+          "absolute_contrast_fA": 0.00010335497676758198,
+          "relative_shell_l2": 0.5777695012378741,
+          "peak_relative_axial_current_range": 2.2140890144013774e-13,
+          "max_solver_residual": 5.844191797166332e-11,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 7,
+          "source": "step01_fixed_even_control"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961392786121108e-09,
+          "current_minus_A": 1.961392786210032e-09,
+          "signed_contrast_fA": -8.892398380098186e-05,
+          "absolute_contrast_fA": 8.892398380098186e-05,
+          "relative_shell_l2": 0.5779462861461492,
+          "peak_relative_axial_current_range": 8.434624807495872e-16,
+          "max_solver_residual": 3.21949797313511e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613927830657315e-09,
+          "current_minus_A": 1.961392783174209e-09,
+          "signed_contrast_fA": -0.00010847770630112288,
+          "absolute_contrast_fA": 0.00010847770630112288,
+          "relative_shell_l2": 0.5777100364940433,
+          "peak_relative_axial_current_range": 8.434624820634984e-16,
+          "max_solver_residual": 5.655841632979264e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-12,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613927830657315e-09,
+          "current_minus_A": 1.961392783174209e-09,
+          "signed_contrast_fA": -0.00010847770630112288,
+          "absolute_contrast_fA": 0.00010847770630112288,
+          "relative_shell_l2": 0.5777100364940433,
+          "peak_relative_axial_current_range": 8.434624820634984e-16,
+          "max_solver_residual": 5.655841632979264e-13,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 121,
+          "nz": 361,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613927824135033e-09,
+          "current_minus_A": 1.9613927825257132e-09,
+          "signed_contrast_fA": -0.00011220994522496214,
+          "absolute_contrast_fA": 0.00011220994522496214,
+          "relative_shell_l2": 0.5776686343270405,
+          "peak_relative_axial_current_range": 1.4760593441019604e-15,
+          "max_solver_residual": 1.6431055192660249e-12,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "amplitude_fraction": 0.6,
+          "nr": 121,
+          "nz": 361,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-12,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9613927824135033e-09,
+          "current_minus_A": 1.9613927825257132e-09,
+          "signed_contrast_fA": -0.00011220994522496214,
+          "absolute_contrast_fA": 0.00011220994522496214,
+          "relative_shell_l2": 0.5776686343270405,
+          "peak_relative_axial_current_range": 1.4760593441019604e-15,
+          "max_solver_residual": 1.6431055192660249e-12,
+          "central_derivative_fA_per_amplitude": null,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614252783126094e-09,
+          "current_minus_A": 1.9613602973005404e-09,
+          "signed_contrast_fA": 64.98101206907947,
+          "absolute_contrast_fA": 64.98101206907947,
+          "relative_shell_l2": 0.7713047753018729,
+          "peak_relative_axial_current_range": 2.8318783665678347e-13,
+          "max_solver_residual": 3.381028790272467e-11,
+          "central_derivative_fA_per_amplitude": 54.15084339089956,
+          "max_iterations": 6,
+          "source": "step01_forward_pilot"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 41,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.961425377769541e-09,
+          "current_minus_A": 1.9613601917859894e-09,
+          "signed_contrast_fA": 65.18598355159689,
+          "absolute_contrast_fA": 65.18598355159689,
+          "relative_shell_l2": 0.771608190917262,
+          "peak_relative_axial_current_range": 1.0543456220040432e-15,
+          "max_solver_residual": 9.706415452141281e-13,
+          "central_derivative_fA_per_amplitude": 54.32165295966408,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 61,
+          "nz": 181,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614253511641307e-09,
+          "current_minus_A": 1.96136021947626e-09,
+          "signed_contrast_fA": 65.13168787072465,
+          "absolute_contrast_fA": 65.13168787072465,
+          "relative_shell_l2": 0.7714956205654848,
+          "peak_relative_axial_current_range": 2.024276344698753e-13,
+          "max_solver_residual": 5.914579936927566e-11,
+          "central_derivative_fA_per_amplitude": 54.27640655893721,
+          "max_iterations": 7,
+          "source": "step01_forward_pilot"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 121,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614252779569267e-09,
+          "current_minus_A": 1.9613602969447265e-09,
+          "signed_contrast_fA": 64.98101220018759,
+          "absolute_contrast_fA": 64.98101220018759,
+          "relative_shell_l2": 0.7712569192080185,
+          "peak_relative_axial_current_range": 1.054310635547943e-15,
+          "max_solver_residual": 4.431992018391964e-13,
+          "central_derivative_fA_per_amplitude": 54.15084350015633,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614253774124095e-09,
+          "current_minus_A": 1.9613601914288145e-09,
+          "signed_contrast_fA": 65.18598359502387,
+          "absolute_contrast_fA": 65.18598359502387,
+          "relative_shell_l2": 0.7715578134084584,
+          "peak_relative_axial_current_range": 1.054345622196045e-15,
+          "max_solver_residual": 1.3150038783577012e-12,
+          "central_derivative_fA_per_amplitude": 54.32165299585323,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 81,
+          "nz": 241,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-12,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614253774124095e-09,
+          "current_minus_A": 1.9613601914288145e-09,
+          "signed_contrast_fA": 65.18598359502387,
+          "absolute_contrast_fA": 65.18598359502387,
+          "relative_shell_l2": 0.7715578134084584,
+          "peak_relative_axial_current_range": 1.054345622196045e-15,
+          "max_solver_residual": 1.3150038783577012e-12,
+          "central_derivative_fA_per_amplitude": 54.32165299585323,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 121,
+          "nz": 361,
+          "nominal_tolerance": 1e-10,
+          "accepted_tolerance": 1e-10,
+          "nominal_tolerance_met": true,
+          "current_plus_A": 1.9614253964164316e-09,
+          "current_minus_A": 1.9613601711196986e-09,
+          "signed_contrast_fA": 65.22529673295912,
+          "absolute_contrast_fA": 65.22529673295912,
+          "relative_shell_l2": 0.771600111449399,
+          "peak_relative_axial_current_range": 1.0543456331133812e-15,
+          "max_solver_residual": 8.860834214750006e-12,
+          "central_derivative_fA_per_amplitude": 54.3544139441326,
+          "max_iterations": 2,
+          "source": "step02_neutral_split"
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "amplitude_fraction": 0.6,
+          "nr": 121,
+          "nz": 361,
+          "nominal_tolerance": 2.5e-12,
+          "accepted_tolerance": 2.5e-11,
+          "nominal_tolerance_met": false,
+          "current_plus_A": 1.9614253964164316e-09,
+          "current_minus_A": 1.961360171119679e-09,
+          "signed_contrast_fA": 65.22529675239787,
+          "absolute_contrast_fA": 65.22529675239787,
+          "relative_shell_l2": 0.7716001114601722,
+          "peak_relative_axial_current_range": 1.2652147597360695e-15,
+          "max_solver_residual": 2.703856267470561e-12,
+          "central_derivative_fA_per_amplitude": 54.354413960331556,
+          "max_iterations": 6,
+          "source": "step02_neutral_split"
+        }
+      ],
+      "resolution_summary_at_50mV": [
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "endpoint_grid": [
+            81,
+            241
+          ],
+          "endpoint_tolerance": 1e-10,
+          "endpoint_accepted_tolerance": 1e-10,
+          "endpoint_nominal_tolerance_met": true,
+          "endpoint_contrast_fA": 57.72600906353764,
+          "max_recent_change_fA": 0.06551609311127748,
+          "contrast_over_observed_recent_change": 881.0966332423305,
+          "all_contrast_signs_retained": true,
+          "passes_practical_10x_gate": true,
+          "observed_2x2_interaction_fA": 1.3131490561590908e-08,
+          "tight_tolerance_checked": true
+        },
+        {
+          "salt_mM": 100.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "endpoint_grid": [
+            81,
+            241
+          ],
+          "endpoint_tolerance": 1e-10,
+          "endpoint_accepted_tolerance": 1e-10,
+          "endpoint_nominal_tolerance_met": true,
+          "endpoint_contrast_fA": 0.006015799967419269,
+          "max_recent_change_fA": 5.650739598048876e-05,
+          "contrast_over_observed_recent_change": 106.46039979432858,
+          "all_contrast_signs_retained": true,
+          "passes_practical_10x_gate": true,
+          "observed_2x2_interaction_fA": -1.9076852877768224e-08,
+          "tight_tolerance_checked": true
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "odd",
+          "endpoint_grid": [
+            121,
+            361
+          ],
+          "endpoint_tolerance": 2.5e-12,
+          "endpoint_accepted_tolerance": 2.5e-11,
+          "endpoint_nominal_tolerance_met": false,
+          "endpoint_contrast_fA": 65.22529675239787,
+          "max_recent_change_fA": 0.2049713948362779,
+          "contrast_over_observed_recent_change": 318.2165823894449,
+          "all_contrast_signs_retained": true,
+          "passes_practical_10x_gate": true,
+          "observed_2x2_interaction_fA": -8.768114412305295e-08,
+          "tight_tolerance_checked": true
+        },
+        {
+          "salt_mM": 1000.0,
+          "bias_mV": 50.0,
+          "mode": "fixed_even",
+          "endpoint_grid": [
+            121,
+            361
+          ],
+          "endpoint_tolerance": 2.5e-12,
+          "endpoint_accepted_tolerance": 2.5e-12,
+          "endpoint_nominal_tolerance_met": true,
+          "endpoint_contrast_fA": -0.00011220994522496214,
+          "max_recent_change_fA": 1.955372250014102e-05,
+          "contrast_over_observed_recent_change": 5.7385464698168285,
+          "all_contrast_signs_retained": true,
+          "passes_practical_10x_gate": false,
+          "observed_2x2_interaction_fA": -2.6469779601696886e-08,
+          "tight_tolerance_checked": true
+        }
+      ],
+      "plotted_condition": "1,000 mM, +50 mV, fractional amplitude 0.60, all grid points requested at 1e-10.",
+      "plotted_transform": "100 times the grid contrast minus its 41x121 counterpart, divided by the magnitude of the 41x121 counterpart. Tight-tolerance checks appear in the companion table separately."
+    },
+    "2F": {
+      "cost_scenario_results": [
+        {
+          "timing": {
+            "label": "fast_turnaround_scenario",
+            "shared_setup_s": 0.0,
+            "salt_exchange_s": 5.0,
+            "salt_calibration_s": 2.0,
+            "changed_bias_settle_s": 0.1,
+            "dwell_s": 0.25,
+            "inter_read_overhead_s": 0.05
+          },
+          "schedules": {
+            "single_salt_21_reading_repeats": {
+              "reading_count": 21,
+              "salt_exchange_count": 0,
+              "calibration_count": 1,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 0.0,
+                "independent_salt_calibrations": 2.0,
+                "bias_settling": 2.1,
+                "collecting_current": 5.25,
+                "inter_read_overhead": 1.0
+              },
+              "total_seconds": 10.35
+            },
+            "three_salt_21_reading_sweep": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 10.0,
+                "independent_salt_calibrations": 6.0,
+                "bias_settling": 2.1,
+                "collecting_current": 5.25,
+                "inter_read_overhead": 1.0
+              },
+              "total_seconds": 24.35
+            },
+            "three_salt_21_reading_alternating": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 20,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 10.0,
+                "independent_salt_calibrations": 6.0,
+                "bias_settling": 2.0,
+                "collecting_current": 5.25,
+                "inter_read_overhead": 1.0
+              },
+              "total_seconds": 24.25
+            }
+          }
+        },
+        {
+          "timing": {
+            "label": "middle_timing_scenario",
+            "shared_setup_s": 0.0,
+            "salt_exchange_s": 45.0,
+            "salt_calibration_s": 10.0,
+            "changed_bias_settle_s": 0.5,
+            "dwell_s": 1.0,
+            "inter_read_overhead_s": 0.1
+          },
+          "schedules": {
+            "single_salt_21_reading_repeats": {
+              "reading_count": 21,
+              "salt_exchange_count": 0,
+              "calibration_count": 1,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 0.0,
+                "independent_salt_calibrations": 10.0,
+                "bias_settling": 10.5,
+                "collecting_current": 21.0,
+                "inter_read_overhead": 2.0
+              },
+              "total_seconds": 43.5
+            },
+            "three_salt_21_reading_sweep": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 90.0,
+                "independent_salt_calibrations": 30.0,
+                "bias_settling": 10.5,
+                "collecting_current": 21.0,
+                "inter_read_overhead": 2.0
+              },
+              "total_seconds": 153.5
+            },
+            "three_salt_21_reading_alternating": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 20,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 90.0,
+                "independent_salt_calibrations": 30.0,
+                "bias_settling": 10.0,
+                "collecting_current": 21.0,
+                "inter_read_overhead": 2.0
+              },
+              "total_seconds": 153.0
+            }
+          }
+        },
+        {
+          "timing": {
+            "label": "slow_exchange_scenario",
+            "shared_setup_s": 0.0,
+            "salt_exchange_s": 180.0,
+            "salt_calibration_s": 30.0,
+            "changed_bias_settle_s": 2.0,
+            "dwell_s": 3.0,
+            "inter_read_overhead_s": 0.3
+          },
+          "schedules": {
+            "single_salt_21_reading_repeats": {
+              "reading_count": 21,
+              "salt_exchange_count": 0,
+              "calibration_count": 1,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 0.0,
+                "independent_salt_calibrations": 30.0,
+                "bias_settling": 42.0,
+                "collecting_current": 63.0,
+                "inter_read_overhead": 6.0
+              },
+              "total_seconds": 141.0
+            },
+            "three_salt_21_reading_sweep": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 21,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 360.0,
+                "independent_salt_calibrations": 90.0,
+                "bias_settling": 42.0,
+                "collecting_current": 63.0,
+                "inter_read_overhead": 6.0
+              },
+              "total_seconds": 561.0
+            },
+            "three_salt_21_reading_alternating": {
+              "reading_count": 21,
+              "salt_exchange_count": 2,
+              "calibration_count": 3,
+              "changed_bias_count": 20,
+              "phase_seconds": {
+                "shared_setup": 0.0,
+                "salt_exchanges": 360.0,
+                "independent_salt_calibrations": 90.0,
+                "bias_settling": 40.0,
+                "collecting_current": 63.0,
+                "inter_read_overhead": 6.0
+              },
+              "total_seconds": 559.0
+            }
+          }
+        }
+      ],
+      "measured": false,
+      "conventions": "Initial chamber is pre-filled and at 0 mV. Independent calibration is charged once per salt block and is separate from commanded 0-mV readings. A bias transition is charged when the command changes. Salt exchange and calibration are separate event durations. Sorting or alternating changes sequence but does not alter the event rule."
+    }
+  },
+  "sha256": {
+    "wall_units.json": "61d099d0b76f6af3fce864cae5bdfc59611f1e91e3150879e9309071aee60d41",
+    "terminal_forward.json": "22a5fdceb4b0b3b4254b351bfae16964d9c0ec27e074e92123be3308e7aa5400",
+    "terminal_sensitivity.json": "de09dd99feab19254f0b97f675626815c35b106c963f38663a13e89b1602aa9c",
+    "series_access_scenarios.csv": "22455fb326b586280f81b52f0fb6a20717f68546ae55ec5ec49956b7b40d5d31",
+    "contrast_refinement.json": "d0e61f7fbb34bc1441c9c3af4049af35d062de87d4511a14d337dce28aa57751",
+    "acquisition_cost.json": "ef1bd09fd4e9c821c3f89f6162159eaa8855a0fd4626b775d7b1346465e2aca0",
+    "step02_measurement_figure.png": "89cc15c2a01675b549c36d1b2b6744be51b72b857f5a1028d573e883af57ccbe"
+  }
+}
